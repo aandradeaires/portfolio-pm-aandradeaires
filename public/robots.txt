@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amanda-aires.vercel.app/sitemap-index.xml
+Sitemap: https://portfolio-pm-aandradeaires.vercel.app/sitemap-index.xml

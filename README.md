@@ -8,7 +8,7 @@ Site de portfólio em inglês, feito com [Astro](https://astro.build), publicado
 2. Em **Import Git Repository**, escolha `portfolio-pm-aandradeaires` e clique em **Import**.
 3. A Vercel reconhece o Astro sozinha. Não mude nada e clique em **Deploy**.
 4. Quando terminar, copie o endereço que ela der (algo como `https://portfolio-pm-aandradeaires.vercel.app`).
-5. Troque `https://amanda-aires.vercel.app` por esse endereço em dois arquivos: `astro.config.mjs` e `public/robots.txt`.
+5. Se um dia mudar o endereço (por exemplo, com domínio próprio), troque `https://portfolio-pm-aandradeaires.vercel.app` em `astro.config.mjs` e `public/robots.txt`.
 6. Para o Google achar o site: no [Google Search Console](https://search.google.com/search-console), adicione o endereço e envie o sitemap `/sitemap-index.xml`.
 
 Depois disso, toda mudança salva no GitHub é publicada sozinha em cerca de 1 minuto.
