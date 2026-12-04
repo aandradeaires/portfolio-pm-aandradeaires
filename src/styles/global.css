@@ -90,3 +90,25 @@ a.card h3 { color: var(--accent); }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .footer-inner p { margin: 0; }
+
+/* Header contact */
+.header-inner nav { margin-left: auto; }
+.btn-sm { padding: 0.4rem 0.9rem; font-size: 0.88rem; }
+
+/* Full case: challenge / what I did / results */
+.case-full { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.6rem 1.6rem 1.2rem; margin: 1.5rem 0; }
+.case-top { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem; }
+.case-label { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; color: var(--accent); background: #e8edf3; padding: 0.2rem 0.6rem; border-radius: 999px; margin-bottom: 0.5rem; }
+.case-top .case-label { margin-bottom: 0; }
+.case-num { font-size: 0.8rem; color: var(--muted); }
+.case-top .badge { margin-bottom: 0; }
+.case-title { font-size: 1.45rem; margin: 0.2rem 0 0.25rem; }
+h1.case-title { font-size: clamp(1.7rem, 4vw, 2.3rem); }
+.case-title a { color: var(--ink); text-decoration: none; }
+.case-title a:hover { color: var(--accent); }
+.case-cols { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: 1.1rem; }
+.case-cols h3 { font-family: var(--sans); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent-2); margin-bottom: 0.5rem; }
+.case-cols p, .case-cols ul { margin: 0; font-size: 0.97rem; color: var(--ink); }
+.case-cols ul { padding-left: 1.1rem; }
+.case-cols li { margin: 0.3rem 0; }
+.case-more { margin: 1.1rem 0 0; font-weight: 600; font-size: 0.95rem; }

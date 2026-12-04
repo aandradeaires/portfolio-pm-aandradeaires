@@ -1,21 +1,27 @@
 ---
-title: "An AI-assisted product workflow, built three times"
+title: "An AI-assisted product workflow, rebuilt three times as the tools changed"
+label: "AI · PRODUCT OPS"
 summary: "How I rebuilt a product team's intake-to-PRD workflow as AI tools changed: chat assistant, agents inside a work-management tool, and an AI coding agent."
 role: "Product Strategy & Operations · Getnet"
 period: "2026"
 status: "in-progress"
 order: 1
-tags: ["Product Operations", "AI in product work", "PRD", "Mermaid"]
+tags: ["AI workflow automation", "Product Operations", "PRD", "Mermaid"]
+challenge: "A card processing platform operating in around 8 countries receives demands shaped by card scheme mandates and local regulation. Before becoming PRDs, those demands arrive in different formats and levels of detail, and every PM has to rebuild the same context by hand."
+solution: "I designed the upstream process PMs use to move demands from intake to PRD, and built an AI-assisted workflow on top of it three times as our tools changed: first a chat assistant, then agents inside our work-management tool, and now an AI coding agent that works over documents, diagrams and repositories. It drafts PRDs with Mermaid flows and helps reverse-engineer platform behavior from engineering documents."
+# PREENCHER: quando tiver o número, troque o 2º resultado por algo como
+# "Around X hours saved per PRD (from Y days to Z days)".
+results:
+  - "One intake-to-PRD process used by the product team"
+  - "Time saved measured in days and hours with defined process metrics"
+  - "Country materials, wikis and repositories kept as the team's source of truth"
 sources: []
 ---
 
-> This case study is being written. It will be published in a sanitized form: no internal data from my employer, only the method, a generic flow and the way time saved is measured.
+> The full write-up is in progress. It will be published in a sanitized form: no internal data from my employer, only the method, a generic flow and the way time saved is measured.
 
-## What this case will cover
+## What the full case will cover
 
-- **The problem:** demands arriving from many countries and stakeholders, with different levels of detail, before they become PRDs.
-- **Version 1:** a chat assistant with structured prompts for intake and first PRD drafts.
-- **Version 2:** agents inside the team's work-management tool.
-- **Version 3:** an AI coding agent working over documents, diagrams and repositories, including reverse engineering of platform behavior and PRDs with Mermaid flows.
-- **How it is measured:** process metrics and time saved, in days and hours.
-- **What I learned** about adoption, quality checks and keeping a human in the loop.
+- The three versions of the workflow and why each one replaced the last.
+- A generic version of the flow, in Mermaid.
+- How time saved is measured, and what I learned about adoption, quality checks and keeping a human in the loop.

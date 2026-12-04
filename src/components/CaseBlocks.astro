@@ -1,0 +1,35 @@
+---
+interface Props {
+  id: string;
+  index: number;
+  data: { title: string; label: string; role: string; period: string; status: string; challenge: string; solution: string; results: string[] };
+  link?: boolean;
+  heading?: 'h1' | 'h2';
+}
+const { id, index, data, link = true, heading = 'h2' } = Astro.props;
+const H = heading;
+---
+<article class="case-full">
+  <div class="case-top">
+    <span class="case-label">{data.label}</span>
+    <span class="case-num">Case {index}</span>
+    {data.status !== 'published' && <span class="badge in-progress">Full write-up in progress</span>}
+  </div>
+  <H class="case-title">{link ? <a href={`/cases/${id}`}>{data.title}</a> : data.title}</H>
+  <p class="meta">{data.role} · {data.period}</p>
+  <div class="case-cols">
+    <section>
+      <h3>The challenge</h3>
+      <p>{data.challenge}</p>
+    </section>
+    <section>
+      <h3>What I did</h3>
+      <p>{data.solution}</p>
+    </section>
+    <section>
+      <h3>Results</h3>
+      <ul>{data.results.map((r) => <li>{r}</li>)}</ul>
+    </section>
+  </div>
+  {link && <p class="case-more"><a href={`/cases/${id}`}>Read the case →</a></p>}
+</article>

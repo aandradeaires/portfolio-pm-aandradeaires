@@ -30,6 +30,10 @@ Para editar pelo navegador: abra o arquivo no GitHub, clique no lápis, mude o t
 
 Em `src/data/site.ts`, na certificação: troque `status: 'in-progress'` por `status: 'done'` e cole o link da credencial em `url`.
 
+### Formato dos cases
+
+Cada case tem, no topo do arquivo: `label` (etiqueta, ex.: "AI · PRODUCT OPS"), `challenge` (o desafio), `solution` (o que você fez) e `results` (lista de resultados). Onde estiver escrito `PREENCHER` num comentário (linha com `#`), é o lugar do seu número: troque o resultado pela versão com o número quando tiver a prova.
+
 ### Quando um case ficar pronto
 
 No arquivo do case em `src/content/cases/`:
