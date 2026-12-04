@@ -6,12 +6,14 @@
 
 export const site = {
   name: 'Amanda Andrade Aires',
-  role: 'Technical Product Manager, Financial Platforms',
+  role: 'AI Product Manager',
+  // Linha completa da headline do LinkedIn (aparece no topo da home)
+  headline: 'AI Workflow Automation & Product Ops · Payments, Card Networks & Tokenization (Drex)',
   tagline:
-    'I work on financial platforms: card processing, payments, digital assets and tokenization. My legal background helps me turn regulatory and technical constraints into requirements engineers can build on.',
+    'I’m an AI Product Manager who designs AI workflows for product teams in financial platforms: card processing, payments, digital assets and tokenization. My legal background helps me turn regulatory and technical constraints into requirements engineers can build on.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
-    'Amanda Andrade Aires, Technical Product Manager for financial platforms: payments, card processing, digital assets, tokenization and AI-assisted product operations.',
+    'Amanda Andrade Aires, AI Product Manager: AI workflow automation and product ops for financial platforms, payments, card networks and tokenization (Drex).',
   location: 'Brazil · open to remote roles in Latin America, the US and Europe',
   linkedin: 'https://www.linkedin.com/in/amandaandradeaires',
   // Preencha quando tiver: link da newsletter no LinkedIn
@@ -23,16 +25,16 @@ export const site = {
 // As três frentes da home, na ordem de prioridade dos cargos
 export const focusAreas = [
   {
-    title: 'Platform & payments',
-    text: 'Card processing, payment rails, Drex (Brazilian CBDC) and tokenization. Reading platform behavior from engineering documents and turning regulation into buildable requirements.',
-  },
-  {
-    title: 'AI in the product workflow',
-    text: 'Built an AI-assisted product workflow three times as tools changed: chat assistant, agents in a work-management tool, and an AI coding agent. PRDs with Mermaid flows.',
+    title: 'AI workflow automation',
+    text: 'Built a product team’s AI-assisted workflow three times as tools changed: chat assistant, agents in a work-management tool, and an AI coding agent. PRDs with Mermaid flows and reverse engineering of platform behavior from engineering documents.',
   },
   {
     title: 'Product operations',
     text: 'Upstream process from intake to PRD, process metrics, time saved measured in days and hours, and documentation that works as the team’s source of truth.',
+  },
+  {
+    title: 'Payments, card networks & tokenization',
+    text: 'Card processing in around 8 countries, including card scheme mandates; Drex (Brazilian CBDC) and tokenization. Turning regulation into buildable requirements.',
   },
 ];
 
@@ -122,16 +124,45 @@ export const certifications = [
     url: '',
   },
   {
-    // CONFERIR: nome exato do curso de pós e ano de conclusão
-    name: 'Postgraduate studies in software architecture, data and cybersecurity',
-    issuer: 'PUCPR',
+    name: 'Admitted to the Brazilian Bar (OAB/SP)',
+    issuer: 'Ordem dos Advogados do Brasil',
     status: 'done',
     target: '',
     url: '',
   },
   {
-    name: 'Admitted to the Brazilian Bar (OAB/SP)',
-    issuer: 'Ordem dos Advogados do Brasil',
+    name: 'CEAV Fundamentos',
+    issuer: 'ABcripto',
+    status: 'done',
+    target: '',
+    url: '',
+  },
+  {
+    // CONFERIR: troque pelos nomes exatos dos 2 cursos da INSEAD (ou separe em duas entradas)
+    name: 'Blockchain programs (2)',
+    issuer: 'INSEAD',
+    status: 'done',
+    target: '',
+    url: '',
+  },
+  {
+    name: 'Digital Product Leadership',
+    issuer: 'Tera',
+    status: 'done',
+    target: '',
+    url: '',
+  },
+  {
+    name: 'Digital Product Design',
+    issuer: 'Tera',
+    status: 'done',
+    target: '',
+    url: '',
+  },
+  {
+    // CONFERIR: nome exato do curso de pós e ano de conclusão
+    name: 'Postgraduate studies in software architecture, data and cybersecurity',
+    issuer: 'PUCPR',
     status: 'done',
     target: '',
     url: '',

@@ -11,6 +11,7 @@ const cases = (await getCollection('cases')).sort((a, b) => a.data.order - b.dat
   <section>
     <p class="eyebrow">{site.role}</p>
     <h1>{site.name}</h1>
+    <p class="meta"><strong>{site.headline}</strong></p>
     <p class="lead">{site.tagline}</p>
     <p class="meta">{site.location}</p>
     <div class="actions">

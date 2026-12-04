@@ -5,7 +5,7 @@ role: "Senior Product & New Business Analyst · TecBan"
 period: "2024 – 2025"
 status: "in-progress"
 order: 3
-tags: ["Platform PM", "B2B", "Digital Assets", "Pricing"]
+tags: ["B2B platform", "B2B", "Digital Assets", "Pricing"]
 sources: []
 ---
 
