@@ -1,0 +1,13 @@
+---
+interface Props {
+  id: string;
+  data: { title: string; summary: string; role: string; status: string; tags: string[] };
+}
+const { id, data } = Astro.props;
+---
+<a class="card" href={`/cases/${id}`}>
+  <span class={`badge ${data.status}`}>{data.status === 'published' ? 'Case study' : 'Case study in progress'}</span>
+  <h3>{data.title}</h3>
+  <p>{data.summary}</p>
+  <p class="meta">{data.role}</p>
+</a>

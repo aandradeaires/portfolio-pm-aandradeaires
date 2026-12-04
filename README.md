@@ -1,0 +1,57 @@
+# Portfólio · Amanda Andrade Aires
+
+Site de portfólio em inglês, feito com [Astro](https://astro.build), publicado na Vercel.
+
+## Como publicar na Vercel (uma vez só)
+
+1. Entre em https://vercel.com/new com a sua conta do GitHub.
+2. Em **Import Git Repository**, escolha `portfolio-pm-aandradeaires` e clique em **Import**.
+3. A Vercel reconhece o Astro sozinha. Não mude nada e clique em **Deploy**.
+4. Quando terminar, copie o endereço que ela der (algo como `https://portfolio-pm-aandradeaires.vercel.app`).
+5. Troque `https://amanda-aires.vercel.app` por esse endereço em dois arquivos: `astro.config.mjs` e `public/robots.txt`.
+6. Para o Google achar o site: no [Google Search Console](https://search.google.com/search-console), adicione o endereço e envie o sitemap `/sitemap-index.xml`.
+
+Depois disso, toda mudança salva no GitHub é publicada sozinha em cerca de 1 minuto.
+
+## Onde editar
+
+| O que mudar | Arquivo |
+|---|---|
+| Nome, cargo, frase de abertura, LinkedIn, newsletter | `src/data/site.ts` (topo) |
+| As três frentes da home | `src/data/site.ts` (`focusAreas`) |
+| Experiências (página About) | `src/data/site.ts` (`experience`) |
+| Certificações | `src/data/site.ts` (`certifications`) |
+| Texto longo do About | `src/pages/about.astro` |
+| Cada case | `src/content/cases/*.md` |
+
+Para editar pelo navegador: abra o arquivo no GitHub, clique no lápis, mude o texto e clique em **Commit changes**.
+
+### Quando passar numa certificação
+
+Em `src/data/site.ts`, na certificação: troque `status: 'in-progress'` por `status: 'done'` e cole o link da credencial em `url`.
+
+### Quando um case ficar pronto
+
+No arquivo do case em `src/content/cases/`:
+- troque `status: "in-progress"` por `status: "published"`;
+- apague o parágrafo que começa com `>` ("This case study is being written");
+- coloque os links públicos em `sources`, assim:
+
+```yaml
+sources:
+  - label: "Banco Central: Piloto Drex"
+    url: "https://..."
+```
+
+Para criar um case novo, copie um arquivo `.md`, mude o nome do arquivo (vira o endereço da página) e o `order` (posição na lista).
+
+## Regra do site
+
+Só entra o que tem prova: link público, documento ou artefato. Nada interno do empregador e nenhum número inventado.
+
+## Rodar no computador (opcional)
+
+```bash
+npm install
+npm run dev
+```

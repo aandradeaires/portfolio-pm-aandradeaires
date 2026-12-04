@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import CertList from '../components/CertList.astro';
+---
+<Base title="Certifications" description="Certifications and education: AWS Cloud Practitioner, Microsoft AI-901 and Google Cloud Generative AI Leader in progress; AI Product Leaders; OAB/SP.">
+  <h1>Certifications & education</h1>
+  <h2>In progress</h2>
+  <CertList only="in-progress" />
+  <h2>Completed</h2>
+  <CertList only="done" />
+</Base>

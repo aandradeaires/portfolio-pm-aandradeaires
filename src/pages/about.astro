@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, experience } from '../data/site';
+---
+<Base title="About" description={`About ${site.name}: Technical Product Manager for financial platforms, with a background in law, digital assets and product operations.`}>
+  <h1>About</h1>
+  <div class="prose">
+    <p class="lead">{site.tagline}</p>
+    <p>Today I support product strategy and operations for a card processing platform operating in around 8 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.</p>
+    <p>I have built our AI-assisted product workflow three times as our tools changed: first with a chat assistant, then with agents inside our work-management tool, and now with an AI coding agent. Along the way I learned to reverse-engineer platform behavior from engineering documents and diagrams, write PRDs with Mermaid flows, and measure the time the workflow saves in days and hours.</p>
+    <p>Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain-as-a-Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).</p>
+  </div>
+
+  <h2>Experience</h2>
+  <ol class="timeline">
+    {experience.map((e) => (
+      <li>
+        <h3>{e.company} · {e.role}</h3>
+        <div class="period">{e.period}</div>
+        <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+      </li>
+    ))}
+  </ol>
+</Base>

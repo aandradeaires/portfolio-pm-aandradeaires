@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const cases = await getCollection('cases');
+  return cases.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+---
+<Base title={d.title} description={d.summary}>
+  <p><a href="/cases">← All case studies</a></p>
+  <span class={`badge ${d.status}`}>{d.status === 'published' ? 'Case study' : 'Case study in progress'}</span>
+  <h1>{d.title}</h1>
+  <p class="meta">{d.role} · {d.period}</p>
+  <div class="tags">{d.tags.map((t) => <span class="tag">{t}</span>)}</div>
+  <article class="prose">
+    <Content />
+    {d.sources.length > 0 && (
+      <>
+        <h2>Public sources</h2>
+        <ul>{d.sources.map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+      </>
+    )}
+  </article>
+</Base>

@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+<Base title="Writing" description="Posts and newsletter on payments, digital assets and AI in product work.">
+  <h1>Writing</h1>
+  <p class="lead">I write about payments, digital assets and AI in product work, in Portuguese, for product people in Brazil and Latin America.</p>
+  <div class="actions">
+    {site.newsletter && <a class="btn" href={site.newsletter}>Read the newsletter</a>}
+    <a class={site.newsletter ? 'btn secondary' : 'btn'} href={`${site.linkedin}/recent-activity/all/`}>Posts on LinkedIn</a>
+  </div>
+</Base>

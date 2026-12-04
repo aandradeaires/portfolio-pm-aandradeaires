@@ -1,0 +1,15 @@
+---
+import { certifications } from '../data/site';
+interface Props { only?: 'done' | 'in-progress' }
+const { only } = Astro.props;
+const list = only ? certifications.filter((c) => c.status === only) : certifications;
+---
+<div class="grid">
+  {list.map((c) => (
+    <div class="card">
+      <span class={`badge ${c.status}`}>{c.status === 'done' ? 'Completed' : `In progress · target ${c.target}`}</span>
+      <h3>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</h3>
+      <p>{c.issuer}</p>
+    </div>
+  ))}
+</div>

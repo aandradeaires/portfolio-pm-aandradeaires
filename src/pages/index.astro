@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import CaseCard from '../components/CaseCard.astro';
+import CertList from '../components/CertList.astro';
+import { getCollection } from 'astro:content';
+import { site, focusAreas } from '../data/site';
+
+const cases = (await getCollection('cases')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base>
+  <section>
+    <p class="eyebrow">{site.role}</p>
+    <h1>{site.name}</h1>
+    <p class="lead">{site.tagline}</p>
+    <p class="meta">{site.location}</p>
+    <div class="actions">
+      <a class="btn" href={site.linkedin} rel="me">Connect on LinkedIn</a>
+      <a class="btn secondary" href="/cases">See case studies</a>
+    </div>
+  </section>
+
+  <h2>What I work on</h2>
+  <div class="grid">
+    {focusAreas.map((f) => (
+      <div class="card">
+        <h3>{f.title}</h3>
+        <p>{f.text}</p>
+      </div>
+    ))}
+  </div>
+
+  <h2>Case studies</h2>
+  <p class="meta">This is a living portfolio. Each case is published once it is backed by public sources or by work I can share.</p>
+  <div class="grid">
+    {cases.map((c) => <CaseCard id={c.id} data={c.data} />)}
+  </div>
+
+  <h2>Certifications in progress</h2>
+  <CertList only="in-progress" />
+  <p><a href="/certifications">All certifications and education →</a></p>
+</Base>
