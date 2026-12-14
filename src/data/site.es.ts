@@ -100,3 +100,10 @@ export const education = [
   { name: 'Posgrado en Derecho Digital, Compliance y Tributación Electrónica', school: 'FGV-SP / Damásio', year: '2017' },
   { name: 'Licenciatura en Derecho · inscrita en el Colegio de Abogados de Brasil (OAB/SP)', school: 'Universidade da Amazônia', year: '2015' },
 ];
+
+export const stats = [
+  { value: '5+', label: 'años en producto, entrega ágil y product ops' },
+  { value: '~8', label: 'países en la plataforma de tarjetas que apoyo' },
+  { value: '3×', label: 'workflow de producto con IA reconstruido' },
+  { value: '7', label: 'squads multifuncionales en un mismo flujo de entrega en Agrotools' },
+];

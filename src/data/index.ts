@@ -13,6 +13,7 @@ export function getData(lang: Lang) {
     experience: d.experience,
     education: d.education,
     aboutParagraphs: d.aboutParagraphs,
+    stats: d.stats,
     certifications: en.certifications,
   };
 }

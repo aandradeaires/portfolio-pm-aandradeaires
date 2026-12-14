@@ -136,3 +136,11 @@ export const education = [
   { name: 'Postgraduate Specialization in Digital Law, Compliance and Electronic Taxation', school: 'FGV-SP / Damásio', year: '2017' },
   { name: 'Bachelor’s Degree in Law · admitted to the Brazilian Bar (OAB/SP)', school: 'Universidade da Amazônia', year: '2015' },
 ];
+
+// Números da home (só fatos que estão no CV)
+export const stats = [
+  { value: '5+', label: 'years in product, agile delivery and product ops' },
+  { value: '~8', label: 'countries on the card platform I support' },
+  { value: '3×', label: 'AI product workflow rebuilt as tools changed' },
+  { value: '7', label: 'cross-functional squads in one delivery flow at Agrotools' },
+];

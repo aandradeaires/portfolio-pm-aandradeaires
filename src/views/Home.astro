@@ -8,26 +8,34 @@ import { t, localPath, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const u = t(lang);
-const { site, focusAreas } = getData(lang);
+const { site, focusAreas, stats } = getData(lang);
 const cases = await getCases(lang);
 ---
 <Base lang={lang}>
   <section class="hero">
-    <p class="eyebrow">{site.role}</p>
-    <h1>{site.name}</h1>
-    <p class="meta"><strong>{site.headline}</strong></p>
+    <p class="pill"><span class="dot" aria-hidden="true"></span>{site.location}</p>
+    <h1>{site.name}<span class="hero-role">{site.role}</span></h1>
+    <p class="hero-headline">{site.headline}</p>
     <p class="lead">{site.tagline}</p>
-    <p class="meta">{site.location}</p>
     <div class="actions">
       <a class="btn" href={site.linkedin} rel="me">{u.connect}</a>
       <a class="btn secondary" href={localPath(lang, '/cases')}>{u.seeCases}</a>
     </div>
+    <dl class="stats">
+      {stats.map((s) => (
+        <div class="stat">
+          <dt>{s.value}</dt>
+          <dd>{s.label}</dd>
+        </div>
+      ))}
+    </dl>
   </section>
 
   <h2>{u.whatIWork}</h2>
-  <div class="grid">
-    {focusAreas.map((f) => (
-      <div class="card">
+  <div class="grid bento">
+    {focusAreas.map((f, i) => (
+      <div class="card feature">
+        <span class="feature-num" aria-hidden="true">0{i + 1}</span>
         <h3>{f.title}</h3>
         <p>{f.text}</p>
       </div>
