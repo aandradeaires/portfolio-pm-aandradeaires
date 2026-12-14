@@ -5,7 +5,7 @@ export const site = {
   role: 'AI Product Manager',
   headline: 'Productos de plataforma y basados en datos · Infraestructura fintech y de pagos',
   tagline:
-    'Automatizo workflows y procesos de producto con IA, creo productos de IA y estructuro operaciones de producto para plataformas financieras: procesamiento de tarjetas, pagos, activos digitales y tokenización. Más de diez años de trabajo jurídico y regulatorio me ayudan a convertir reglas en requisitos que la ingeniería puede construir.',
+    'Automatizo workflows y procesos de producto con IA, creo productos de IA y estructuro operaciones de producto para plataformas financieras: procesamiento de tarjetas, pagos, activos digitales y tokenización. Más de diez años de trabajo jurídico y regulatorio me ayudan a convertir reglas en requisitos que la ingeniería puede construir, y como product owner tomaba las decisiones de alcance, incluido qué no construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager en productos de plataforma y basados en datos para fintech e infraestructura de pagos: workflows con IA, operaciones de producto, Drex y tokenización.',
   location: 'En Brasil · abierta a puestos remotos en Europa, EE. UU. y América Latina, y a mudarme dentro de Europa',
@@ -97,10 +97,10 @@ export const education = [
 ];
 
 export const stats = [
-  { value: '10+', label: 'años de trabajo jurídico y regulatorio, 7 de ellos en negocios y producto en grandes empresas' },
-  { value: '9', label: 'países apoyados en una plataforma de procesamiento de tarjetas' },
-  { value: '13', label: 'automatizaciones de IA en producción en el ciclo de vida de la demanda' },
-  { value: '7', label: 'squads de desarrollo a la vez, en colaboración con legal, compliance, UX/UI, ventas, finanzas y marketing' },
+  { value: '9', label: 'países en una única plataforma de procesamiento de tarjetas' },
+  { value: '150k+', label: 'eventos en un pipeline de datos determinista, además de una biblioteca RAG de dominio' },
+  { value: '~90 → ~10', label: 'días de lead time de desarrollo en squads de infraestructura' },
+  { value: '7', label: 'squads, además de legal, compliance, ventas y finanzas, alineados sin autoridad formal' },
 ];
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação

@@ -12,7 +12,7 @@ export const site = {
   // Mesma linha de título do CV (aparece no topo da home)
   headline: 'Platform & Data-Driven Products · Fintech & Payments Infrastructure',
   tagline:
-    'I automate product workflows and processes with AI, build AI products and structure product operations for financial platforms: card processing, payments, digital assets and tokenization. Over ten years of legal and regulatory work help me turn rules into requirements engineers can build.',
+    'I automate product workflows and processes with AI, build AI products and structure product operations for financial platforms: card processing, payments, digital assets and tokenization. Over ten years of legal and regulatory work help me turn rules into requirements engineers can build, and as a product owner I made the scope calls, including what not to build.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
     'Amanda Andrade Aires, AI Product Manager for platform and data-driven products in fintech and payments infrastructure: AI workflows, product ops, Drex and tokenization.',
@@ -137,10 +137,10 @@ export const education = [
 
 // Números da home (só fatos que estão no CV)
 export const stats = [
-  { value: '10+', label: 'years of legal and regulatory work, 7 of them in business and product at large companies' },
-  { value: '9', label: 'countries supported on a card processing platform' },
-  { value: '13', label: 'AI automations in production across the demand lifecycle' },
-  { value: '7', label: 'dev squads at once, in partnership with legal, compliance, UX/UI, sales, finance and marketing' },
+  { value: '9', label: 'countries on one card processing platform' },
+  { value: '150k+', label: 'events in a deterministic data pipeline, plus a domain RAG library' },
+  { value: '~90 → ~10', label: 'days of development lead time across infrastructure squads' },
+  { value: '7', label: 'squads, plus legal, compliance, sales and finance, aligned without formal authority' },
 ];
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
