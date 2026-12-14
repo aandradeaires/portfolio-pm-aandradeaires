@@ -48,10 +48,10 @@ export const experience = [
   },
   {
     company: 'Banco BV',
-    role: 'Digital Assets Product Analyst, Tokenization & Innovation',
+    role: 'Senior Digital Assets Product Analyst, Tokenization & Innovation',
     period: 'abr 2025 – jan 2026',
     points: [
-      'Cargo formal: Analista de Produtos de Ativos Digitais e Inovação.',
+      'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
       'Conduzi discoveries de produto sobre oportunidades de IA e tokenização para produtos financeiros regulados, principalmente instrumentos de mercado de capitais e de crédito do agronegócio.',
       'Estruturei modelos de negócio dentro das regras da CVM e do Banco Central, transformando ideias de inovação em propostas viáveis.',
       'Apresentei e alinhei a estratégia com executivos, CTOs e C-level.',
@@ -62,7 +62,7 @@ export const experience = [
     role: 'Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'jan 2024 – mar 2025',
     points: [
-      'Cargo formal: Analista de Produtos de Ativos Digitais e Inovação.',
+      'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
       'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, ativos do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
       'Product owner da Nexchain, plataforma de Blockchain-as-a-Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
     ],

@@ -2,7 +2,7 @@
 title: "A tokenized agribusiness credit certificate (CDCA) with AI-based collateral validation"
 label: "TOKENIZATION · AI · CAPITAL MARKETS"
 summary: "Discovery and delivery focal point for Banco BV's tokenized CDCA, built with an external partner and publicly announced in December 2025."
-role: "Digital Assets Product Analyst, Tokenization & Innovation · Banco BV"
+role: "Senior Digital Assets Product Analyst, Tokenization & Innovation · Banco BV"
 period: "2025"
 status: "in-progress"
 order: 4
