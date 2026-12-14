@@ -2,7 +2,7 @@
 title: "Un CDCA tokenizado con validación de garantías por IA"
 label: "TOKENIZACIÓN · IA · MERCADO DE CAPITALES"
 summary: "Punto focal de discovery y entrega del CDCA tokenizado de Banco BV, construido con un socio externo y anunciado públicamente en diciembre de 2025."
-role: "Analista Sénior de Innovación y Activos Digitales · Banco BV"
+role: "Analista de Producto de Activos Digitales e Innovación · Banco BV"
 period: "2025"
 status: "in-progress"
 order: 4

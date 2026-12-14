@@ -47,7 +47,7 @@ export const experience = [
   },
   {
     company: 'Banco BV',
-    role: 'Senior Innovation & Digital Assets Analyst',
+    role: 'Analista de Producto de Activos Digitales e Innovación',
     period: 'abr 2025 – ene 2026',
     points: [
       'Conduje discoveries de producto sobre oportunidades de IA y tokenización para productos financieros regulados, principalmente instrumentos de mercado de capitales y de crédito agrícola.',
@@ -57,7 +57,7 @@ export const experience = [
   },
   {
     company: 'TecBan',
-    role: 'Senior Product & New Business Analyst · Digital Assets, CBDC, Drex',
+    role: 'Analista de Producto de Activos Digitales e Innovación · CBDC, Drex',
     period: 'ene 2024 – mar 2025',
     points: [
       'Analista de producto en el lado de negocio de los casos de uso del piloto Drex (segunda fase, activos agrícolas tokenizados: CPR verde y CRA): flujos en BPMN, user stories, prototipos con UX/UI y rutinas con los desarrolladores.',
