@@ -14,7 +14,7 @@ export const site = {
 export const focusAreas = [
   {
     title: 'Automação de workflows com IA',
-    text: 'Construí três vezes o workflow de IA de um time de produto conforme as ferramentas mudaram: assistente de chat, agentes na ferramenta de gestão de trabalho e um agente de programação com IA. PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos de engenharia.',
+    text: 'Construí três vezes o workflow de IA de um time de produto conforme as ferramentas mudaram: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos de engenharia.',
   },
   {
     title: 'Operações de produto',
@@ -28,7 +28,7 @@ export const focusAreas = [
 
 export const aboutParagraphs = [
   'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em 9 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
-  'Construí três vezes o nosso workflow de produto com IA conforme as ferramentas mudaram: primeiro com um assistente de chat, depois com agentes dentro da nossa ferramenta de gestão de trabalho e agora com um agente de programação com IA. No caminho aprendi a fazer engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia, a escrever PRDs com fluxos em Mermaid e a medir em dias e horas o tempo que o workflow economiza.',
+  'Construí três vezes o nosso workflow de produto com IA conforme as ferramentas mudaram: primeiro com assistentes em GPT, depois com agentes do Rovo dentro do Jira e do Confluence e agora com Copilot e Copilot Studio. No caminho aprendi a fazer engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia, a escrever PRDs com fluxos em Mermaid e a medir em dias e horas o tempo que o workflow economiza.',
   'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain-as-a-Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
 ];
 
@@ -64,7 +64,7 @@ export const experience = [
     points: [
       'Cargo formal: Analista de Produtos de Ativos Digitais e Inovação.',
       'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, ativos do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
-      'Product manager e product owner de uma plataforma de Blockchain-as-a-Service (B2B e B2B2C): visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
+      'Product owner da Nexchain, plataforma de Blockchain-as-a-Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
     ],
   },
   {
@@ -73,8 +73,8 @@ export const experience = [
     period: 'abr 2022 – jan 2024',
     points: [
       'Cargo formal: Analista de Projetos Ágeis (Agile Project Analyst).',
-      'Coordenei o fluxo de entrega de até sete squads multidisciplinares em duas unidades de negócio, liderando quatro diretamente.',
-      'Ajudei a definir as métricas dos squads (lead time, velocity, throughput) e as transformei em insights para a liderança.',
+      'Trabalhei com sete squads de infraestrutura (APIs e back-end), quatro delas todos os dias, apoiando quatro product owners e conduzindo o planejamento dos desenvolvedores.',
+      'Implementei as métricas ágeis em painéis do Azure DevOps, revisadas diariamente com as squads e semanalmente com a liderança; o lead time de desenvolvimento caiu de cerca de 90 para cerca de 10 dias.',
     ],
   },
   {

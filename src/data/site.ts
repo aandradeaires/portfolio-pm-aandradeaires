@@ -28,7 +28,7 @@ export const site = {
 export const focusAreas = [
   {
     title: 'AI workflow automation',
-    text: 'Built a product team’s AI-assisted workflow three times as tools changed: chat assistant, agents in a work-management tool, and an AI coding agent. PRDs with Mermaid flows and reverse engineering of platform behavior from engineering documents.',
+    text: 'Built a product team’s AI-assisted workflow three times as tools changed: GPT assistants, Rovo agents in Jira and Confluence, and now Copilot and Copilot Studio. PRDs with Mermaid flows and reverse engineering of platform behavior from engineering documents.',
   },
   {
     title: 'Product operations',
@@ -73,7 +73,7 @@ export const experience = [
     points: [
       'Formal title: Analista de Produtos de Ativos Digitais e Inovação.',
       'Business-side product analyst for Drex pilot use cases (second phase, tokenized agribusiness assets: green CPR and CRA): BPMN flows, user stories, prototypes with UX/UI and routines with developers.',
-      'Product manager and product owner of a Blockchain-as-a-Service platform (B2B and B2B2C): vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
+      'Product owner of Nexchain, a Blockchain-as-a-Service platform (B2B and B2B2C), launched in July 2024 with a public MVP test in December 2024: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
     ],
   },
   {
@@ -82,8 +82,8 @@ export const experience = [
     period: 'Apr 2022 – Jan 2024',
     points: [
       'Formal title: Analista de Projetos Ágeis (Agile Project Analyst).',
-      'Coordinated delivery flow for up to seven cross-functional squads across two business units, leading four directly.',
-      'Helped define squad metrics (lead time, velocity, throughput) and turned them into insights for leadership.',
+      'Worked with seven infrastructure squads (APIs and back-end), four of them every day, supporting four product owners and running developer planning.',
+      'Implemented agile metrics in Azure DevOps dashboards, reviewed daily with the squads and weekly with leadership; development lead time fell from about 90 to about 10 days.',
     ],
   },
   {
@@ -125,7 +125,7 @@ export const certifications = [
 // Texto longo da página About
 export const aboutParagraphs = [
   'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
-  'I have built our AI-assisted product workflow three times as our tools changed: first with a chat assistant, then with agents inside our work-management tool, and now with an AI coding agent. Along the way I learned to reverse-engineer platform behavior from engineering documents and diagrams, write PRDs with Mermaid flows, and measure the time the workflow saves in days and hours.',
+  'I have built our AI-assisted product workflow three times as our tools changed: first with GPT assistants, then with Rovo agents inside Jira and Confluence, and now with Copilot and Copilot Studio. Along the way I learned to reverse-engineer platform behavior from engineering documents and diagrams, write PRDs with Mermaid flows, and measure the time the workflow saves in days and hours.',
   'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain-as-a-Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 

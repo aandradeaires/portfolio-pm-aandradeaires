@@ -14,7 +14,7 @@ export const site = {
 export const focusAreas = [
   {
     title: 'Automatización de workflows con IA',
-    text: 'Construí tres veces el workflow con IA de un equipo de producto a medida que cambiaban las herramientas: asistente de chat, agentes en la herramienta de gestión de trabajo y un agente de programación con IA. PRDs con flujos en Mermaid e ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería.',
+    text: 'Construí tres veces el workflow con IA de un equipo de producto a medida que cambiaban las herramientas: asistentes en GPT, agentes de Rovo en Jira y Confluence y ahora Copilot y Copilot Studio. PRDs con flujos en Mermaid e ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería.',
   },
   {
     title: 'Operaciones de producto',
@@ -28,7 +28,7 @@ export const focusAreas = [
 
 export const aboutParagraphs = [
   'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
-  'Construí tres veces nuestro workflow de producto con IA a medida que cambiaban las herramientas: primero con un asistente de chat, después con agentes dentro de nuestra herramienta de gestión de trabajo y ahora con un agente de programación con IA. En el camino aprendí a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería, a escribir PRDs con flujos en Mermaid y a medir en días y horas el tiempo que ahorra el workflow.',
+  'Construí tres veces nuestro workflow de producto con IA a medida que cambiaban las herramientas: primero con asistentes en GPT, después con agentes de Rovo dentro de Jira y Confluence y ahora con Copilot y Copilot Studio. En el camino aprendí a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería, a escribir PRDs con flujos en Mermaid y a medir en días y horas el tiempo que ahorra el workflow.',
   'Antes trabajé en Drex (el piloto de la CBDC de Brasil) y en una plataforma de Blockchain-as-a-Service en TecBan, en discoveries de tokenización e IA para mercado de capitales en Banco BV, en el flujo de entrega de hasta siete squads en Agrotools y como abogada en derecho digital, protección de datos y contratos. Estoy inscrita en el Colegio de Abogados de Brasil (OAB/SP).',
 ];
 
@@ -64,7 +64,7 @@ export const experience = [
     points: [
       'Cargo formal: Analista de Produtos de Ativos Digitais e Inovação.',
       'Analista de producto en el lado de negocio de los casos de uso del piloto Drex (segunda fase, activos agrícolas tokenizados: CPR verde y CRA): flujos en BPMN, user stories, prototipos con UX/UI y rutinas con los desarrolladores.',
-      'Product manager y product owner de una plataforma de Blockchain-as-a-Service (B2B y B2B2C): visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
+      'Product owner de Nexchain, una plataforma de Blockchain-as-a-Service (B2B y B2B2C), lanzada en julio de 2024, con prueba pública del MVP en diciembre de 2024: visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
     ],
   },
   {
@@ -73,8 +73,8 @@ export const experience = [
     period: 'abr 2022 – ene 2024',
     points: [
       'Cargo formal: Analista de Projetos Ágeis (Agile Project Analyst).',
-      'Coordiné el flujo de entrega de hasta siete squads multifuncionales en dos unidades de negocio, liderando cuatro directamente.',
-      'Ayudé a definir métricas de los squads (lead time, velocity, throughput) y las convertí en insights para el liderazgo.',
+      'Trabajé con siete squads de infraestructura (APIs y back-end), cuatro de ellas a diario, apoyando a cuatro product owners y conduciendo la planificación de los desarrolladores.',
+      'Implementé las métricas ágiles en paneles de Azure DevOps, revisadas a diario con las squads y semanalmente con el liderazgo; el lead time de desarrollo bajó de unos 90 a unos 10 días.',
     ],
   },
   {
