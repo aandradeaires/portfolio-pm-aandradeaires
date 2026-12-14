@@ -1,15 +1,16 @@
 ---
 import { getData } from '../data';
 import { t, monthYear, type Lang } from '../i18n/ui';
-interface Props { lang: Lang; only?: 'done' | 'in-progress' }
-const { lang, only } = Astro.props;
+interface Props { lang: Lang; only?: 'done' | 'in-progress'; withFeatured?: boolean }
+const { lang, only, withFeatured = false } = Astro.props;
 const u = t(lang);
 const { certifications } = getData(lang);
-const list = only ? certifications.filter((c) => c.status === only) : certifications;
+const list = only ? certifications.filter((c) => c.status === only || (withFeatured && (c as any).featured)) : certifications;
 ---
 <div class="grid">
   {list.map((c) => (
-    <div class="card">
+    <div class={c.featured ? 'card featured-cert' : 'card'}>
+      {c.featured && <span class="badge featured">{u.featured}</span>}
       {c.status === 'in-progress' && <span class="badge in-progress">{`${u.inProgress} · ${u.exam} ${monthYear(lang, c.target)}`}</span>}
       <h3>{c.name}</h3>
       <p>{c.issuer}{c.year ? ` · ${c.year}` : ''}</p>

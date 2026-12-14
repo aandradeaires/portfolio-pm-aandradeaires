@@ -108,6 +108,7 @@ export const experience = [
 export const certifications = [
   { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services', status: 'in-progress', target: '2026-12', year: '', url: '' },
   { name: 'Microsoft AI-901', issuer: 'Microsoft', status: 'in-progress', target: '2026-12', year: '', url: '' },
+  { name: 'Privacy & Data Protection Essentials Certified (PDPE)', issuer: 'EXIN', status: 'done', target: '', year: '', featured: true, url: 'https://mylogin.exin.nl/?CertificateNumber=6285774.20773018&LastName=Andrade+Aires&ModuleID=630692&PageID=0&ToolName=CertificateCheckTool' },
   { name: 'AI Product Leaders', issuer: 'Tera', status: 'done', target: '', year: '', url: '' },
   { name: 'Blockchain and Business: Applications and Implications', issuer: 'INSEAD (Coursera)', status: 'done', target: '', year: '2025', url: 'https://www.coursera.org/account/accomplishments/verify/6R00PONOD5CF' },
   { name: 'Transacting on the Blockchain', issuer: 'INSEAD (Coursera)', status: 'done', target: '', year: '2025', url: 'https://www.coursera.org/account/accomplishments/verify/AWMAZLT5JILM' },
@@ -122,7 +123,6 @@ export const certifications = [
   { name: 'Product-Led Certification', issuer: 'Pendo', status: 'done', target: '', year: '2023', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
   { name: 'Professional Scrum Product Owner I (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
   { name: 'Professional Scrum Master I (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
-  { name: 'Privacy and Data Protection Essentials (PDPE)', issuer: 'EXIN', status: 'done', target: '', year: '', url: 'https://mylogin.exin.nl/?CertificateNumber=6285774.20773018&LastName=Andrade+Aires&ModuleID=630692&PageID=0&ToolName=CertificateCheckTool' },
   { name: 'Kanban Management Professional (KMP I)', issuer: 'Kanban University', status: 'done', target: '', year: '', url: '' },
 ];
 

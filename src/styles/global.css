@@ -243,3 +243,6 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 
 .card .verify { margin-top: 0.75rem; font-size: 0.85rem; font-weight: 600; }
 .card .verify a { text-decoration: none; }
+
+.featured-cert { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); background: linear-gradient(180deg, var(--accent-soft), var(--surface) 70%); }
+.badge.featured { color: var(--accent); background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); }
