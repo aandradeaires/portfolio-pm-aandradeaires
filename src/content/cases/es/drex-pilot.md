@@ -10,10 +10,14 @@ tags: ["Drex", "CBDC", "Tokenización", "BPMN", "Plataformas reguladas"]
 challenge: "En la primera fase del piloto Drex, TecBan lideró un grupo multidisciplinario del consorcio en casos de uso de CPR verde. Cuando llegué, en enero de 2024, el siguiente paso era diseñar CPRs verdes y CRAs tokenizados, títulos de crédito e inversión del agronegocio, para que el equipo de desarrollo pudiera construirlos dentro de las reglas del Banco Central y de la CVM."
 solution: "Como analista de producto de activos digitales e innovación, trabajé en el lado de negocio de estos casos de uso. Junto con UX/UI, especialistas de negocio y las personas que conocían el proceso de emisión, mapeé los flujos en BPMN, los convertí en user stories y di forma al backlog para el equipo de desarrollo. También conduje la prototipación con UX/UI y las rutinas diarias con los desarrolladores."
 results:
+  - "Seleccionada por el Banco Central para el caso de uso de activos del agronegocio (CVM) de la fase 2, junto a MB y XP-Visa, en septiembre de 2024"
+  - "CPRs y CRAs tokenizados, más de uno de cada, emitidos y entregados en el piloto de la fase 2"
   - "Flujos de emisión de CPR verde y CRA tokenizados mapeados en BPMN y convertidos en un backlog listo para construir"
   - "Prototipos conducidos con UX/UI desde el discovery hasta el desarrollo"
   - "Trabajo conectado con Nexchain, la plataforma de tokenización de TecBan para la segunda fase del piloto, lanzada en julio de 2024 (siguiente caso)"
 sources:
+  - label: "Finsiders (sep 2024): el Banco Central publica los 13 casos de uso seleccionados para la fase 2 de Drex"
+    url: "https://finsidersbrasil.com.br/inovacao/bc-divulga-os-13-casos-de-uso-selecionados-para-a-nova-fase-do-drex"
   - label: "Banco Central do Brasil: Drex"
     url: "https://www.bcb.gov.br/estabilidadefinanceira/drex"
   - label: "Banco Central do Brasil: Drex pilot, phase 1 report (PDF, Portuguese)"

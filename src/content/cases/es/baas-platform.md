@@ -13,6 +13,7 @@ results:
   - "Nexchain lanzada al mercado en Blockchain.Rio, julio de 2024"
   - "Caso de uso real: beneficios escolares del Ayuntamiento de São Paulo para material y uniformes funcionando sobre la blockchain de Nexchain"
   - "Tamaño del programa, según TecBan: más de 1 millón de beneficiarios y más de R$1.000 millones movidos"
+  - "Prueba pública del MVP del caso de São Paulo entregada en diciembre de 2024"
 sources:
   - label: "TecBan (Jul 2024): TecBan launches Nexchain, infrastructure for the tokenized economy"
     url: "https://www.tecban.com.br/release/tecban-lanca-plataforma-de-infraestrutura-para-economia-tokenizada-e-ativos"
