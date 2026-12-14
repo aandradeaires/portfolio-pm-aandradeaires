@@ -44,7 +44,7 @@ const cases = await getCases(lang);
 
   <h2>{u.caseStudies}</h2>
   <p class="meta">{u.livingNote}</p>
-  <div class="grid">
+  <div class="grid case-grid">
     {cases.map((c) => <CaseCard lang={lang} slug={c.slug} data={c.data} />)}
   </div>
 

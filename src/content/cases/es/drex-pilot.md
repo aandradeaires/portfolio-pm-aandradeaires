@@ -2,7 +2,7 @@
 title: "Diseño de casos de uso de CPR verde y CRA tokenizados para el piloto Drex"
 label: "DREX · TOKENIZACIÓN · REGULADO"
 summary: "Analista de producto de activos digitales e innovación, en el lado de negocio de los títulos del agronegocio tokenizados (CPR verde y CRA) en el trabajo de TecBan en el piloto Drex del Banco Central de Brasil."
-role: "Business Product Owner, Digital Assets & Tokenization · TecBan"
+role: "Senior Business Product Owner, Digital Assets & Tokenization · TecBan"
 period: "ene 2024 – mar 2025"
 status: "in-progress"
 order: 2

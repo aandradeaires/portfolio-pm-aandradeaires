@@ -59,7 +59,7 @@ export const experience = [
   },
   {
     company: 'TecBan',
-    role: 'Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
+    role: 'Senior Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'jan 2024 – mar 2025',
     points: [
       'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
