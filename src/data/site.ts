@@ -7,14 +7,14 @@
 export const site = {
   name: 'Amanda Andrade Aires',
   role: 'AI Product Manager',
-  // Linha completa da headline do LinkedIn (aparece no topo da home)
-  headline: 'AI Workflow Automation & Product Ops · Payments, Card Networks & Tokenization (Drex)',
+  // Mesma linha de título do CV (aparece no topo da home)
+  headline: 'Platform & Data-Driven Products · Fintech & Payments Infrastructure',
   tagline:
     'I’m an AI Product Manager who designs AI workflows for product teams in financial platforms: card processing, payments, digital assets and tokenization. My legal background helps me turn regulatory and technical constraints into requirements engineers can build on.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
-    'Amanda Andrade Aires, AI Product Manager: AI workflow automation and product ops for financial platforms, payments, card networks and tokenization (Drex).',
-  location: 'Brazil · open to remote roles in Latin America, the US and Europe',
+    'Amanda Andrade Aires, AI Product Manager for platform and data-driven products in fintech and payments infrastructure: AI workflows, product ops, Drex and tokenization.',
+  location: 'Relocating to Brussels, Belgium · available immediately · open to hybrid or remote roles in Benelux, Spain and the Netherlands',
   linkedin: 'https://www.linkedin.com/in/amandaandradeaires',
   // Preencha quando tiver: link da newsletter no LinkedIn
   newsletter: '',
@@ -89,82 +89,41 @@ export const experience = [
       'Introduced agile practices and Kanban to legal services and created team KPIs.',
     ],
   },
+  {
+    company: 'Consulting',
+    role: 'Project Manager & Scrum Master',
+    period: 'Feb 2019 – Dec 2020',
+    points: [
+      'Facilitated agile ceremonies, backlog refinement and delivery metrics monitoring in digital projects.',
+      'Supported team organization and demand prioritization.',
+    ],
+  },
 ];
 
 // Certificações. status: 'done' (concluída) ou 'in-progress' (em andamento).
-// Quando passar numa prova: troque para 'done', apague "target" e
-// coloque o link da credencial em "url".
+// Quando passar numa prova: troque para 'done', troque "target" pelo ano
+// em "year" e cole o link da credencial em "url".
 export const certifications = [
-  {
-    name: 'AWS Certified Cloud Practitioner',
-    issuer: 'Amazon Web Services',
-    status: 'in-progress',
-    target: 'Dec 2026',
-    url: '',
-  },
-  {
-    name: 'Microsoft AI-901',
-    issuer: 'Microsoft',
-    status: 'in-progress',
-    target: 'Dec 2026',
-    url: '',
-  },
-  {
-    name: 'Google Cloud Generative AI Leader',
-    issuer: 'Google Cloud',
-    status: 'in-progress',
-    target: 'Jan 2027',
-    url: '',
-  },
-  {
-    name: 'AI Product Leaders',
-    issuer: 'Tera',
-    status: 'done',
-    target: '',
-    url: '',
-  },
-  {
-    name: 'Admitted to the Brazilian Bar (OAB/SP)',
-    issuer: 'Ordem dos Advogados do Brasil',
-    status: 'done',
-    target: '',
-    url: '',
-  },
-  {
-    name: 'CEAV Fundamentos',
-    issuer: 'ABcripto',
-    status: 'done',
-    target: '',
-    url: '',
-  },
-  {
-    // CONFERIR: troque pelos nomes exatos dos 2 cursos da INSEAD (ou separe em duas entradas)
-    name: 'Blockchain programs (2)',
-    issuer: 'INSEAD',
-    status: 'done',
-    target: '',
-    url: '',
-  },
-  {
-    name: 'Digital Product Leadership',
-    issuer: 'Tera',
-    status: 'done',
-    target: '',
-    url: '',
-  },
-  {
-    name: 'Digital Product Design',
-    issuer: 'Tera',
-    status: 'done',
-    target: '',
-    url: '',
-  },
-  {
-    // CONFERIR: nome exato do curso de pós e ano de conclusão
-    name: 'Postgraduate studies in software architecture, data and cybersecurity',
-    issuer: 'PUCPR',
-    status: 'done',
-    target: '',
-    url: '',
-  },
+  { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services', status: 'in-progress', target: 'Dec 2026', year: '', url: '' },
+  { name: 'Microsoft AI-901', issuer: 'Microsoft', status: 'in-progress', target: 'Dec 2026', year: '', url: '' },
+  { name: 'AI Product Leaders', issuer: 'Tera', status: 'done', target: '', year: '', url: '' },
+  { name: 'Blockchain and Business: Applications and Implications', issuer: 'INSEAD', status: 'done', target: '', year: '2025', url: '' },
+  { name: 'Transacting on the Blockchain', issuer: 'INSEAD', status: 'done', target: '', year: '2025', url: '' },
+  { name: 'CEAV Fundamentals (virtual assets specialist)', issuer: 'ABcripto', status: 'done', target: '', year: '2025', url: '' },
+  { name: 'Digital Product Leadership', issuer: 'Tera', status: 'done', target: '', year: '2024', url: '' },
+  { name: 'Digital Product Design', issuer: 'Tera', status: 'done', target: '', year: '2024', url: '' },
+  { name: 'Product Management', issuer: 'PM3', status: 'done', target: '', year: '2023', url: '' },
+  { name: 'Product Discovery', issuer: 'PM3', status: 'done', target: '', year: '2023', url: '' },
+  { name: 'Kanban Management Professional (KMP I)', issuer: 'Kanban University', status: 'done', target: '', year: '', url: '' },
+  { name: 'Professional Scrum Master (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '', url: '' },
+  { name: 'Professional Scrum Product Owner (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '', url: '' },
+];
+
+// Formação (mesma do CV)
+export const education = [
+  { name: 'Postgraduate Specialization in Software Architecture, Data Science and Cybersecurity', school: 'PUC-PR', year: 'expected 2026' },
+  { name: 'Technology Degree in Information Security', school: 'FMU', year: 'expected 2026' },
+  { name: 'Postgraduate Specialization in Fintechs and Payment Methods', school: 'FGV-SP', year: '2022' },
+  { name: 'Postgraduate Specialization in Digital Law, Compliance and Electronic Taxation', school: 'FGV-SP / Damásio', year: '2017' },
+  { name: 'Bachelor’s Degree in Law · admitted to the Brazilian Bar (OAB/SP)', school: 'Universidade da Amazônia', year: '2015' },
 ];
