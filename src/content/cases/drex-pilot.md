@@ -1,26 +1,31 @@
 ---
-title: "Tokenized agribusiness assets in the Drex pilot"
+title: "Designing tokenized green CPR and CRA use cases for the Drex pilot"
 label: "DREX · TOKENIZATION · REGULATED"
-summary: "Product owner in a consortium of the Brazilian Central Bank's Drex (CBDC) pilot, second phase, working on agribusiness assets: CPR and green CRA."
+summary: "Business PM for tokenized agribusiness securities (green CPR and CRA) in TecBan's work on the Brazilian Central Bank's Drex pilot."
 role: "Senior Product & New Business Analyst · TecBan"
-period: "2024 – 2025"
+period: "Jan 2024 – Mar 2025"
 status: "in-progress"
 order: 2
-tags: ["Drex", "CBDC", "Tokenization", "Regulated platforms"]
-challenge: "The second phase of the Drex pilot asked consortia to test real use cases on the Central Bank's platform. Ours focused on agribusiness assets (CPR and green CRA), where every product decision had to fit Central Bank and CVM guidelines."
-solution: "As product owner in the consortium, I helped structure the roadmap under those guidelines, ran discoveries and requirements for the use cases, and coordinated functional and high-fidelity prototypes with design, engineering and business analysis. I ran the agile ceremonies and tracked use-case KPIs."
-# PREENCHER: um resultado público (ex.: marco do piloto concluído, data, link do Banco Central)
+tags: ["Drex", "CBDC", "Tokenization", "BPMN", "Regulated platforms"]
+challenge: "In the first phase of Brazil's Drex pilot, TecBan led a multidisciplinary consortium group working on green CPR use cases. When I joined in January 2024, the next step was to design tokenized green CPRs and CRAs, agribusiness credit and investment securities, so the development team could build them within Central Bank and CVM rules."
+solution: "I worked as the business PM for these use cases. Together with UX/UI, business specialists and the people who knew the issuance process, I mapped the flows in BPMN, turned them into user stories and shaped the backlog for the development team. I also ran the prototyping with UX/UI and the day-to-day routines with the developers."
 results:
-  - "Use cases for CPR and green CRA taken from discovery to prototype"
-  - "Roadmap structured under Central Bank and CVM guidelines"
-  - "Use-case KPIs tracked for the consortium"
-sources: []
+  - "Issuance flows for tokenized green CPR and CRA mapped in BPMN and turned into a buildable backlog"
+  - "Prototypes run with UX/UI from discovery into development"
+  - "Work connected to Nexchain, TecBan's tokenization platform for the pilot's second phase, launched in July 2024 (next case)"
+sources:
+  - label: "Banco Central do Brasil: Drex"
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/drex"
+  - label: "Banco Central do Brasil: Drex pilot, phase 1 report (PDF, Portuguese)"
+    url: "https://www.bcb.gov.br/content/estabilidadefinanceira/real_digital_docs/piloto/Relatorio_Drex_piloto_fase_1.pdf"
+  - label: "Valor Econômico (Sep 2023): TecBan-led consortium installs its node in Drex"
+    url: "https://valor.globo.com/financas/criptomoedas/noticia/2023/09/22/consrcio-liderado-pela-tecban-instala-n-no-drex.ghtml"
+  - label: "TecBan: selected for the project"
+    url: "https://www.tecban.com.br/release/tecban-amplia-inovacao-em-novas-plataformas-e-e-selecionada-para-o-projeto"
+  - label: "TecBan: Brazilian financial market advances in the tokenized economy"
+    url: "https://www.tecban.com.br/release/mercado-financeiro-brasileiro-avanca-no-protagonismo-da-economia-tokenizada"
+  - label: "Cantarino Brasileiro: Drex pilot projects launch a test sandbox"
+    url: "https://cantarinobrasileiro.com.br/projetos-selecionadas-para-piloto-do-real-digital-lancam-sandbox-para-testes/"
 ---
 
-> The full write-up is in progress, based on public sources about the pilot and my own role in it.
-
-## What the full case will cover
-
-- How a regulated pilot shapes product decisions: what the regulator fixes and what the consortium decides.
-- The use case, from requirement to prototype.
-- What I would do differently.
+> The full write-up is in progress, based on the public sources below and my own role in the work.

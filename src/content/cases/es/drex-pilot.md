@@ -1,25 +1,31 @@
 ---
-title: "Activos agrícolas tokenizados en el piloto Drex"
+title: "Diseño de casos de uso de CPR verde y CRA tokenizados para el piloto Drex"
 label: "DREX · TOKENIZACIÓN · REGULADO"
-summary: "Product owner en un consorcio del piloto Drex (CBDC) del Banco Central de Brasil, segunda fase, con activos agrícolas: CPR y CRA verde."
-role: "Senior Product & New Business Analyst · TecBan"
-period: "2024 – 2025"
+summary: "PM de negocio de títulos del agronegocio tokenizados (CPR verde y CRA) en el trabajo de TecBan en el piloto Drex del Banco Central de Brasil."
+role: "Analista Sénior de Producto y Nuevos Negocios · TecBan"
+period: "ene 2024 – mar 2025"
 status: "in-progress"
 order: 2
-tags: ["Drex", "CBDC", "Tokenización", "Plataformas reguladas"]
-challenge: "La segunda fase del piloto Drex pidió a los consorcios probar casos de uso reales en la plataforma del Banco Central. El nuestro se centró en activos agrícolas (CPR y CRA verde), donde cada decisión de producto tenía que encajar en las directrices del Banco Central y de la CVM."
-solution: "Como product owner del consorcio, ayudé a estructurar el roadmap dentro de esas directrices, conduje discoveries y requisitos de los casos de uso y coordiné prototipos funcionales y de alta fidelidad con diseño, ingeniería y análisis de negocio. Conduje las ceremonias ágiles y seguí los KPIs de los casos de uso."
+tags: ["Drex", "CBDC", "Tokenización", "BPMN", "Plataformas reguladas"]
+challenge: "En la primera fase del piloto Drex, TecBan lideró un grupo multidisciplinario del consorcio en casos de uso de CPR verde. Cuando llegué, en enero de 2024, el siguiente paso era diseñar CPRs verdes y CRAs tokenizados, títulos de crédito e inversión del agronegocio, para que el equipo de desarrollo pudiera construirlos dentro de las reglas del Banco Central y de la CVM."
+solution: "Trabajé como PM de negocio de estos casos de uso. Junto con UX/UI, especialistas de negocio y las personas que conocían el proceso de emisión, mapeé los flujos en BPMN, los convertí en user stories y di forma al backlog para el equipo de desarrollo. También conduje la prototipación con UX/UI y las rutinas diarias con los desarrolladores."
 results:
-  - "Casos de uso de CPR y CRA verde llevados del discovery al prototipo"
-  - "Roadmap estructurado dentro de las directrices del Banco Central y de la CVM"
-  - "KPIs de los casos de uso seguidos para el consorcio"
-sources: []
+  - "Flujos de emisión de CPR verde y CRA tokenizados mapeados en BPMN y convertidos en un backlog listo para construir"
+  - "Prototipos conducidos con UX/UI desde el discovery hasta el desarrollo"
+  - "Trabajo conectado con Nexchain, la plataforma de tokenización de TecBan para la segunda fase del piloto, lanzada en julio de 2024 (siguiente caso)"
+sources:
+  - label: "Banco Central do Brasil: Drex"
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/drex"
+  - label: "Banco Central do Brasil: Drex pilot, phase 1 report (PDF, Portuguese)"
+    url: "https://www.bcb.gov.br/content/estabilidadefinanceira/real_digital_docs/piloto/Relatorio_Drex_piloto_fase_1.pdf"
+  - label: "Valor Econômico (Sep 2023): TecBan-led consortium installs its node in Drex"
+    url: "https://valor.globo.com/financas/criptomoedas/noticia/2023/09/22/consrcio-liderado-pela-tecban-instala-n-no-drex.ghtml"
+  - label: "TecBan: selected for the project"
+    url: "https://www.tecban.com.br/release/tecban-amplia-inovacao-em-novas-plataformas-e-e-selecionada-para-o-projeto"
+  - label: "TecBan: Brazilian financial market advances in the tokenized economy"
+    url: "https://www.tecban.com.br/release/mercado-financeiro-brasileiro-avanca-no-protagonismo-da-economia-tokenizada"
+  - label: "Cantarino Brasileiro: Drex pilot projects launch a test sandbox"
+    url: "https://cantarinobrasileiro.com.br/projetos-selecionadas-para-piloto-do-real-digital-lancam-sandbox-para-testes/"
 ---
 
-> La versión completa está en preparación, a partir de fuentes públicas sobre el piloto y de mi propio papel en él.
-
-## Qué cubrirá el caso completo
-
-- Cómo un piloto regulado da forma a las decisiones de producto: qué fija el regulador y qué decide el consorcio.
-- El caso de uso, del requisito al prototipo.
-- Qué haría diferente.
+> La versión completa está en preparación, basada en las fuentes públicas de abajo y en mi rol en el trabajo.

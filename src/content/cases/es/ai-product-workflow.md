@@ -8,7 +8,7 @@ status: "in-progress"
 order: 1
 tags: ["Automatización de workflows con IA", "Operaciones de producto", "PRD", "Mermaid"]
 challenge: "Una plataforma de procesamiento de tarjetas que opera en cerca de 8 países recibe demandas marcadas por los mandatos de las marcas de tarjetas y la regulación local. Antes de convertirse en PRDs, esas demandas llegan con formatos y niveles de detalle distintos, y cada PM tiene que reconstruir el mismo contexto a mano."
-solution: "Diseñé el proceso upstream que los PMs usan para llevar las demandas desde la entrada hasta el PRD y construí encima un workflow con IA, tres veces, a medida que cambiaban nuestras herramientas: primero un asistente de chat, después agentes dentro de nuestra herramienta de gestión de trabajo y ahora un agente de programación con IA que trabaja sobre documentos, diagramas y repositorios. Redacta PRDs con flujos en Mermaid y ayuda a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería."
+solution: "Diseñé el proceso upstream que los PMs usan para llevar las demandas desde la entrada hasta el PRD y construí encima un workflow con IA, tres veces, a medida que cambiaban nuestras herramientas: primero asistentes conversacionales en GPT que ayudaban a los PMs a escribir PRDs, después agentes de Rovo dentro de Jira y Confluence y ahora un agente de programación con IA que trabaja sobre documentos, diagramas y repositorios. Redacta PRDs con flujos en Mermaid y ayuda a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería."
 results:
   - "Un único proceso de la entrada al PRD usado por el equipo de producto"
   - "Tiempo ahorrado medido en días y horas con métricas de proceso definidas"

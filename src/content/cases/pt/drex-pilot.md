@@ -1,25 +1,31 @@
 ---
-title: "Ativos do agronegócio tokenizados no piloto Drex"
+title: "Desenho de casos de uso de CPR verde e CRA tokenizados para o piloto do Drex"
 label: "DREX · TOKENIZAÇÃO · REGULADO"
-summary: "Product owner em um consórcio do piloto Drex (CBDC) do Banco Central, segunda fase, com ativos do agronegócio: CPR e CRA verde."
-role: "Senior Product & New Business Analyst · TecBan"
-period: "2024 – 2025"
+summary: "PM de negócio de títulos do agronegócio tokenizados (CPR verde e CRA) no trabalho da TecBan no piloto Drex do Banco Central."
+role: "Analista Sênior de Produtos e Novos Negócios · TecBan"
+period: "jan 2024 – mar 2025"
 status: "in-progress"
 order: 2
-tags: ["Drex", "CBDC", "Tokenização", "Plataformas reguladas"]
-challenge: "A segunda fase do piloto Drex pediu aos consórcios que testassem casos de uso reais na plataforma do Banco Central. O nosso focou em ativos do agronegócio (CPR e CRA verde), em que cada decisão de produto precisava caber nas diretrizes do Banco Central e da CVM."
-solution: "Como product owner do consórcio, ajudei a estruturar o roadmap dentro dessas diretrizes, conduzi discoveries e requisitos dos casos de uso e coordenei protótipos funcionais e de alta fidelidade com design, engenharia e análise de negócio. Conduzi as cerimônias ágeis e acompanhei os KPIs dos casos de uso."
+tags: ["Drex", "CBDC", "Tokenização", "BPMN", "Plataformas reguladas"]
+challenge: "Na primeira fase do piloto Drex, a TecBan liderou um grupo multidisciplinar do consórcio em casos de uso de CPR verde. Quando entrei, em janeiro de 2024, o próximo passo era desenhar CPRs verdes e CRAs tokenizados, títulos de crédito e investimento do agronegócio, para que o time de desenvolvimento pudesse construí-los dentro das regras do Banco Central e da CVM."
+solution: "Atuei como PM de negócio desses casos de uso. Com UX/UI, especialistas de negócio e as pessoas que conheciam o processo de emissão, mapeei os fluxos em BPMN, transformei-os em user stories e formatei o backlog para o time de desenvolvimento. Também conduzi a prototipação com UX/UI e as rotinas do dia a dia com os desenvolvedores."
 results:
-  - "Casos de uso de CPR e CRA verde levados do discovery ao protótipo"
-  - "Roadmap estruturado dentro das diretrizes do Banco Central e da CVM"
-  - "KPIs dos casos de uso acompanhados para o consórcio"
-sources: []
+  - "Fluxos de emissão de CPR verde e CRA tokenizados mapeados em BPMN e transformados em backlog pronto para construção"
+  - "Protótipos conduzidos com UX/UI do discovery ao desenvolvimento"
+  - "Trabalho ligado à Nexchain, plataforma de tokenização da TecBan para a segunda fase do piloto, lançada em julho de 2024 (próximo case)"
+sources:
+  - label: "Banco Central do Brasil: Drex"
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/drex"
+  - label: "Banco Central do Brasil: Drex pilot, phase 1 report (PDF, Portuguese)"
+    url: "https://www.bcb.gov.br/content/estabilidadefinanceira/real_digital_docs/piloto/Relatorio_Drex_piloto_fase_1.pdf"
+  - label: "Valor Econômico (Sep 2023): TecBan-led consortium installs its node in Drex"
+    url: "https://valor.globo.com/financas/criptomoedas/noticia/2023/09/22/consrcio-liderado-pela-tecban-instala-n-no-drex.ghtml"
+  - label: "TecBan: selected for the project"
+    url: "https://www.tecban.com.br/release/tecban-amplia-inovacao-em-novas-plataformas-e-e-selecionada-para-o-projeto"
+  - label: "TecBan: Brazilian financial market advances in the tokenized economy"
+    url: "https://www.tecban.com.br/release/mercado-financeiro-brasileiro-avanca-no-protagonismo-da-economia-tokenizada"
+  - label: "Cantarino Brasileiro: Drex pilot projects launch a test sandbox"
+    url: "https://cantarinobrasileiro.com.br/projetos-selecionadas-para-piloto-do-real-digital-lancam-sandbox-para-testes/"
 ---
 
-> A versão completa está em preparação, a partir de fontes públicas sobre o piloto e do meu papel nele.
-
-## O que o case completo vai cobrir
-
-- Como um piloto regulado molda as decisões de produto: o que o regulador fixa e o que o consórcio decide.
-- O caso de uso, do requisito ao protótipo.
-- O que eu faria diferente.
+> A versão completa está em preparação, com base nas fontes públicas abaixo e no meu papel no trabalho.

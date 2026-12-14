@@ -1,19 +1,20 @@
 ---
-title: "Flujo de entrega y métricas para hasta siete squads"
-label: "PRODUCT OPS · MÉTRICAS · SAAS B2B"
-summary: "Coordiné el flujo de entrega de hasta siete squads multifuncionales en una plataforma SaaS B2B y convertí las métricas de los squads en insights para el liderazgo."
-role: "Agile Analyst · Agrotools"
-period: "2022 – 2024"
+title: "De ~90 a ~10 días: flujo de entrega y métricas ágiles para squads de infraestructura"
+label: "PRODUCT OPS · MÉTRICAS ÁGILES · SAAS B2B"
+summary: "Como analista ágil, estructuré la rutina de entrega y las métricas ágiles de squads de APIs y back-end en una plataforma SaaS B2B cuyos datos territoriales consultan las grandes instituciones financieras antes de conceder crédito."
+role: "Analista Ágil · Agrotools"
+period: "abr 2022 – ene 2024"
 status: "in-progress"
-order: 4
-tags: ["Operaciones de producto", "Métricas", "Lead time", "Automatización"]
-challenge: "Hasta siete squads multifuncionales de dos unidades de negocio entregaban sobre la misma plataforma SaaS B2B, y el liderazgo necesitaba una visión común de cómo fluía el trabajo. La creación de entornos en el recorrido de compra del marketplace también era un paso manual que frenaba la entrega."
-solution: "Coordiné el flujo de entrega de estos squads, liderando cuatro directamente, y ayudé a definir métricas de los squads (lead time, velocity, throughput) que convertí en insights para el liderazgo. También ayudé a automatizar la creación de entornos en el recorrido de compra del marketplace y apoyé a product owners, UX y desarrolladores en la escritura de historias de usuario."
+order: 5
+tags: ["Product Operations", "Métricas ágiles", "Lead time", "Azure DevOps"]
+challenge: "Agrotools ofrece datos territoriales que grandes instituciones financieras consultan antes de conceder crédito al agronegocio. Sus squads de infraestructura, casi todas de APIs y back-end, tenían ítems esperando más de un año en el backlog y ninguna visión compartida y regular de cómo avanzaba el trabajo hacia las fechas acordadas."
+solution: "Durante unos 20 meses trabajé con hasta siete squads, cuatro de ellas a diario, apoyando a cuatro product owners. Con el equipo creamos un flujo de rutina que conectaba POs, desarrolladores, QA y UX/UI. Implementé las métricas ágiles (lead time, cycle time, velocidad, tiempo en cada estado) en un panel de Azure DevOps, escribí mis propias queries y gráficos para seguir las fechas de entrega, revisaba el refinamiento y las dependencias, conducía la planificación de los desarrolladores y cubría el rol de PO en vacaciones. Revisábamos las métricas a diario con el equipo y yo las reportaba al liderazgo cada semana."
 results:
-  - "Métricas de entrega compartidas entre hasta siete squads"
-  - "Métricas convertidas en insights regulares para el liderazgo"
-  - "Creación de entornos automatizada, con menor lead time de configuración"
+  - "Lead time de desarrollo reducido de unos 90 a unos 10 días por ítem"
+  - "Sprints de unos 20 ítems, planificados con el equipo y entregados según lo acordado"
+  - "Un panel en Azure DevOps usado a diario por las squads y semanalmente por el liderazgo"
+  - "Más de tres prototipos del sitio web y del marketplace entregados por el equipo"
 sources: []
 ---
 
-> La versión completa está en preparación.
+> Yo era la analista ágil, no la product owner: mi trabajo era dar a las squads las condiciones para entregar sin bloqueos. Las cifras de arriba son resultados del equipo en ese periodo.

@@ -1,20 +1,28 @@
 ---
-title: "Launching a Blockchain-as-a-Service platform for B2B and B2B2C clients"
-label: "PLATFORM · DIGITAL ASSETS · B2B"
-summary: "Product manager and product owner of a B2B and B2B2C Blockchain-as-a-Service platform: vision, roadmap, client demos, pricing studies and launch."
+title: "Nexchain: launching a tokenization platform with a live public-benefits use case"
+label: "PLATFORM · TOKENIZATION · B2B"
+summary: "Product manager and product owner of Nexchain, TecBan's Blockchain-as-a-Service platform for the tokenized economy and digital assets, launched in July 2024."
 role: "Senior Product & New Business Analyst · TecBan"
 period: "2024 – 2025"
 status: "in-progress"
 order: 3
-tags: ["B2B platform", "Digital Assets", "Pricing", "Go-to-market"]
-challenge: "Financial institutions and companies needed a way to use blockchain without building their own infrastructure. The platform needed a clear product vision, a price and a path to launch."
-solution: "As product manager and product owner, I built the vision and roadmap with leadership, managed internal and external stakeholders, led client demos and ran pricing studies. I supported the launch with marketing and the prototyping with UX, and helped define OKRs and KPIs."
-# PREENCHER: resultado público (lançamento, clientes, matéria da Nexchain)
+tags: ["B2B platform", "Blockchain-as-a-Service", "Tokenization", "Go-to-market"]
+challenge: "Financial institutions and companies wanted to use blockchain and tokenization, and even simulate Drex pilot operations, without building their own infrastructure. TecBan needed a platform that could go to market and prove itself in a real use case."
+solution: "As product manager and product owner, I built the vision and roadmap with leadership, managed internal and external stakeholders, led client demos and ran pricing studies. I supported the launch with marketing and the prototyping with UX, helped define OKRs and KPIs, and worked on the launch use case with Personal Card: São Paulo school benefits tokenized on Nexchain and spent by families through a mobile app at accredited stores, end to end."
+# CONFERIR: datas do piloto (ela disse dez/2024–jan/2025; o release da TecBan de jul/2024 já cita o uso)
 results:
-  - "Product vision and roadmap defined with leadership"
-  - "Pricing studies and client demos to support the launch"
-  - "OKRs and KPIs defined for the platform"
-sources: []
+  - "Nexchain launched to the market at Blockchain.Rio, July 2024"
+  - "Live use case: São Paulo municipal school benefits for supplies and uniforms running on Nexchain's blockchain"
+  - "Program size, as published by TecBan: over 1 million beneficiaries and more than R$1 billion moved"
+sources:
+  - label: "TecBan (Jul 2024): TecBan launches Nexchain, infrastructure for the tokenized economy"
+    url: "https://www.tecban.com.br/release/tecban-lanca-plataforma-de-infraestrutura-para-economia-tokenizada-e-ativos"
+  - label: "TecBan blog: Nexchain, a tokenization platform for Drex"
+    url: "https://www.tecban.com.br/blog/nexchain-tecban-cria-plataforma-de-tokenizacao-de-ativos-para-o-drex"
+  - label: "Valor Econômico (Jul 2024): TecBan creates tokenization infrastructure for Drex"
+    url: "https://valor.globo.com/financas/criptomoedas/noticia/2024/07/23/tecban-cria-plataforma-de-infraestrutura-de-tokenizao-para-o-drex.ghtml"
+  - label: "Personal Card: São Paulo school kit program"
+    url: "https://kitescolar.personalcard.com.br/sao-paulo/"
 ---
 
-> The full write-up is in progress, based on public material about the platform and my own role in it.
+> The full write-up is in progress, based on the public sources below and my own role in the work.

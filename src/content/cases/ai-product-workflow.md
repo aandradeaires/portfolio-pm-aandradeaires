@@ -8,7 +8,7 @@ status: "in-progress"
 order: 1
 tags: ["AI workflow automation", "Product Operations", "PRD", "Mermaid"]
 challenge: "A card processing platform operating in around 8 countries receives demands shaped by card scheme mandates and local regulation. Before becoming PRDs, those demands arrive in different formats and levels of detail, and every PM has to rebuild the same context by hand."
-solution: "I designed the upstream process PMs use to move demands from intake to PRD, and built an AI-assisted workflow on top of it three times as our tools changed: first a chat assistant, then agents inside our work-management tool, and now an AI coding agent that works over documents, diagrams and repositories. It drafts PRDs with Mermaid flows and helps reverse-engineer platform behavior from engineering documents."
+solution: "I designed the upstream process PMs use to move demands from intake to PRD, and built an AI-assisted workflow on top of it three times as our tools changed: first conversational GPT assistants that helped PMs write PRDs, then Rovo agents inside Jira and Confluence, and now an AI coding agent that works over documents, diagrams and repositories. It drafts PRDs with Mermaid flows and helps reverse-engineer platform behavior from engineering documents."
 # PREENCHER: quando tiver o número, troque o 2º resultado por algo como
 # "Around X hours saved per PRD (from Y days to Z days)".
 results:
