@@ -1,14 +1,14 @@
 ---
 title: "Desenho de casos de uso de CPR verde e CRA tokenizados para o piloto do Drex"
 label: "DREX · TOKENIZAÇÃO · REGULADO"
-summary: "PM de negócio de títulos do agronegócio tokenizados (CPR verde e CRA) no trabalho da TecBan no piloto Drex do Banco Central."
+summary: "Analista de produtos de ativos digitais e inovação, no lado de negócio dos títulos do agronegócio tokenizados (CPR verde e CRA) no trabalho da TecBan no piloto Drex do Banco Central."
 role: "Analista Sênior de Produtos e Novos Negócios · TecBan"
 period: "jan 2024 – mar 2025"
 status: "in-progress"
 order: 2
 tags: ["Drex", "CBDC", "Tokenização", "BPMN", "Plataformas reguladas"]
 challenge: "Na primeira fase do piloto Drex, a TecBan liderou um grupo multidisciplinar do consórcio em casos de uso de CPR verde. Quando entrei, em janeiro de 2024, o próximo passo era desenhar CPRs verdes e CRAs tokenizados, títulos de crédito e investimento do agronegócio, para que o time de desenvolvimento pudesse construí-los dentro das regras do Banco Central e da CVM."
-solution: "Atuei como PM de negócio desses casos de uso. Com UX/UI, especialistas de negócio e as pessoas que conheciam o processo de emissão, mapeei os fluxos em BPMN, transformei-os em user stories e formatei o backlog para o time de desenvolvimento. Também conduzi a prototipação com UX/UI e as rotinas do dia a dia com os desenvolvedores."
+solution: "Como analista de produtos de ativos digitais e inovação, atuei no lado de negócio desses casos de uso. Com UX/UI, especialistas de negócio e as pessoas que conheciam o processo de emissão, mapeei os fluxos em BPMN, transformei-os em user stories e formatei o backlog para o time de desenvolvimento. Também conduzi a prototipação com UX/UI e as rotinas do dia a dia com os desenvolvedores."
 results:
   - "Fluxos de emissão de CPR verde e CRA tokenizados mapeados em BPMN e transformados em backlog pronto para construção"
   - "Protótipos conduzidos com UX/UI do discovery ao desenvolvimento"

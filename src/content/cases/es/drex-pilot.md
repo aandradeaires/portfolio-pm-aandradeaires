@@ -1,14 +1,14 @@
 ---
 title: "Diseño de casos de uso de CPR verde y CRA tokenizados para el piloto Drex"
 label: "DREX · TOKENIZACIÓN · REGULADO"
-summary: "PM de negocio de títulos del agronegocio tokenizados (CPR verde y CRA) en el trabajo de TecBan en el piloto Drex del Banco Central de Brasil."
+summary: "Analista de producto de activos digitales e innovación, en el lado de negocio de los títulos del agronegocio tokenizados (CPR verde y CRA) en el trabajo de TecBan en el piloto Drex del Banco Central de Brasil."
 role: "Analista Sénior de Producto y Nuevos Negocios · TecBan"
 period: "ene 2024 – mar 2025"
 status: "in-progress"
 order: 2
 tags: ["Drex", "CBDC", "Tokenización", "BPMN", "Plataformas reguladas"]
 challenge: "En la primera fase del piloto Drex, TecBan lideró un grupo multidisciplinario del consorcio en casos de uso de CPR verde. Cuando llegué, en enero de 2024, el siguiente paso era diseñar CPRs verdes y CRAs tokenizados, títulos de crédito e inversión del agronegocio, para que el equipo de desarrollo pudiera construirlos dentro de las reglas del Banco Central y de la CVM."
-solution: "Trabajé como PM de negocio de estos casos de uso. Junto con UX/UI, especialistas de negocio y las personas que conocían el proceso de emisión, mapeé los flujos en BPMN, los convertí en user stories y di forma al backlog para el equipo de desarrollo. También conduje la prototipación con UX/UI y las rutinas diarias con los desarrolladores."
+solution: "Como analista de producto de activos digitales e innovación, trabajé en el lado de negocio de estos casos de uso. Junto con UX/UI, especialistas de negocio y las personas que conocían el proceso de emisión, mapeé los flujos en BPMN, los convertí en user stories y di forma al backlog para el equipo de desarrollo. También conduje la prototipación con UX/UI y las rutinas diarias con los desarrolladores."
 results:
   - "Flujos de emisión de CPR verde y CRA tokenizados mapeados en BPMN y convertidos en un backlog listo para construir"
   - "Prototipos conducidos con UX/UI desde el discovery hasta el desarrollo"

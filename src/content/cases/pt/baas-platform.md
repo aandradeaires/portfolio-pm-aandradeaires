@@ -8,7 +8,7 @@ status: "in-progress"
 order: 3
 tags: ["Plataforma B2B", "Blockchain-as-a-Service", "Tokenização", "Go-to-market"]
 challenge: "Instituições financeiras e empresas queriam usar blockchain e tokenização, e até simular operações do piloto Drex, sem construir infraestrutura própria. A TecBan precisava de uma plataforma que fosse ao mercado e se provasse num caso de uso real."
-solution: "Como product manager e product owner, construí a visão e o roadmap com a liderança, fiz a gestão de stakeholders internos e externos, conduzi demos para clientes e estudos de precificação. Apoiei o lançamento com marketing e a prototipação com UX, ajudei a definir OKRs e KPIs e trabalhei no caso de uso de lançamento com a Personal Card: benefícios escolares de São Paulo tokenizados na Nexchain e usados pelas famílias pelo celular em lojas credenciadas, de ponta a ponta."
+solution: "Como analista de produtos no papel de product owner, construí a visão e o roadmap com a liderança, fiz a gestão de stakeholders internos e externos, conduzi demos para clientes e estudos de precificação. Apoiei o lançamento com marketing e a prototipação com UX, ajudei a definir OKRs e KPIs e trabalhei no caso de uso de lançamento com a Personal Card: benefícios escolares de São Paulo tokenizados na Nexchain e usados pelas famílias pelo celular em lojas credenciadas, de ponta a ponta."
 results:
   - "Nexchain lançada ao mercado no Blockchain.Rio, julho de 2024"
   - "Caso de uso real: benefícios escolares da Prefeitura de São Paulo para material e uniforme rodando na blockchain da Nexchain"

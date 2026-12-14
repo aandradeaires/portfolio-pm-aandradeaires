@@ -1,14 +1,14 @@
 ---
 title: "Designing tokenized green CPR and CRA use cases for the Drex pilot"
 label: "DREX · TOKENIZATION · REGULATED"
-summary: "Business PM for tokenized agribusiness securities (green CPR and CRA) in TecBan's work on the Brazilian Central Bank's Drex pilot."
+summary: "Product analyst for digital assets and innovation, on the business side of tokenized agribusiness securities (green CPR and CRA) in TecBan's work on the Brazilian Central Bank's Drex pilot."
 role: "Senior Product & New Business Analyst · TecBan"
 period: "Jan 2024 – Mar 2025"
 status: "in-progress"
 order: 2
 tags: ["Drex", "CBDC", "Tokenization", "BPMN", "Regulated platforms"]
 challenge: "In the first phase of Brazil's Drex pilot, TecBan led a multidisciplinary consortium group working on green CPR use cases. When I joined in January 2024, the next step was to design tokenized green CPRs and CRAs, agribusiness credit and investment securities, so the development team could build them within Central Bank and CVM rules."
-solution: "I worked as the business PM for these use cases. Together with UX/UI, business specialists and the people who knew the issuance process, I mapped the flows in BPMN, turned them into user stories and shaped the backlog for the development team. I also ran the prototyping with UX/UI and the day-to-day routines with the developers."
+solution: "As the product analyst for digital assets and innovation, I worked on the business side of these use cases. Together with UX/UI, business specialists and the people who knew the issuance process, I mapped the flows in BPMN, turned them into user stories and shaped the backlog for the development team. I also ran the prototyping with UX/UI and the day-to-day routines with the developers."
 results:
   - "Issuance flows for tokenized green CPR and CRA mapped in BPMN and turned into a buildable backlog"
   - "Prototypes run with UX/UI from discovery into development"

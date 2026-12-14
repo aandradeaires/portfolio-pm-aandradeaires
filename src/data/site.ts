@@ -69,7 +69,7 @@ export const experience = [
     role: 'Senior Product & New Business Analyst · Digital Assets, CBDC, Drex',
     period: 'Jan 2024 – Mar 2025',
     points: [
-      'Product owner in a Drex pilot consortium (second phase, agribusiness assets: CPR and green CRA): discovery, requirements, prototypes, agile ceremonies and use-case KPIs.',
+      'Business-side product analyst for Drex pilot use cases (second phase, tokenized agribusiness assets: green CPR and CRA): BPMN flows, user stories, prototypes with UX/UI and routines with developers.',
       'Product manager and product owner of a Blockchain-as-a-Service platform (B2B and B2B2C): vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
     ],
   },
@@ -84,11 +84,11 @@ export const experience = [
   },
   {
     company: 'VilelaCoelho',
-    role: 'Associate Lawyer & Legal Project Manager',
+    role: 'Associate Lawyer',
     period: 'Apr 2021 – Apr 2022',
     points: [
-      'Legal advice in digital law, contracts and data protection, including technology and digital-asset business models.',
-      'Introduced agile practices and Kanban to legal services and created team KPIs.',
+      'Legal consultant on copyright projects for NFTs and the gaming market, plus digital law, contracts and data protection.',
+      'Implemented agile legal management at the firm: Kanban workflows, lead time and cycle time, and agile delivery to clients.',
     ],
   },
   {
