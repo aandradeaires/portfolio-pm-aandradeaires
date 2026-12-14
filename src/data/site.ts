@@ -36,7 +36,7 @@ export const focusAreas = [
   },
   {
     title: 'Payments, card networks & tokenization',
-    text: 'Card processing in around 8 countries, including card scheme mandates; Drex (Brazilian CBDC) and tokenization. Turning regulation into buildable requirements.',
+    text: 'Card processing in 9 countries, including card scheme mandates; Drex (Brazilian CBDC) and tokenization. Turning regulation into buildable requirements.',
   },
 ];
 
@@ -47,7 +47,7 @@ export const experience = [
     role: 'Product Strategy & Operations Specialist',
     period: 'Feb 2026 – present',
     points: [
-      'Support product strategy for a card processing platform operating in around 8 countries, covering card scheme mandates and local regulation.',
+      'Support product strategy for a card processing platform operating in 9 countries, covering card scheme mandates and local regulation.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
       'Designed and run the upstream process PMs use to move demands from intake to PRD.',
       'Built the team’s AI-assisted product workflow three times as tools changed, including PRDs with Mermaid flows and reverse engineering of platform behavior from engineering documents and diagrams.',
@@ -128,7 +128,7 @@ export const certifications = [
 
 // Texto longo da página About
 export const aboutParagraphs = [
-  'Today I support product strategy and operations for a card processing platform operating in around 8 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
+  'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
   'I have built our AI-assisted product workflow three times as our tools changed: first with a chat assistant, then with agents inside our work-management tool, and now with an AI coding agent. Along the way I learned to reverse-engineer platform behavior from engineering documents and diagrams, write PRDs with Mermaid flows, and measure the time the workflow saves in days and hours.',
   'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain-as-a-Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
@@ -145,7 +145,7 @@ export const education = [
 // Números da home (só fatos que estão no CV)
 export const stats = [
   { value: '5+', label: 'years in product, agile delivery and product ops' },
-  { value: '~8', label: 'countries on the card platform I support' },
+  { value: '9', label: 'countries on the card platform I support' },
   { value: '3×', label: 'AI product workflow rebuilt as tools changed' },
   { value: '7', label: 'cross-functional squads in one delivery flow at Agrotools' },
 ];

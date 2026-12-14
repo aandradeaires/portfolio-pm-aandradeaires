@@ -22,12 +22,12 @@ export const focusAreas = [
   },
   {
     title: 'Pagos, redes de tarjetas y tokenización',
-    text: 'Procesamiento de tarjetas en cerca de 8 países, incluidos los mandatos de las marcas de tarjetas; Drex (CBDC de Brasil) y tokenización. Convertir la regulación en requisitos construibles.',
+    text: 'Procesamiento de tarjetas en 9 países, incluidos los mandatos de las marcas de tarjetas; Drex (CBDC de Brasil) y tokenización. Convertir la regulación en requisitos construibles.',
   },
 ];
 
 export const aboutParagraphs = [
-  'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en cerca de 8 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
+  'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
   'Construí tres veces nuestro workflow de producto con IA a medida que cambiaban las herramientas: primero con un asistente de chat, después con agentes dentro de nuestra herramienta de gestión de trabajo y ahora con un agente de programación con IA. En el camino aprendí a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería, a escribir PRDs con flujos en Mermaid y a medir en días y horas el tiempo que ahorra el workflow.',
   'Antes trabajé en Drex (el piloto de la CBDC de Brasil) y en una plataforma de Blockchain-as-a-Service en TecBan, en discoveries de tokenización e IA para mercado de capitales en Banco BV, en el flujo de entrega de hasta siete squads en Agrotools y como abogada en derecho digital, protección de datos y contratos. Estoy inscrita en el Colegio de Abogados de Brasil (OAB/SP).',
 ];
@@ -38,7 +38,7 @@ export const experience = [
     role: 'Product Strategy & Operations Specialist',
     period: 'feb 2026 – actualidad',
     points: [
-      'Apoyo la estrategia de producto de una plataforma de procesamiento de tarjetas que opera en cerca de 8 países, cubriendo mandatos de las marcas de tarjetas y regulación local.',
+      'Apoyo la estrategia de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, cubriendo mandatos de las marcas de tarjetas y regulación local.',
       'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
       'Diseñé y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
       'Construí tres veces el workflow de producto con IA del equipo a medida que cambiaban las herramientas, incluyendo PRDs con flujos en Mermaid e ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería.',
@@ -103,7 +103,7 @@ export const education = [
 
 export const stats = [
   { value: '5+', label: 'años en producto, entrega ágil y product ops' },
-  { value: '~8', label: 'países en la plataforma de tarjetas que apoyo' },
+  { value: '9', label: 'países en la plataforma de tarjetas que apoyo' },
   { value: '3×', label: 'workflow de producto con IA reconstruido' },
   { value: '7', label: 'squads multifuncionales en un mismo flujo de entrega en Agrotools' },
 ];

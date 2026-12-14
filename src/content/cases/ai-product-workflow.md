@@ -7,7 +7,7 @@ period: "2026"
 status: "in-progress"
 order: 1
 tags: ["AI workflow automation", "Product Operations", "Human in the loop", "Jira", "Copilot Studio"]
-challenge: "A card processing platform operating in around 8 countries receives demands shaped by card scheme mandates and local regulation. They arrived in different formats and levels of detail, with no shared flow, and questions about volume, lead time, quality or duplicates depended on people's memory."
+challenge: "A card processing platform operating in 9 countries receives demands shaped by card scheme mandates and local regulation. They arrived in different formats and levels of detail, with no shared flow, and questions about volume, lead time, quality or duplicates depended on people's memory."
 solution: "I co-wrote the official functional-spec template and designed the new demand-management process: intake, triage, review, committee, discovery and conversion. On top of it I built an AI layer, first with GPT assistants, Jira, Confluence and Rovo, and now with Copilot and Copilot Studio. A deterministic data pipeline reads Jira into an operations hub and an executive hub with automatic checks before publishing. An intake-quality agent scores every new demand, reads attachments and drafts the spec in the official template. A hybrid lexical and LLM check flags demands that already exist in the backlog under other wording. The AI prepares, a person decides and the system records: nothing is written without human approval, and every write leaves a trace. I also built a domain knowledge base for retrieval (RAG), assembled from scratch from regulation, product catalog and capability maps, with a Rovo assistant on top that must cite its sources and passed a set of validation tests. Each agent follows a versioned governance library: scoring model, taxonomies, duplicate rules and regulatory rules."
 results:
   - "Demand-management process in production since April 2026, now the official flow, measured end to end"
@@ -15,6 +15,10 @@ results:
   - "Duplicates caught at three points of the funnel, with an explainable verdict instead of a blind score"
   - "The AI is measured like the process it automates: calibration against human reviewers, acceptance and rejection rates"
   - "Two knowledge bases that did not exist before (agent governance and a domain RAG library), written, versioned and tested"
+  - "Data pipeline over 2,580 Jira issues and 150k+ changelog events, with 7 contracted metrics and 0 findings at release"
+  - "Duplicate radar: in one real batch, 21% of 47 business requests already existed in the backlog under other wording"
+  - "13 assisted-automation skills across the demand lifecycle; first AI writes in Jira (31 title fixes in one day) with a public log and human approval"
+  - "8 demands processed end to end in production, with final spec quality scores between 7.5 and 9.8"
 sources: []
 ---
 

@@ -22,12 +22,12 @@ export const focusAreas = [
   },
   {
     title: 'Pagamentos, bandeiras de cartão e tokenização',
-    text: 'Processamento de cartões em cerca de 8 países, incluindo os mandatos das bandeiras; Drex (CBDC brasileira) e tokenização. Transformar regulação em requisitos construíveis.',
+    text: 'Processamento de cartões em 9 países, incluindo os mandatos das bandeiras; Drex (CBDC brasileira) e tokenização. Transformar regulação em requisitos construíveis.',
   },
 ];
 
 export const aboutParagraphs = [
-  'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em cerca de 8 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
+  'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em 9 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
   'Construí três vezes o nosso workflow de produto com IA conforme as ferramentas mudaram: primeiro com um assistente de chat, depois com agentes dentro da nossa ferramenta de gestão de trabalho e agora com um agente de programação com IA. No caminho aprendi a fazer engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia, a escrever PRDs com fluxos em Mermaid e a medir em dias e horas o tempo que o workflow economiza.',
   'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain-as-a-Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
 ];
@@ -38,7 +38,7 @@ export const experience = [
     role: 'Product Strategy & Operations Specialist',
     period: 'fev 2026 – atual',
     points: [
-      'Apoio a estratégia de produto de uma plataforma de processamento de cartões que opera em cerca de 8 países, cobrindo mandatos das bandeiras e regulação local.',
+      'Apoio a estratégia de produto de uma plataforma de processamento de cartões que opera em 9 países, cobrindo mandatos das bandeiras e regulação local.',
       'Estruturo a estratégia e a narrativa de roadmap que a liderança de produto apresenta aos stakeholders.',
       'Desenhei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
       'Construí três vezes o workflow de produto com IA do time conforme as ferramentas mudaram, incluindo PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia.',
@@ -103,7 +103,7 @@ export const education = [
 
 export const stats = [
   { value: '5+', label: 'anos em produto, entrega ágil e product ops' },
-  { value: '~8', label: 'países na plataforma de cartões que apoio' },
+  { value: '9', label: 'países na plataforma de cartões que apoio' },
   { value: '3×', label: 'workflow de produto com IA reconstruído' },
   { value: '7', label: 'squads multidisciplinares no mesmo fluxo de entrega na Agrotools' },
 ];
