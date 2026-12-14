@@ -94,7 +94,7 @@ export const experience = [
 ];
 
 export const education = [
-  { name: 'Pós-graduação em Arquitetura de Software, Ciência de Dados e Cibersegurança', school: 'PUC-PR', year: 'previsão 2026' },
+  { name: 'Pós-graduação em Arquitetura de Software, Ciência de Dados e Cibersegurança', school: 'PUC-PR', year: 'maio 2026' },
   { name: 'Tecnólogo em Segurança da Informação', school: 'FMU', year: 'previsão 2026' },
   { name: 'Pós-graduação em Fintechs e Meios de Pagamento', school: 'FGV-SP', year: '2022' },
   { name: 'Pós-graduação em Direito Digital, Compliance e Tributação Eletrônica', school: 'FGV-SP / Damásio', year: '2017' },

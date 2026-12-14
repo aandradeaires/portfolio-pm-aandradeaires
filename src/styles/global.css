@@ -240,3 +240,6 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
   .pill { border-radius: 14px; align-items: flex-start; }
   .pill .dot { margin-top: 0.4rem; }
 }
+
+.card .verify { margin-top: 0.75rem; font-size: 0.85rem; font-weight: 600; }
+.card .verify a { text-decoration: none; }

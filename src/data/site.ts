@@ -109,16 +109,21 @@ export const certifications = [
   { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services', status: 'in-progress', target: '2026-12', year: '', url: '' },
   { name: 'Microsoft AI-901', issuer: 'Microsoft', status: 'in-progress', target: '2026-12', year: '', url: '' },
   { name: 'AI Product Leaders', issuer: 'Tera', status: 'done', target: '', year: '', url: '' },
-  { name: 'Blockchain and Business: Applications and Implications', issuer: 'INSEAD', status: 'done', target: '', year: '2025', url: '' },
-  { name: 'Transacting on the Blockchain', issuer: 'INSEAD', status: 'done', target: '', year: '2025', url: '' },
-  { name: 'CEAV Fundamentals (virtual assets specialist)', issuer: 'ABcripto', status: 'done', target: '', year: '2025', url: '' },
-  { name: 'Digital Product Leadership', issuer: 'Tera', status: 'done', target: '', year: '2024', url: '' },
-  { name: 'Digital Product Design', issuer: 'Tera', status: 'done', target: '', year: '2024', url: '' },
-  { name: 'Product Management', issuer: 'PM3', status: 'done', target: '', year: '2023', url: '' },
-  { name: 'Product Discovery', issuer: 'PM3', status: 'done', target: '', year: '2023', url: '' },
+  { name: 'Blockchain and Business: Applications and Implications', issuer: 'INSEAD (Coursera)', status: 'done', target: '', year: '2025', url: 'https://www.coursera.org/account/accomplishments/verify/6R00PONOD5CF' },
+  { name: 'Transacting on the Blockchain', issuer: 'INSEAD (Coursera)', status: 'done', target: '', year: '2025', url: 'https://www.coursera.org/account/accomplishments/verify/AWMAZLT5JILM' },
+  { name: 'CEAV Fundamentals (virtual assets specialist)', issuer: 'ABcripto', status: 'done', target: '', year: '2025', url: 'https://drive.google.com/file/d/1hlciTyeUQcDCjG6Gz_fwe-wF8lm3EA0x/view' },
+  { name: 'Digital Product Leadership', issuer: 'Tera', status: 'done', target: '', year: '2024', url: 'https://credentials.somostera.com/1beeea13b9f8d95129a4c38088a16658' },
+  { name: 'Digital Product Design', issuer: 'Tera', status: 'done', target: '', year: '2024', url: 'https://credentials.somostera.com/eebf37f3a043c64c98ef6ecfe9535cfc' },
+  { name: 'Product Management (40h)', issuer: 'PM3', status: 'done', target: '', year: '2023', url: 'https://www.credential.net/da21d23f-6f84-475f-99f3-2fec80bfd103' },
+  { name: 'Product Discovery (30h)', issuer: 'PM3', status: 'done', target: '', year: '2023', url: 'https://www.credential.net/0934f4af-3cbf-4fe5-85af-2a6bdf147edb' },
+  { name: 'Product Discovery', issuer: 'Produtos Incríveis', status: 'done', target: '', year: '2023', url: 'https://www.credential.net/profile/amandaandradeaires/wallet' },
+  { name: 'Product-Led Growth', issuer: 'Produtos Incríveis', status: 'done', target: '', year: '2023', url: 'https://www.credential.net/profile/amandaandradeaires/wallet' },
+  { name: 'Product Analytics Certification', issuer: 'Pendo', status: 'done', target: '', year: '2023', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
+  { name: 'Product-Led Certification', issuer: 'Pendo', status: 'done', target: '', year: '2023', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
+  { name: 'Professional Scrum Product Owner I (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
+  { name: 'Professional Scrum Master I (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
+  { name: 'Privacy and Data Protection Essentials (PDPE)', issuer: 'EXIN', status: 'done', target: '', year: '', url: 'https://mylogin.exin.nl/?CertificateNumber=6285774.20773018&LastName=Andrade+Aires&ModuleID=630692&PageID=0&ToolName=CertificateCheckTool' },
   { name: 'Kanban Management Professional (KMP I)', issuer: 'Kanban University', status: 'done', target: '', year: '', url: '' },
-  { name: 'Professional Scrum Master (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '', url: '' },
-  { name: 'Professional Scrum Product Owner (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '', url: '' },
 ];
 
 // Texto longo da página About
@@ -130,7 +135,7 @@ export const aboutParagraphs = [
 
 // Formação (mesma do CV)
 export const education = [
-  { name: 'Postgraduate Specialization in Software Architecture, Data Science and Cybersecurity', school: 'PUC-PR', year: 'expected 2026' },
+  { name: 'Postgraduate Specialization in Software Architecture, Data Science and Cybersecurity', school: 'PUC-PR', year: 'May 2026' },
   { name: 'Technology Degree in Information Security', school: 'FMU', year: 'expected 2026' },
   { name: 'Postgraduate Specialization in Fintechs and Payment Methods', school: 'FGV-SP', year: '2022' },
   { name: 'Postgraduate Specialization in Digital Law, Compliance and Electronic Taxation', school: 'FGV-SP / Damásio', year: '2017' },

@@ -11,8 +11,9 @@ const list = only ? certifications.filter((c) => c.status === only) : certificat
   {list.map((c) => (
     <div class="card">
       {c.status === 'in-progress' && <span class="badge in-progress">{`${u.inProgress} · ${u.exam} ${monthYear(lang, c.target)}`}</span>}
-      <h3>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</h3>
+      <h3>{c.name}</h3>
       <p>{c.issuer}{c.year ? ` · ${c.year}` : ''}</p>
+      {c.url && <p class="verify"><a href={c.url} target="_blank" rel="noopener">{u.verify}</a></p>}
     </div>
   ))}
 </div>
