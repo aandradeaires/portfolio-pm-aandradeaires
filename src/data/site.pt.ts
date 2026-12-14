@@ -35,10 +35,10 @@ export const aboutParagraphs = [
 export const experience = [
   {
     company: 'Getnet',
-    role: 'Product Strategy & Operations Specialist',
+    role: 'Especialista em Estratégia de Produtos',
     period: 'fev 2026 – atual',
     points: [
-      'Apoio a estratégia de produto de uma plataforma de processamento de cartões que opera em 9 países, cobrindo mandatos das bandeiras e regulação local.',
+      'Construo a estratégia de produto com meu líder e meu gestor para uma plataforma de processamento de cartões que opera em 9 países: interajo com os países, entendo os pedidos (mandatos das bandeiras, regulação local) e faço a triagem inicial antes de passá-los aos PMs especialistas.',
       'Estruturo a estratégia e a narrativa de roadmap que a liderança de produto apresenta aos stakeholders.',
       'Desenhei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
       'Construí três vezes o workflow de produto com IA do time conforme as ferramentas mudaram, incluindo PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia.',

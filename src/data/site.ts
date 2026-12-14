@@ -44,10 +44,10 @@ export const focusAreas = [
 export const experience = [
   {
     company: 'Getnet',
-    role: 'Product Strategy & Operations Specialist',
+    role: 'Product Strategy Specialist',
     period: 'Feb 2026 – present',
     points: [
-      'Support product strategy for a card processing platform operating in 9 countries, covering card scheme mandates and local regulation.',
+      'Shape product strategy with my lead and manager for a card processing platform operating in 9 countries: I work with the country teams, understand their requests (card scheme mandates, local regulation) and run the initial triage before handing them to the specialist PMs.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
       'Designed and run the upstream process PMs use to move demands from intake to PRD.',
       'Built the team’s AI-assisted product workflow three times as tools changed, including PRDs with Mermaid flows and reverse engineering of platform behavior from engineering documents and diagrams.',
