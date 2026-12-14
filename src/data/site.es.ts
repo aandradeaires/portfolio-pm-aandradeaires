@@ -5,30 +5,34 @@ export const site = {
   role: 'AI Product Manager',
   headline: 'Productos de plataforma y basados en datos · Infraestructura fintech y de pagos',
   tagline:
-    'Soy AI Product Manager y diseño workflows con IA para equipos de producto en plataformas financieras: procesamiento de tarjetas, pagos, activos digitales y tokenización. Mi formación en derecho me ayuda a convertir restricciones regulatorias y técnicas en requisitos que los equipos de ingeniería pueden construir.',
+    'Automatizo workflows y procesos de producto con IA, creo productos de IA y estructuro operaciones de producto para plataformas financieras: procesamiento de tarjetas, pagos, activos digitales y tokenización. Más de diez años de trabajo jurídico y regulatorio me ayudan a convertir reglas en requisitos que la ingeniería puede construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager en productos de plataforma y basados en datos para fintech e infraestructura de pagos: workflows con IA, operaciones de producto, Drex y tokenización.',
-  location: 'En traslado a Bruselas, Bélgica · disponibilidad inmediata · abierta a puestos híbridos o remotos en Benelux, España y Países Bajos',
+  location: 'En Brasil · abierta a puestos remotos en Europa, EE. UU. y América Latina, y a mudarme dentro de Europa',
 };
 
 export const focusAreas = [
   {
-    title: 'Automatización de workflows con IA',
-    text: 'Construí tres veces el workflow con IA de un equipo de producto a medida que cambiaban las herramientas: asistentes en GPT, agentes de Rovo en Jira y Confluence y ahora Copilot y Copilot Studio. PRDs con flujos en Mermaid e ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería.',
+    title: 'Automatización de workflows y procesos con IA',
+    text: 'Entrada de demandas, triaje con nota de calidad, borrador de especificación y detección de duplicados funcionando en producción, con aprobación humana en cada escritura. Hecho con GPT, Rovo, Jira, Confluence, Copilot y Copilot Studio.',
   },
   {
-    title: 'Operaciones de producto',
-    text: 'Proceso upstream desde la entrada de la demanda hasta el PRD, métricas de proceso, tiempo ahorrado medido en días y horas, y documentación que funciona como fuente única de verdad del equipo.',
+    title: 'Productos de IA',
+    text: 'Agentes con bibliotecas de gobernanza versionadas, un asistente de conocimiento de dominio que debe citar sus fuentes y la calidad de la IA medida frente a revisores humanos, no solo la adopción.',
+  },
+  {
+    title: 'Product Ops y plataforma',
+    text: 'Un proceso de gestión de demandas que se convirtió en el flujo oficial, un pipeline de datos determinista a partir de Jira, hubs de operaciones y ejecutivo, y métricas del proceso, del producto y de la propia IA.',
   },
   {
     title: 'Pagos, redes de tarjetas y tokenización',
-    text: 'Procesamiento de tarjetas en 9 países, incluidos los mandatos de las marcas de tarjetas; Drex (CBDC de Brasil) y tokenización. Convertir la regulación en requisitos construibles.',
+    text: 'Soluciones de producto para procesamiento de tarjetas en 9 países, incluidos los mandatos de las redes de tarjetas; casos de uso de Drex y la plataforma de tokenización Nexchain en TecBan; un CDCA tokenizado en Banco BV.',
   },
 ];
 
 export const aboutParagraphs = [
   'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
-  'Construí tres veces nuestro workflow de producto con IA a medida que cambiaban las herramientas: primero con asistentes en GPT, después con agentes de Rovo dentro de Jira y Confluence y ahora con Copilot y Copilot Studio. En el camino aprendí a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería, a escribir PRDs con flujos en Mermaid y a medir en días y horas el tiempo que ahorra el workflow.',
+  'A medida que cambiaban las herramientas, fui construyendo nuevos workflows de IA: primero asistentes en GPT, después agentes de Rovo dentro de Jira y Confluence y ahora Copilot y Copilot Studio. Hoy cubren el ciclo de vida de la demanda en producción, del triaje y la nota de calidad al borrador de especificación y la detección de duplicados, siempre con aprobación humana. En el camino aprendí a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería y a escribir PRDs con flujos en Mermaid.',
   'Antes trabajé en Drex (el piloto de la CBDC de Brasil) y en una plataforma de Blockchain-as-a-Service en TecBan, en discoveries de tokenización e IA para mercado de capitales en Banco BV, en el flujo de entrega de hasta siete squads en Agrotools y como abogada en derecho digital, protección de datos y contratos. Estoy inscrita en el Colegio de Abogados de Brasil (OAB/SP).',
 ];
 
@@ -38,7 +42,6 @@ export const experience = [
     role: 'Product Operations & AI Automation Specialist | Product Strategy',
     period: 'feb 2026 – actualidad',
     points: [
-      'Cargo formal: Especialista em Estratégia de Produtos (Product Strategy Specialist).',
       'Construyo la estrategia de producto con mi líder y mi gerente para una plataforma de procesamiento de tarjetas que opera en 9 países: trabajo con los países, entiendo sus pedidos (mandatos de las marcas de tarjetas, regulación local) y hago el triaje inicial antes de pasarlos a los PMs especialistas.',
       'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
       'Diseñé y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
@@ -51,7 +54,6 @@ export const experience = [
     role: 'Senior Digital Assets Product Analyst, Tokenization & Innovation',
     period: 'abr 2025 – ene 2026',
     points: [
-      'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
       'Conduje discoveries de producto sobre oportunidades de IA y tokenización para productos financieros regulados, principalmente instrumentos de mercado de capitales y de crédito agrícola.',
       'Estructuré modelos de negocio dentro de las reglas de la CVM y del Banco Central, convirtiendo ideas de innovación en propuestas viables.',
       'Presenté y alineé la estrategia con ejecutivos, CTOs y alta dirección.',
@@ -62,7 +64,6 @@ export const experience = [
     role: 'Senior Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'ene 2024 – mar 2025',
     points: [
-      'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
       'Analista de producto en el lado de negocio de los casos de uso del piloto Drex (segunda fase, activos agrícolas tokenizados: CPR verde y CRA): flujos en BPMN, user stories, prototipos con UX/UI y rutinas con los desarrolladores.',
       'Product owner de Nexchain, una plataforma de Blockchain-as-a-Service (B2B y B2B2C), lanzada en julio de 2024, con prueba pública del MVP en diciembre de 2024: visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
     ],
@@ -72,7 +73,6 @@ export const experience = [
     role: 'Agile Delivery Analyst, Engineering Metrics & Flow',
     period: 'abr 2022 – ene 2024',
     points: [
-      'Cargo formal: Analista de Projetos Ágeis (Agile Project Analyst).',
       'Trabajé con siete squads de infraestructura (APIs y back-end), cuatro de ellas a diario, apoyando a cuatro product owners y conduciendo la planificación de los desarrolladores.',
       'Implementé las métricas ágiles en paneles de Azure DevOps, revisadas a diario con las squads y semanalmente con el liderazgo; el lead time de desarrollo bajó de unos 90 a unos 10 días.',
     ],
@@ -82,7 +82,6 @@ export const experience = [
     role: 'Associate Lawyer, Tech, IP & Digital Assets | Legal Ops',
     period: 'abr 2021 – abr 2022',
     points: [
-      'Cargo formal: Advogada Associada (Associate Lawyer).',
       'Consultora jurídica en proyectos de derechos de autor en NFT y en el mercado de videojuegos, además de derecho digital, contratos y protección de datos.',
       'Implementé la gestión jurídica ágil en el despacho: flujos de trabajo en Kanban, lead time y cycle time, y entrega ágil al cliente.',
     ],
@@ -98,8 +97,16 @@ export const education = [
 ];
 
 export const stats = [
-  { value: '5+', label: 'años en producto, entrega ágil y product ops' },
-  { value: '9', label: 'países en la plataforma de tarjetas que apoyo' },
-  { value: '3×', label: 'workflow de producto con IA reconstruido' },
-  { value: '7', label: 'squads multifuncionales en un mismo flujo de entrega en Agrotools' },
+  { value: '10+', label: 'años de trabajo jurídico y regulatorio, 7 de ellos en negocios y producto en grandes empresas' },
+  { value: '9', label: 'países apoyados en una plataforma de procesamiento de tarjetas' },
+  { value: '13', label: 'automatizaciones de IA en producción en el ciclo de vida de la demanda' },
+  { value: '7', label: 'squads de desarrollo a la vez, en colaboración con legal, compliance, UX/UI, ventas, finanzas y marketing' },
+];
+
+// Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
+export const skills = [
+  { group: 'IA y automatización', items: ['ChatGPT y GPTs personalizados', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'Gestión del trabajo y documentación', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
+  { group: 'Métodos de producto', items: ['PRDs y especificaciones funcionales', 'BPMN', 'Diagramas en Mermaid', 'Discovery y prototipado con UX', 'OKRs y KPIs', 'Scrum y Kanban', 'Métricas de flujo (lead time, cycle time)'] },
+  { group: 'Dominios', items: ['Procesamiento de tarjetas y mandatos de las redes', 'Pagos', 'Drex (CBDC de Brasil)', 'Tokenización y activos digitales', 'Protección de datos (LGPD, GDPR)', 'Derecho digital y contratos'] },
 ];

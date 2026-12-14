@@ -49,6 +49,6 @@ const cases = await getCases(lang);
   </div>
 
   <h2>{u.certsInProgress}</h2>
-  <CertList lang={lang} only="in-progress" withFeatured />
+  <CertList lang={lang} only="featured" />
   <p><a href={localPath(lang, '/certifications')}>{u.allCerts}</a></p>
 </Base>
