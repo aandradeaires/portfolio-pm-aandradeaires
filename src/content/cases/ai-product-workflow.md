@@ -1,27 +1,20 @@
 ---
-title: "An AI-assisted product workflow, rebuilt three times as the tools changed"
-label: "AI · PRODUCT OPS"
-summary: "How I rebuilt a product team's intake-to-PRD workflow as AI tools changed: chat assistant, agents inside a work-management tool, and an AI coding agent."
-role: "Product Strategy & Operations · Getnet"
+title: "AI applied to Product Operations: from demand intake to a live, auditable spec pipeline"
+label: "AI · PRODUCT OPS · WORKFLOW AUTOMATION"
+summary: "I designed a demand-management process for a card processing platform and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
+role: "Product Strategy & Operations Specialist · Getnet"
 period: "2026"
 status: "in-progress"
 order: 1
-tags: ["AI workflow automation", "Product Operations", "PRD", "Mermaid"]
-challenge: "A card processing platform operating in around 8 countries receives demands shaped by card scheme mandates and local regulation. Before becoming PRDs, those demands arrive in different formats and levels of detail, and every PM has to rebuild the same context by hand."
-solution: "I designed the upstream process PMs use to move demands from intake to PRD, and built an AI-assisted workflow on top of it three times as our tools changed: first conversational GPT assistants that helped PMs write PRDs, then Rovo agents inside Jira and Confluence, and now an AI coding agent that works over documents, diagrams and repositories. It drafts PRDs with Mermaid flows and helps reverse-engineer platform behavior from engineering documents."
-# PREENCHER: quando tiver o número, troque o 2º resultado por algo como
-# "Around X hours saved per PRD (from Y days to Z days)".
+tags: ["AI workflow automation", "Product Operations", "Human in the loop", "Jira", "Copilot Studio"]
+challenge: "A card processing platform operating in around 8 countries receives demands shaped by card scheme mandates and local regulation. They arrived in different formats and levels of detail, with no shared flow, and questions about volume, lead time, quality or duplicates depended on people's memory."
+solution: "I co-wrote the official functional-spec template and designed the new demand-management process: intake, triage, review, committee, discovery and conversion. On top of it I built an AI layer, first with GPT assistants, Jira, Confluence and Rovo, and now with Copilot and Copilot Studio. A deterministic data pipeline reads Jira into an operations hub and an executive hub with automatic checks before publishing. An intake-quality agent scores every new demand, reads attachments and drafts the spec in the official template. A hybrid lexical and LLM check flags demands that already exist in the backlog under other wording. The AI prepares, a person decides and the system records: nothing is written without human approval, and every write leaves a trace."
 results:
-  - "One intake-to-PRD process used by the product team"
-  - "Time saved measured in days and hours with defined process metrics"
-  - "Country materials, wikis and repositories kept as the team's source of truth"
+  - "Demand-management process in production since April 2026, now the official flow, measured end to end"
+  - "Live pipeline from new demand to draft spec, with a quality score and attachment reading"
+  - "Duplicates caught at three points of the funnel, with an explainable verdict instead of a blind score"
+  - "The AI is measured like the process it automates: calibration against human reviewers, acceptance and rejection rates"
 sources: []
 ---
 
-> The full write-up is in progress. It will be published in a sanitized form: no internal data from my employer, only the method, a generic flow and the way time saved is measured.
-
-## What the full case will cover
-
-- The three versions of the workflow and why each one replaced the last.
-- A generic version of the flow, in Mermaid.
-- How time saved is measured, and what I learned about adoption, quality checks and keeping a human in the loop.
+> Internal numbers from my employer stay out of this page. In an interview I can walk through the method, the metrics framework and a generic version of the flow.

@@ -1,25 +1,20 @@
 ---
-title: "Un workflow de producto con IA, reconstruido tres veces a medida que cambiaban las herramientas"
-label: "IA · PRODUCT OPS"
-summary: "Cómo reconstruí el workflow de un equipo de producto, desde la entrada de la demanda hasta el PRD, a medida que cambiaban las herramientas de IA: asistente de chat, agentes en la herramienta de gestión de trabajo y un agente de programación con IA."
-role: "Product Strategy & Operations · Getnet"
+title: "IA aplicada a Product Operations: de la entrada de demandas a un pipeline de especificación auditable en producción"
+label: "IA · PRODUCT OPS · AUTOMATIZACIÓN DE WORKFLOWS"
+summary: "Diseñé un proceso de gestión de demandas para una plataforma de procesamiento de tarjetas y construí encima una capa de IA, hoy en producción: triaje con nota de calidad, borrador de especificación, detección de duplicados y aprobación humana en cada escritura."
+role: "Product Strategy & Operations Specialist · Getnet"
 period: "2026"
 status: "in-progress"
 order: 1
-tags: ["Automatización de workflows con IA", "Operaciones de producto", "PRD", "Mermaid"]
-challenge: "Una plataforma de procesamiento de tarjetas que opera en cerca de 8 países recibe demandas marcadas por los mandatos de las marcas de tarjetas y la regulación local. Antes de convertirse en PRDs, esas demandas llegan con formatos y niveles de detalle distintos, y cada PM tiene que reconstruir el mismo contexto a mano."
-solution: "Diseñé el proceso upstream que los PMs usan para llevar las demandas desde la entrada hasta el PRD y construí encima un workflow con IA, tres veces, a medida que cambiaban nuestras herramientas: primero asistentes conversacionales en GPT que ayudaban a los PMs a escribir PRDs, después agentes de Rovo dentro de Jira y Confluence y ahora un agente de programación con IA que trabaja sobre documentos, diagramas y repositorios. Redacta PRDs con flujos en Mermaid y ayuda a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería."
+tags: ["Automatización de workflows con IA", "Product Operations", "Humano en el loop", "Jira", "Copilot Studio"]
+challenge: "Una plataforma de procesamiento de tarjetas que opera en unos 8 países recibe demandas marcadas por mandatos de las redes de tarjetas y la regulación local. Llegaban en formatos y niveles de detalle distintos, sin un flujo común, y las preguntas sobre volumen, lead time, calidad o duplicados dependían de la memoria de las personas."
+solution: "Fui coautora de la plantilla oficial de especificación funcional y diseñé el nuevo proceso de gestión de demandas: entrada, triaje, revisión, comité, discovery y conversión. Encima construí una capa de IA, primero con asistentes en GPT, Jira, Confluence y Rovo, y ahora con Copilot y Copilot Studio. Un pipeline de datos determinista lee Jira y alimenta un hub de operaciones y un hub ejecutivo con controles automáticos antes de publicar. Un agente de calidad de entrada puntúa cada demanda nueva, lee los adjuntos y redacta la especificación en la plantilla oficial. Un control híbrido, léxico y con LLM, señala demandas que ya existen en el backlog con otra redacción. La IA prepara, la persona decide y el sistema registra: nada se escribe sin aprobación humana y cada escritura deja rastro."
 results:
-  - "Un único proceso de la entrada al PRD usado por el equipo de producto"
-  - "Tiempo ahorrado medido en días y horas con métricas de proceso definidas"
-  - "Materiales por país, wikis y repositorios como fuente única de verdad del equipo"
+  - "Proceso de gestión de demandas en producción desde abril de 2026, hoy el flujo oficial, medido de punta a punta"
+  - "Pipeline en vivo de la demanda nueva al borrador de especificación, con nota de calidad y lectura de adjuntos"
+  - "Duplicados detectados en tres puntos del embudo, con un veredicto explicable en lugar de una nota ciega"
+  - "La IA se mide como el proceso que automatiza: calibración frente a revisores humanos, tasas de aceptación y de rechazo"
 sources: []
 ---
 
-> La versión completa está en preparación. Se publicará anonimizada: sin datos internos de mi empleador, solo el método, un flujo genérico y la forma de medir el tiempo ahorrado.
-
-## Qué cubrirá el caso completo
-
-- Las tres versiones del workflow y por qué cada una reemplazó a la anterior.
-- Una versión genérica del flujo, en Mermaid.
-- Cómo se mide el tiempo ahorrado y lo que aprendí sobre adopción, controles de calidad y mantener a una persona en el circuito.
+> Las cifras internas de mi empleador quedan fuera de esta página. En una entrevista puedo mostrar el método, el modelo de métricas y una versión genérica del flujo.
