@@ -13,6 +13,15 @@ Site de portfólio em inglês, feito com [Astro](https://astro.build), publicado
 
 Depois disso, toda mudança salva no GitHub é publicada sozinha em cerca de 1 minuto.
 
+## Idiomas (EN, ES, PT)
+
+O site tem três idiomas: inglês (padrão, em `/`), espanhol (`/es`) e português (`/pt`). O seletor fica no topo.
+Quando mudar um fato, mude nos três lugares:
+- textos, experiências e formação: `src/data/site.ts` (EN), `src/data/site.es.ts` (ES) e `src/data/site.pt.ts` (PT);
+- cases: `src/content/cases/` (EN), `src/content/cases/es/` e `src/content/cases/pt/`;
+- menu, botões e títulos: `src/i18n/ui.ts`.
+As certificações ficam só em `src/data/site.ts` e valem para os três idiomas.
+
 ## Onde editar
 
 | O que mudar | Arquivo |

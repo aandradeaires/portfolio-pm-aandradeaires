@@ -1,13 +1,16 @@
 ---
-import { certifications } from '../data/site';
-interface Props { only?: 'done' | 'in-progress' }
-const { only } = Astro.props;
+import { getData } from '../data';
+import { t, monthYear, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; only?: 'done' | 'in-progress' }
+const { lang, only } = Astro.props;
+const u = t(lang);
+const { certifications } = getData(lang);
 const list = only ? certifications.filter((c) => c.status === only) : certifications;
 ---
 <div class="grid">
   {list.map((c) => (
     <div class="card">
-      {c.status === 'in-progress' && <span class="badge in-progress">{`In progress · exam ${c.target}`}</span>}
+      {c.status === 'in-progress' && <span class="badge in-progress">{`${u.inProgress} · ${u.exam} ${monthYear(lang, c.target)}`}</span>}
       <h3>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</h3>
       <p>{c.issuer}{c.year ? ` · ${c.year}` : ''}</p>
     </div>

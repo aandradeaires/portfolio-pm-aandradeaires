@@ -1,0 +1,102 @@
+// Versão em espanhol. Mesmos fatos de site.ts (inglês).
+// Nome, LinkedIn e certificações vêm de site.ts.
+
+export const site = {
+  role: 'AI Product Manager',
+  headline: 'Productos de plataforma y basados en datos · Infraestructura fintech y de pagos',
+  tagline:
+    'Soy AI Product Manager y diseño workflows con IA para equipos de producto en plataformas financieras: procesamiento de tarjetas, pagos, activos digitales y tokenización. Mi formación en derecho me ayuda a convertir restricciones regulatorias y técnicas en requisitos que los equipos de ingeniería pueden construir.',
+  description:
+    'Amanda Andrade Aires, AI Product Manager en productos de plataforma y basados en datos para fintech e infraestructura de pagos: workflows con IA, operaciones de producto, Drex y tokenización.',
+  location: 'En traslado a Bruselas, Bélgica · disponibilidad inmediata · abierta a puestos híbridos o remotos en Benelux, España y Países Bajos',
+};
+
+export const focusAreas = [
+  {
+    title: 'Automatización de workflows con IA',
+    text: 'Construí tres veces el workflow con IA de un equipo de producto a medida que cambiaban las herramientas: asistente de chat, agentes en la herramienta de gestión de trabajo y un agente de programación con IA. PRDs con flujos en Mermaid e ingeniería inversa del comportamiento de la plataforma a partir de documentos de ingeniería.',
+  },
+  {
+    title: 'Operaciones de producto',
+    text: 'Proceso upstream desde la entrada de la demanda hasta el PRD, métricas de proceso, tiempo ahorrado medido en días y horas, y documentación que funciona como fuente única de verdad del equipo.',
+  },
+  {
+    title: 'Pagos, redes de tarjetas y tokenización',
+    text: 'Procesamiento de tarjetas en cerca de 8 países, incluidos los mandatos de las marcas de tarjetas; Drex (CBDC de Brasil) y tokenización. Convertir la regulación en requisitos construibles.',
+  },
+];
+
+export const aboutParagraphs = [
+  'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en cerca de 8 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
+  'Construí tres veces nuestro workflow de producto con IA a medida que cambiaban las herramientas: primero con un asistente de chat, después con agentes dentro de nuestra herramienta de gestión de trabajo y ahora con un agente de programación con IA. En el camino aprendí a hacer ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería, a escribir PRDs con flujos en Mermaid y a medir en días y horas el tiempo que ahorra el workflow.',
+  'Antes trabajé en Drex (el piloto de la CBDC de Brasil) y en una plataforma de Blockchain-as-a-Service en TecBan, en discoveries de tokenización e IA para mercado de capitales en Banco BV, en el flujo de entrega de hasta siete squads en Agrotools y como abogada en derecho digital, protección de datos y contratos. Estoy inscrita en el Colegio de Abogados de Brasil (OAB/SP).',
+];
+
+export const experience = [
+  {
+    company: 'Getnet',
+    role: 'Product Strategy & Operations Specialist',
+    period: 'feb 2026 – actualidad',
+    points: [
+      'Apoyo la estrategia de producto de una plataforma de procesamiento de tarjetas que opera en cerca de 8 países, cubriendo mandatos de las marcas de tarjetas y regulación local.',
+      'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
+      'Diseñé y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
+      'Construí tres veces el workflow de producto con IA del equipo a medida que cambiaban las herramientas, incluyendo PRDs con flujos en Mermaid e ingeniería inversa del comportamiento de la plataforma a partir de documentos y diagramas de ingeniería.',
+      'Definí métricas de proceso y mido en días y horas las ganancias de productividad con IA.',
+    ],
+  },
+  {
+    company: 'Banco BV',
+    role: 'Senior Innovation & Digital Assets Analyst',
+    period: 'abr 2025 – ene 2026',
+    points: [
+      'Conduje discoveries de producto sobre oportunidades de IA y tokenización para productos financieros regulados, principalmente instrumentos de mercado de capitales y de crédito agrícola.',
+      'Estructuré modelos de negocio dentro de las reglas de la CVM y del Banco Central, convirtiendo ideas de innovación en propuestas viables.',
+      'Presenté y alineé la estrategia con ejecutivos, CTOs y alta dirección.',
+    ],
+  },
+  {
+    company: 'TecBan',
+    role: 'Senior Product & New Business Analyst · Digital Assets, CBDC, Drex',
+    period: 'ene 2024 – mar 2025',
+    points: [
+      'Product owner en un consorcio del piloto Drex (segunda fase, activos agrícolas: CPR y CRA verde): discovery, requisitos, prototipos, ceremonias ágiles y KPIs de los casos de uso.',
+      'Product manager y product owner de una plataforma de Blockchain-as-a-Service (B2B y B2B2C): visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
+    ],
+  },
+  {
+    company: 'Agrotools',
+    role: 'Agile Analyst',
+    period: 'abr 2022 – ene 2024',
+    points: [
+      'Coordiné el flujo de entrega de hasta siete squads multifuncionales en dos unidades de negocio, liderando cuatro directamente.',
+      'Ayudé a definir métricas de los squads (lead time, velocity, throughput) y las convertí en insights para el liderazgo.',
+    ],
+  },
+  {
+    company: 'VilelaCoelho',
+    role: 'Associate Lawyer & Legal Project Manager',
+    period: 'abr 2021 – abr 2022',
+    points: [
+      'Asesoría jurídica en derecho digital, contratos y protección de datos, incluidos modelos de negocio de tecnología y activos digitales.',
+      'Introduje prácticas ágiles y Kanban en los servicios jurídicos y creé KPIs del equipo.',
+    ],
+  },
+  {
+    company: 'Consultoría',
+    role: 'Project Manager & Scrum Master',
+    period: 'feb 2019 – dic 2020',
+    points: [
+      'Facilité ceremonias ágiles, refinamiento de backlog y seguimiento de métricas de entrega en proyectos digitales.',
+      'Apoyé la organización del equipo y la priorización de demandas.',
+    ],
+  },
+];
+
+export const education = [
+  { name: 'Posgrado en Arquitectura de Software, Ciencia de Datos y Ciberseguridad', school: 'PUC-PR', year: 'previsto 2026' },
+  { name: 'Grado tecnológico en Seguridad de la Información', school: 'FMU', year: 'previsto 2026' },
+  { name: 'Posgrado en Fintechs y Medios de Pago', school: 'FGV-SP', year: '2022' },
+  { name: 'Posgrado en Derecho Digital, Compliance y Tributación Electrónica', school: 'FGV-SP / Damásio', year: '2017' },
+  { name: 'Licenciatura en Derecho · inscrita en el Colegio de Abogados de Brasil (OAB/SP)', school: 'Universidade da Amazônia', year: '2015' },
+];

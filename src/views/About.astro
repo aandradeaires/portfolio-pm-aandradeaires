@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { getData } from '../data';
+import { t, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = t(lang);
+const { site, experience, aboutParagraphs } = getData(lang);
+---
+<Base lang={lang} title={u.about} description={u.aboutDesc}>
+  <h1>{u.about}</h1>
+  <div class="prose">
+    <p class="lead">{site.tagline}</p>
+    {aboutParagraphs.map((p) => <p>{p}</p>)}
+  </div>
+
+  <h2>{u.experience}</h2>
+  <ol class="timeline">
+    {experience.map((e) => (
+      <li>
+        <h3>{e.company} · {e.role}</h3>
+        <div class="period">{e.period}</div>
+        <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+      </li>
+    ))}
+  </ol>
+</Base>

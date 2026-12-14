@@ -1,21 +1,4 @@
 ---
-import Base from '../layouts/Base.astro';
-import CertList from '../components/CertList.astro';
-import { education } from '../data/site';
+import V from '../views/Certifications.astro';
 ---
-<Base title="Certifications & education" description="Certifications and education: AWS Cloud Practitioner and Microsoft AI-901 in progress; INSEAD, Tera, PM3, ABcripto, Scrum.org; postgraduate studies at PUC-PR and FGV.">
-  <h1>Certifications & education</h1>
-  <h2>In progress</h2>
-  <CertList only="in-progress" />
-  <h2>Certifications</h2>
-  <CertList only="done" />
-  <h2>Education</h2>
-  <ol class="timeline">
-    {education.map((e) => (
-      <li>
-        <h3>{e.name}</h3>
-        <div class="period">{e.school} · {e.year}</div>
-      </li>
-    ))}
-  </ol>
-</Base>
+<V lang="en" />

@@ -1,0 +1,17 @@
+---
+import CaseDetail from '../../../views/CaseDetail.astro';
+import { getCases } from '../../../i18n/cases';
+import { otherLangs, type Lang } from '../../../i18n/ui';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of otherLangs) {
+    const cases = await getCases(lang);
+    cases.forEach((entry, i) => paths.push({ params: { lang, slug: entry.slug }, props: { entry, index: i + 1 } }));
+  }
+  return paths;
+}
+const lang = Astro.params.lang as Lang;
+const { entry, index } = Astro.props;
+---
+<CaseDetail lang={lang} entry={entry} index={index} />

@@ -1,11 +1,13 @@
 ---
+import { localPath, type Lang } from '../i18n/ui';
 interface Props {
-  id: string;
-  data: { title: string; label: string; summary: string; role: string; status: string; tags: string[] };
+  lang: Lang;
+  slug: string;
+  data: { title: string; label: string; summary: string; role: string };
 }
-const { id, data } = Astro.props;
+const { lang, slug, data } = Astro.props;
 ---
-<a class="card" href={`/cases/${id}`}>
+<a class="card" href={localPath(lang, `/cases/${slug}`)}>
   <span class="case-label">{data.label}</span>
   <h3>{data.title}</h3>
   <p>{data.summary}</p>

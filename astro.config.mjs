@@ -5,5 +5,9 @@ import sitemap from '@astrojs/sitemap';
 // Ele é usado no sitemap, no link canônico e nas prévias de compartilhamento.
 export default defineConfig({
   site: 'https://portfolio-pm-aandradeaires.vercel.app',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      i18n: { defaultLocale: 'en', locales: { en: 'en', es: 'es', pt: 'pt-BR' } },
+    }),
+  ],
 });

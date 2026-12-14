@@ -1,0 +1,11 @@
+---
+import CaseDetail from '../../views/CaseDetail.astro';
+import { getCases } from '../../i18n/cases';
+
+export async function getStaticPaths() {
+  const cases = await getCases('en');
+  return cases.map((entry, i) => ({ params: { slug: entry.slug }, props: { entry, index: i + 1 } }));
+}
+const { entry, index } = Astro.props;
+---
+<CaseDetail lang="en" entry={entry} index={index} />

@@ -1,5 +1,7 @@
 // =============================================================
-// ARQUIVO PRINCIPAL DE EDIÇÃO
+// ARQUIVO PRINCIPAL DE EDIÇÃO (versão em inglês)
+// As versões em espanhol e português ficam em site.es.ts e site.pt.ts:
+// quando mudar um fato aqui, mude também lá.
 // Quase tudo o que aparece no site vem daqui. Edite os textos
 // entre aspas e salve. Regra: só entra o que você consegue provar.
 // =============================================================
@@ -104,8 +106,8 @@ export const experience = [
 // Quando passar numa prova: troque para 'done', troque "target" pelo ano
 // em "year" e cole o link da credencial em "url".
 export const certifications = [
-  { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services', status: 'in-progress', target: 'Dec 2026', year: '', url: '' },
-  { name: 'Microsoft AI-901', issuer: 'Microsoft', status: 'in-progress', target: 'Dec 2026', year: '', url: '' },
+  { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services', status: 'in-progress', target: '2026-12', year: '', url: '' },
+  { name: 'Microsoft AI-901', issuer: 'Microsoft', status: 'in-progress', target: '2026-12', year: '', url: '' },
   { name: 'AI Product Leaders', issuer: 'Tera', status: 'done', target: '', year: '', url: '' },
   { name: 'Blockchain and Business: Applications and Implications', issuer: 'INSEAD', status: 'done', target: '', year: '2025', url: '' },
   { name: 'Transacting on the Blockchain', issuer: 'INSEAD', status: 'done', target: '', year: '2025', url: '' },
@@ -117,6 +119,13 @@ export const certifications = [
   { name: 'Kanban Management Professional (KMP I)', issuer: 'Kanban University', status: 'done', target: '', year: '', url: '' },
   { name: 'Professional Scrum Master (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '', url: '' },
   { name: 'Professional Scrum Product Owner (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '', url: '' },
+];
+
+// Texto longo da página About
+export const aboutParagraphs = [
+  'Today I support product strategy and operations for a card processing platform operating in around 8 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
+  'I have built our AI-assisted product workflow three times as our tools changed: first with a chat assistant, then with agents inside our work-management tool, and now with an AI coding agent. Along the way I learned to reverse-engineer platform behavior from engineering documents and diagrams, write PRDs with Mermaid flows, and measure the time the workflow saves in days and hours.',
+  'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain-as-a-Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 
 // Formação (mesma do CV)

@@ -1,12 +1,4 @@
 ---
-import Base from '../../layouts/Base.astro';
-import CaseBlocks from '../../components/CaseBlocks.astro';
-import { getCollection } from 'astro:content';
-
-const cases = (await getCollection('cases')).sort((a, b) => a.data.order - b.data.order);
+import V from '../../views/Cases.astro';
 ---
-<Base title="Case studies" description="Case studies in AI workflow automation, product operations, payments, Drex and tokenization.">
-  <h1>Case studies</h1>
-  <p class="lead">AI workflow, product operations and payments work, each told as challenge, what I did and results. Only public sources or sanitized material.</p>
-  {cases.map((c, i) => <CaseBlocks id={c.id} index={i + 1} data={c.data} />)}
-</Base>
+<V lang="en" />

@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import CertList from '../components/CertList.astro';
+import { getData } from '../data';
+import { t, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = t(lang);
+const { education } = getData(lang);
+---
+<Base lang={lang} title={u.certsTitle} description={u.certsDesc}>
+  <h1>{u.certsTitle}</h1>
+  <h2>{u.inProgress}</h2>
+  <CertList lang={lang} only="in-progress" />
+  <h2>{u.certifications}</h2>
+  <CertList lang={lang} only="done" />
+  <h2>{u.education}</h2>
+  <ol class="timeline">
+    {education.map((e) => (
+      <li>
+        <h3>{e.name}</h3>
+        <div class="period">{e.school} · {e.year}</div>
+      </li>
+    ))}
+  </ol>
+</Base>

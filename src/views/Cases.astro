@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import CaseBlocks from '../components/CaseBlocks.astro';
+import { getCases } from '../i18n/cases';
+import { t, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = t(lang);
+const cases = await getCases(lang);
+---
+<Base lang={lang} title={u.caseStudies} description={u.casesDesc}>
+  <h1>{u.caseStudies}</h1>
+  <p class="lead">{u.casesLead}</p>
+  {cases.map((c, i) => <CaseBlocks lang={lang} slug={c.slug} index={i + 1} data={c.data} />)}
+</Base>

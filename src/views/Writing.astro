@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { getData } from '../data';
+import { t, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = t(lang);
+const { site } = getData(lang);
+---
+<Base lang={lang} title={u.writingTitle} description={u.writingDesc}>
+  <h1>{u.writingTitle}</h1>
+  <p class="lead">{u.writingLead}</p>
+  <div class="actions">
+    {site.newsletter && <a class="btn" href={site.newsletter}>{u.readNewsletter}</a>}
+    <a class={site.newsletter ? 'btn secondary' : 'btn'} href={`${site.linkedin}/recent-activity/all/`}>{u.postsLinkedIn}</a>
+  </div>
+</Base>

@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import CaseBlocks from '../components/CaseBlocks.astro';
+import { render } from 'astro:content';
+import { t, localPath, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; entry: any; index: number }
+const { lang, entry, index } = Astro.props;
+const u = t(lang);
+const { Content } = await render(entry);
+const d = entry.data;
+---
+<Base lang={lang} title={d.title} description={d.summary}>
+  <p><a href={localPath(lang, '/cases')}>{u.allCases}</a></p>
+  <CaseBlocks lang={lang} slug={entry.slug} index={index} data={d} link={false} heading="h1" />
+  <div class="tags">{d.tags.map((tg: string) => <span class="tag">{tg}</span>)}</div>
+  <article class="prose">
+    <Content />
+    {d.sources.length > 0 && (
+      <>
+        <h2>{u.publicSources}</h2>
+        <ul>{d.sources.map((s: { url: string; label: string }) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+      </>
+    )}
+  </article>
+</Base>

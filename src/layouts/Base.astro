@@ -1,26 +1,32 @@
 ---
 import '../styles/global.css';
-import { site } from '../data/site';
+import { getData } from '../data';
+import { languages, htmlLang, t, localPath, stripLang, type Lang } from '../i18n/ui';
 
 interface Props {
+  lang?: Lang;
   title?: string;
   description?: string;
 }
 
-const { title, description = site.description } = Astro.props;
+const { lang = 'en', title } = Astro.props;
+const { site } = getData(lang);
+const u = t(lang);
+const description = Astro.props.description ?? site.description;
 const fullTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.role}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const basePath = stripLang(Astro.url.pathname.replace(/\/$/, '') || '/');
 
 const nav = [
-  { href: '/', label: 'Home' },
-  { href: '/about', label: 'About' },
-  { href: '/cases', label: 'Cases' },
-  { href: '/certifications', label: 'Certifications' },
-  { href: '/writing', label: 'Writing' },
+  { href: '/', label: u.nav.home },
+  { href: '/about', label: u.nav.about },
+  { href: '/cases', label: u.nav.cases },
+  { href: '/certifications', label: u.nav.certs },
+  { href: '/writing', label: u.nav.writing },
 ];
 
-const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const isActive = (href: string) => (href === '/' ? basePath === '/' : basePath.startsWith(href));
+const langs = Object.keys(languages) as Lang[];
 
 const personJsonLd = {
   '@context': 'https://schema.org',
@@ -33,6 +39,7 @@ const personJsonLd = {
     'AI Product Management',
     'Workflow Automation',
     'Product Operations',
+    'Platform Products',
     'Payment Systems',
     'Card Networks',
     'Digital Assets',
@@ -42,13 +49,17 @@ const personJsonLd = {
 };
 ---
 <!doctype html>
-<html lang="en">
+<html lang={htmlLang[lang]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {langs.map((l) => (
+      <link rel="alternate" hreflang={htmlLang[l]} href={new URL(localPath(l, basePath), Astro.site)} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={new URL(basePath, Astro.site)} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="robots" content="index, follow" />
@@ -65,20 +76,25 @@ const personJsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(personJsonLd)} />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main">{u.skip}</a>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="/">{site.name}</a>
+        <a class="brand" href={localPath(lang, '/')}>{site.name}</a>
         <nav aria-label="Main">
           <ul>
             {nav.map((item) => (
               <li>
-                <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>{item.label}</a>
+                <a href={localPath(lang, item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>{item.label}</a>
               </li>
             ))}
           </ul>
         </nav>
-        <a class="btn btn-sm" href={site.linkedin} rel="me">Contact</a>
+        <div class="lang-switch" role="group" aria-label={u.language}>
+          {langs.map((l) => (
+            <a href={localPath(l, basePath)} hreflang={htmlLang[l]} lang={htmlLang[l]} aria-current={l === lang ? 'true' : undefined}>{languages[l]}</a>
+          ))}
+        </div>
+        <a class="btn btn-sm" href={site.linkedin} rel="me">{u.contact}</a>
       </div>
     </header>
     <main id="main" class="wrap">
