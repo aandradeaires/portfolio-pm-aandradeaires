@@ -2,7 +2,7 @@
 title: "From ~90 to ~10 days: delivery flow and agile metrics for infrastructure squads"
 label: "PRODUCT OPS · AGILE METRICS · B2B SAAS"
 summary: "As agile analyst, I set up the delivery routine and agile metrics for API and back-end squads on a B2B SaaS platform whose territorial data large financial institutions consult before granting credit."
-role: "Agile Analyst · Agrotools"
+role: "Agile Delivery Analyst, Engineering Metrics & Flow · Agrotools"
 period: "Apr 2022 – Jan 2024"
 status: "in-progress"
 order: 5

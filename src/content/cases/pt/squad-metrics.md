@@ -2,7 +2,7 @@
 title: "De ~90 para ~10 dias: fluxo de entrega e métricas ágeis para squads de infraestrutura"
 label: "PRODUCT OPS · MÉTRICAS ÁGEIS · SAAS B2B"
 summary: "Como analista ágil, estruturei a rotina de entrega e as métricas ágeis de squads de APIs e back-end numa plataforma SaaS B2B cujos dados territoriais as grandes instituições financeiras consultam antes de conceder crédito."
-role: "Analista Ágil · Agrotools"
+role: "Agile Delivery Analyst, Engineering Metrics & Flow · Agrotools"
 period: "abr 2022 – jan 2024"
 status: "in-progress"
 order: 5

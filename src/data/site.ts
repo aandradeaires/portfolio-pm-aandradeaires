@@ -44,9 +44,10 @@ export const focusAreas = [
 export const experience = [
   {
     company: 'Getnet',
-    role: 'Product Strategy Specialist',
+    role: 'Product Operations & AI Automation Specialist | Product Strategy',
     period: 'Feb 2026 – present',
     points: [
+      'Formal title: Especialista em Estratégia de Produtos (Product Strategy Specialist).',
       'Shape product strategy with my lead and manager for a card processing platform operating in 9 countries: I work with the country teams, understand their requests (card scheme mandates, local regulation) and run the initial triage before handing them to the specialist PMs.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
       'Designed and run the upstream process PMs use to move demands from intake to PRD.',
@@ -56,9 +57,10 @@ export const experience = [
   },
   {
     company: 'Banco BV',
-    role: 'Digital Assets & Innovation Product Analyst',
+    role: 'Digital Assets Product Analyst, Tokenization & Innovation',
     period: 'Apr 2025 – Jan 2026',
     points: [
+      'Formal title: Analista de Produtos de Ativos Digitais e Inovação.',
       'Ran product discoveries on AI and tokenization opportunities for regulated financial products, mainly capital markets and agribusiness credit instruments.',
       'Structured business models within CVM and Central Bank rules, turning innovation ideas into feasible proposals.',
       'Presented and aligned strategy with executives, CTOs and C-level stakeholders.',
@@ -66,38 +68,32 @@ export const experience = [
   },
   {
     company: 'TecBan',
-    role: 'Digital Assets & Innovation Product Analyst · CBDC, Drex',
+    role: 'Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'Jan 2024 – Mar 2025',
     points: [
+      'Formal title: Analista de Produtos de Ativos Digitais e Inovação.',
       'Business-side product analyst for Drex pilot use cases (second phase, tokenized agribusiness assets: green CPR and CRA): BPMN flows, user stories, prototypes with UX/UI and routines with developers.',
       'Product manager and product owner of a Blockchain-as-a-Service platform (B2B and B2B2C): vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
     ],
   },
   {
     company: 'Agrotools',
-    role: 'Agile Analyst',
+    role: 'Agile Delivery Analyst, Engineering Metrics & Flow',
     period: 'Apr 2022 – Jan 2024',
     points: [
+      'Formal title: Analista de Projetos Ágeis (Agile Project Analyst).',
       'Coordinated delivery flow for up to seven cross-functional squads across two business units, leading four directly.',
       'Helped define squad metrics (lead time, velocity, throughput) and turned them into insights for leadership.',
     ],
   },
   {
     company: 'VilelaCoelho',
-    role: 'Associate Lawyer',
+    role: 'Associate Lawyer, Tech, IP & Digital Assets | Legal Ops',
     period: 'Apr 2021 – Apr 2022',
     points: [
+      'Formal title: Advogada Associada (Associate Lawyer).',
       'Legal consultant on copyright projects for NFTs and the gaming market, plus digital law, contracts and data protection.',
       'Implemented agile legal management at the firm: Kanban workflows, lead time and cycle time, and agile delivery to clients.',
-    ],
-  },
-  {
-    company: 'Consulting',
-    role: 'Project Manager & Scrum Master',
-    period: 'Feb 2019 – Dec 2020',
-    points: [
-      'Facilitated agile ceremonies, backlog refinement and delivery metrics monitoring in digital projects.',
-      'Supported team organization and demand prioritization.',
     ],
   },
 ];

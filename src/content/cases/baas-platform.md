@@ -2,7 +2,7 @@
 title: "Nexchain: launching a tokenization platform with a live public-benefits use case"
 label: "PLATFORM · TOKENIZATION · B2B"
 summary: "Product manager and product owner of Nexchain, TecBan's Blockchain-as-a-Service platform for the tokenized economy and digital assets, launched in July 2024."
-role: "Digital Assets & Innovation Product Analyst · TecBan"
+role: "Business Product Owner, Digital Assets & Tokenization · TecBan"
 period: "2024 – 2025"
 status: "in-progress"
 order: 3

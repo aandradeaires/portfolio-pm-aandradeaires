@@ -35,9 +35,10 @@ export const aboutParagraphs = [
 export const experience = [
   {
     company: 'Getnet',
-    role: 'Especialista en Estrategia de Producto',
+    role: 'Product Operations & AI Automation Specialist | Product Strategy',
     period: 'feb 2026 – actualidad',
     points: [
+      'Cargo formal: Especialista em Estratégia de Produtos (Product Strategy Specialist).',
       'Construyo la estrategia de producto con mi líder y mi gerente para una plataforma de procesamiento de tarjetas que opera en 9 países: trabajo con los países, entiendo sus pedidos (mandatos de las marcas de tarjetas, regulación local) y hago el triaje inicial antes de pasarlos a los PMs especialistas.',
       'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
       'Diseñé y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
@@ -47,9 +48,10 @@ export const experience = [
   },
   {
     company: 'Banco BV',
-    role: 'Analista de Producto de Activos Digitales e Innovación',
+    role: 'Digital Assets Product Analyst, Tokenization & Innovation',
     period: 'abr 2025 – ene 2026',
     points: [
+      'Cargo formal: Analista de Produtos de Ativos Digitais e Inovação.',
       'Conduje discoveries de producto sobre oportunidades de IA y tokenización para productos financieros regulados, principalmente instrumentos de mercado de capitales y de crédito agrícola.',
       'Estructuré modelos de negocio dentro de las reglas de la CVM y del Banco Central, convirtiendo ideas de innovación en propuestas viables.',
       'Presenté y alineé la estrategia con ejecutivos, CTOs y alta dirección.',
@@ -57,38 +59,32 @@ export const experience = [
   },
   {
     company: 'TecBan',
-    role: 'Analista de Producto de Activos Digitales e Innovación · CBDC, Drex',
+    role: 'Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'ene 2024 – mar 2025',
     points: [
+      'Cargo formal: Analista de Produtos de Ativos Digitais e Inovação.',
       'Analista de producto en el lado de negocio de los casos de uso del piloto Drex (segunda fase, activos agrícolas tokenizados: CPR verde y CRA): flujos en BPMN, user stories, prototipos con UX/UI y rutinas con los desarrolladores.',
       'Product manager y product owner de una plataforma de Blockchain-as-a-Service (B2B y B2B2C): visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
     ],
   },
   {
     company: 'Agrotools',
-    role: 'Agile Analyst',
+    role: 'Agile Delivery Analyst, Engineering Metrics & Flow',
     period: 'abr 2022 – ene 2024',
     points: [
+      'Cargo formal: Analista de Projetos Ágeis (Agile Project Analyst).',
       'Coordiné el flujo de entrega de hasta siete squads multifuncionales en dos unidades de negocio, liderando cuatro directamente.',
       'Ayudé a definir métricas de los squads (lead time, velocity, throughput) y las convertí en insights para el liderazgo.',
     ],
   },
   {
     company: 'VilelaCoelho',
-    role: 'Abogada Asociada',
+    role: 'Associate Lawyer, Tech, IP & Digital Assets | Legal Ops',
     period: 'abr 2021 – abr 2022',
     points: [
+      'Cargo formal: Advogada Associada (Associate Lawyer).',
       'Consultora jurídica en proyectos de derechos de autor en NFT y en el mercado de videojuegos, además de derecho digital, contratos y protección de datos.',
       'Implementé la gestión jurídica ágil en el despacho: flujos de trabajo en Kanban, lead time y cycle time, y entrega ágil al cliente.',
-    ],
-  },
-  {
-    company: 'Consultoría',
-    role: 'Project Manager & Scrum Master',
-    period: 'feb 2019 – dic 2020',
-    points: [
-      'Facilité ceremonias ágiles, refinamiento de backlog y seguimiento de métricas de entrega en proyectos digitales.',
-      'Apoyé la organización del equipo y la priorización de demandas.',
     ],
   },
 ];
