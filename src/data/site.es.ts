@@ -3,7 +3,7 @@
 
 export const site = {
   role: 'AI Product Manager',
-  headline: 'Productos de plataforma y basados en datos · Infraestructura fintech y de pagos',
+  headline: 'Pagos, Pix y Tarjetas · IA Generativa y Automatización de Workflows con IA · Activos Digitales y Tokenización',
   tagline:
     'Automatizo workflows y procesos de producto con IA, creo productos de IA y estructuro operaciones de producto para plataformas financieras: procesamiento de tarjetas, pagos, activos digitales y tokenización. Más de diez años de trabajo jurídico y regulatorio me ayudan a convertir reglas en requisitos que la ingeniería puede construir, y como product owner tomaba las decisiones de alcance, incluido qué no construir.',
   description:

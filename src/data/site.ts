@@ -10,7 +10,7 @@ export const site = {
   name: 'Amanda Andrade Aires',
   role: 'AI Product Manager',
   // Mesma linha de título do CV (aparece no topo da home)
-  headline: 'Platform & Data-Driven Products · Fintech & Payments Infrastructure',
+  headline: 'Payments, Pix & Cards · Generative AI & AI Workflow Automation · Digital Assets & Tokenization',
   tagline:
     'I automate product workflows and processes with AI, build AI products and structure product operations for financial platforms: card processing, payments, digital assets and tokenization. Over ten years of legal and regulatory work help me turn rules into requirements engineers can build, and as a product owner I made the scope calls, including what not to build.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
