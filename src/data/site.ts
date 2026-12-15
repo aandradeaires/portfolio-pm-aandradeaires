@@ -48,9 +48,10 @@ export const focusAreas = [
 export const experience = [
   {
     company: 'Getnet',
-    role: 'Product Operations & AI Automation Specialist | Product Strategy',
+    role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'Feb 2026 – present',
     points: [
+      'Lead intake, prioritization and routing across 9 countries to specialist PMs, through influence (no direct reports).',
       'Shape product strategy with my lead and manager for a card processing platform operating in 9 countries: I work with the country teams, understand their requests (card scheme mandates, local regulation) and run the initial triage before handing them to the specialist PMs.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
       'Designed and run the upstream process PMs use to move demands from intake to PRD.',

@@ -2,7 +2,7 @@
 title: "IA aplicada a Product Operations: de la entrada de demandas a un pipeline de especificación auditable en producción"
 label: "IA · PRODUCT OPS · AUTOMATIZACIÓN DE WORKFLOWS"
 summary: "Diseñé un proceso de gestión de demandas para una plataforma de procesamiento de tarjetas y construí encima una capa de IA, hoy en producción: triaje con nota de calidad, borrador de especificación, detección de duplicados y aprobación humana en cada escritura."
-role: "Product Operations & AI Automation Specialist · Getnet"
+role: "Product Strategy & Operations Lead · Getnet"
 period: "2026"
 status: "in-progress"
 order: 1

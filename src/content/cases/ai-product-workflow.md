@@ -2,7 +2,7 @@
 title: "AI applied to Product Operations: from demand intake to a live, auditable spec pipeline"
 label: "AI · PRODUCT OPS · WORKFLOW AUTOMATION"
 summary: "I designed a demand-management process for a card processing platform and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
-role: "Product Operations & AI Automation Specialist · Getnet"
+role: "Product Strategy & Operations Lead · Getnet"
 period: "2026"
 status: "in-progress"
 order: 1

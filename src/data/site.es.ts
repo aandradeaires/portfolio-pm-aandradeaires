@@ -39,9 +39,10 @@ export const aboutParagraphs = [
 export const experience = [
   {
     company: 'Getnet',
-    role: 'Product Operations & AI Automation Specialist | Product Strategy',
+    role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'feb 2026 – actualidad',
     points: [
+      'Lidero la entrada, la priorización y el encaminamiento de las demandas de los 9 países hacia los PMs especialistas, por influencia (sin reportes directos).',
       'Construyo la estrategia de producto con mi líder y mi gerente para una plataforma de procesamiento de tarjetas que opera en 9 países: trabajo con los países, entiendo sus pedidos (mandatos de las marcas de tarjetas, regulación local) y hago el triaje inicial antes de pasarlos a los PMs especialistas.',
       'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
       'Diseñé y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
