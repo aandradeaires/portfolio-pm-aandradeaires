@@ -3,47 +3,58 @@
 
 export const site = {
   role: 'AI Product Manager',
-  headline: 'Produtos de plataforma e orientados a dados · Infraestrutura de fintech e pagamentos',
+  headline: 'Pagamentos, Pix e Cartões · IA Generativa e Automação de Workflows com IA · Ativos Digitais e Tokenização',
   tagline:
-    'Sou AI Product Manager e desenho workflows de IA para times de produto em plataformas financeiras: processamento de cartões, pagamentos, ativos digitais e tokenização. Minha formação em direito me ajuda a transformar restrições regulatórias e técnicas em requisitos que a engenharia consegue construir.',
+    'Sou product manager com cabeça de negócio: começo pelo mercado, pelo cliente e pelo que faz o produto gerar valor para o negócio, e decido pesando finanças, go‑to‑market, risco e regulação.\nMais de dez anos de atuação jurídica e regulatória ampliam essa visão e me ajudam a transformar regras em requisitos que a engenharia consegue construir.\nMergulho no técnico quando o produto pede, em Pagamentos, Cartões, Digital Assets e IA, sem perder o negócio de vista.\nComo product owner, eu tomava as decisões de escopo, incluindo o que não construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager em produtos de plataforma e orientados a dados para fintech e infraestrutura de pagamentos: workflows de IA, operações de produto, Drex e tokenização.',
-  location: 'Em mudança para Bruxelas, Bélgica · disponibilidade imediata · aberta a vagas híbridas ou remotas no Benelux, Espanha e Holanda',
+  location: 'Disponível para vagas remotas e híbridas em toda a Europa',
+  languages: [
+    { flag: 'gb', name: 'Inglês', level: 'B1+' },
+    { flag: 'es', name: 'Espanhol', level: 'A2' },
+    { flag: 'fr', name: 'Francês', level: 'estudando' },
+    { flag: 'br', name: 'Português', level: 'nativo' },
+  ],
 };
 
 export const focusAreas = [
   {
-    title: 'Automação de workflows com IA',
-    text: 'Construí três vezes o workflow de IA de um time de produto conforme as ferramentas mudaram: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos de engenharia.',
+    title: 'Automação de Workflows e Processos com IA',
+    text: 'Construí vários workflows de IA para um time de produto, acompanhando a evolução das ferramentas: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. No dia a dia também uso as IAs de mercado, como ChatGPT, Claude, Gemini e Perplexity. Os workflows rodam em produção na entrada de demandas, na triagem com nota de qualidade, no rascunho de especificação e na detecção de duplicidade, sempre com aprovação humana.',
   },
   {
-    title: 'Operações de produto',
-    text: 'Processo de upstream da entrada da demanda até o PRD, métricas de processo, tempo economizado medido em dias e horas, e documentação que funciona como fonte única de verdade do time.',
+    title: 'Produtos de IA',
+    text: 'Agentes com bibliotecas de governança versionadas, um assistente de conhecimento de domínio que precisa citar as fontes e a qualidade da IA medida contra revisores humanos, não só a adoção.',
   },
   {
-    title: 'Pagamentos, bandeiras de cartão e tokenização',
-    text: 'Processamento de cartões em 9 países, incluindo os mandatos das bandeiras; Drex (CBDC brasileira) e tokenização. Transformar regulação em requisitos construíveis.',
+    title: 'Produtos de Plataforma e Product Operations',
+    text: 'Um processo de gestão de demandas que virou o fluxo oficial, um pipeline de dados determinístico a partir do Jira, hubs de operações e executivo, e métricas do processo, do produto e da própria IA.',
+  },
+  {
+    title: 'Produtos de Pagamentos, PIX, Drex, Cartões e Digital Assets',
+    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras. Em Digital Assets, tokenização de ativos tradicionais, como títulos do mercado de capitais do agronegócio (CPR verde, CRA e CDCA), e de ativos digitais e do mercado de capitais: casos de uso do piloto Drex, a plataforma Blockchain‑as‑a‑Service Nexchain e um título do mercado de capitais (CDCA) tokenizado.',
   },
 ];
 
 export const aboutParagraphs = [
   'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em 9 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
-  'Construí três vezes o nosso workflow de produto com IA conforme as ferramentas mudaram: primeiro com assistentes em GPT, depois com agentes do Rovo dentro do Jira e do Confluence e agora com Copilot e Copilot Studio. No caminho aprendi a fazer engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia, a escrever PRDs com fluxos em Mermaid e a medir em dias e horas o tempo que o workflow economiza.',
-  'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain-as-a-Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
+  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT, depois agentes do Rovo dentro do Jira e do Confluence e agora Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. Também escrevo PRDs com fluxos em Mermaid.',
+  'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain‑as‑a‑Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
 ];
 
 export const experience = [
   {
-    company: 'Getnet',
-    role: 'Product Operations & AI Automation Specialist | Product Strategy',
+    company: 'Processadora de cartões',
+    role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'fev 2026 – atual',
     points: [
-      'Cargo formal: Especialista em Estratégia de Produtos (Product Strategy Specialist).',
-      'Construo a estratégia de produto com meu líder e meu gestor para uma plataforma de processamento de cartões que opera em 9 países: interajo com os países, entendo os pedidos (mandatos das bandeiras, regulação local) e faço a triagem inicial antes de passá-los aos PMs especialistas.',
+      'Lidero a entrada, a priorização e o encaminhamento das demandas dos 9 países para os PMs especialistas.',
+      'Construo a estratégia de produto com os stakeholders para uma plataforma de processamento de cartões que opera hoje em 9 países: interajo com os países (América Latina e Europa), entendo os pedidos (mandatos das bandeiras, regulação local e pedidos de clientes que são instituições financeiras) e analiso a viabilidade e se o pedido está no escopo da plataforma antes de direcioná-lo ao time de especialistas.',
       'Estruturo a estratégia e a narrativa de roadmap que a liderança de produto apresenta aos stakeholders.',
-      'Desenhei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
-      'Construí três vezes o workflow de produto com IA do time conforme as ferramentas mudaram, incluindo PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia.',
-      'Defini métricas de processo e meço em dias e horas os ganhos de produtividade com IA.',
+      'Corresponsável pelo roadmap anual da plataforma para países da América Latina e da Europa: escopo por mercado, lacunas e sequenciamento de releases; coordeno dependências com times locais, engenharia, arquitetura e integradores e reflito nas releases as decisões sobre mandatos das bandeiras.',
+      'Desenhei, aprimorei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
+      'Construí vários workflows de produto com IA para o time conforme as ferramentas evoluíram, incluindo PRDs com fluxos, BPMN, fluxogramas e documentação de gestão de produto.',
+      'Defini as métricas do processo e meço e evoluo os ganhos de produtividade com IA.',
     ],
   },
   {
@@ -51,7 +62,6 @@ export const experience = [
     role: 'Senior Digital Assets Product Analyst, Tokenization & Innovation',
     period: 'abr 2025 – jan 2026',
     points: [
-      'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
       'Conduzi discoveries de produto sobre oportunidades de IA e tokenização para produtos financeiros regulados, principalmente instrumentos de mercado de capitais e de crédito do agronegócio.',
       'Estruturei modelos de negócio dentro das regras da CVM e do Banco Central, transformando ideias de inovação em propostas viáveis.',
       'Apresentei e alinhei a estratégia com executivos, CTOs e C-level.',
@@ -62,9 +72,8 @@ export const experience = [
     role: 'Senior Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'jan 2024 – mar 2025',
     points: [
-      'Cargo formal: Analista Sênior de Produtos de Ativos Digitais e Inovação (Senior Digital Assets & Innovation Product Analyst).',
-      'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, ativos do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
-      'Product owner da Nexchain, plataforma de Blockchain-as-a-Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
+      'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, títulos do mercado de capitais do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
+      'Product manager / product owner da Nexchain, plataforma de Blockchain‑as‑a‑Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
     ],
   },
   {
@@ -72,7 +81,6 @@ export const experience = [
     role: 'Agile Delivery Analyst, Engineering Metrics & Flow',
     period: 'abr 2022 – jan 2024',
     points: [
-      'Cargo formal: Analista de Projetos Ágeis (Agile Project Analyst).',
       'Trabalhei com sete squads de infraestrutura (APIs e back-end), quatro delas todos os dias, apoiando quatro product owners e conduzindo o planejamento dos desenvolvedores.',
       'Implementei as métricas ágeis em painéis do Azure DevOps, revisadas diariamente com as squads e semanalmente com a liderança; o lead time de desenvolvimento caiu de cerca de 90 para cerca de 10 dias.',
     ],
@@ -82,7 +90,6 @@ export const experience = [
     role: 'Associate Lawyer, Tech, IP & Digital Assets | Legal Ops',
     period: 'abr 2021 – abr 2022',
     points: [
-      'Cargo formal: Advogada Associada (Associate Lawyer).',
       'Consultora jurídica em projetos de direitos autorais em NFT e no mercado de games, além de direito digital, contratos e proteção de dados.',
       'Implementei a gestão jurídica ágil no escritório: fluxos de trabalho em Kanban, lead time e cycle time, e entrega ágil ao cliente.',
     ],
@@ -98,8 +105,16 @@ export const education = [
 ];
 
 export const stats = [
-  { value: '5+', label: 'anos em produto, entrega ágil e product ops' },
-  { value: '9', label: 'países na plataforma de cartões que apoio' },
-  { value: '3×', label: 'workflow de produto com IA reconstruído' },
-  { value: '7', label: 'squads multidisciplinares no mesmo fluxo de entrega na Agrotools' },
+  { value: '9', label: 'países numa única plataforma de processamento de cartões' },
+  { value: '150 mil+', label: 'eventos num pipeline de dados determinístico, além de uma biblioteca RAG de domínio' },
+  { value: '~90 → ~10', label: 'dias de lead time de desenvolvimento em squads de infraestrutura' },
+  { value: '7', label: 'squads, além de jurídico, compliance, comercial e financeiro, alinhados sem autoridade formal' },
+];
+
+// Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
+export const skills = [
+  { group: 'IA e automação', items: ['ChatGPT e GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'Gestão de trabalho e documentação', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
+  { group: 'Métodos de produto', items: ['PRDs e especificações funcionais', 'BPMN', 'Diagramas em Mermaid', 'Discovery e prototipação com UX', 'Roadmap multi-país e planejamento de releases', 'Gestão de dependências', 'Governança de backlog', 'OKRs e KPIs', 'Scrum e Kanban', 'Métricas de fluxo (lead time, cycle time)'] },
+  { group: 'Domínios', items: ['Processamento de cartões e mandatos das bandeiras', 'Pagamentos', 'Migração de plataforma', 'Drex (CBDC brasileira)', 'Tokenização e ativos digitais', 'Proteção de dados (LGPD, GDPR)', 'Direito digital e contratos'] },
 ];

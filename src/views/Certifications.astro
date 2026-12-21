@@ -10,8 +10,6 @@ const { education } = getData(lang);
 ---
 <Base lang={lang} title={u.certsTitle} description={u.certsDesc}>
   <h1>{u.certsTitle}</h1>
-  <h2>{u.inProgress}</h2>
-  <CertList lang={lang} only="in-progress" />
   <h2>{u.certifications}</h2>
   <CertList lang={lang} only="done" />
   <h2>{u.education}</h2>

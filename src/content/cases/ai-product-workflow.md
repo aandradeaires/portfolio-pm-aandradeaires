@@ -1,15 +1,19 @@
 ---
-title: "AI applied to Product Operations: from demand intake to a live, auditable spec pipeline"
-label: "AI · PRODUCT OPS · WORKFLOW AUTOMATION"
-summary: "I designed a demand-management process for a card processing platform and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
-role: "Product Operations & AI Automation Specialist · Getnet"
+title: "Product strategy and AI in Product Operations"
+subtitle: "From demand intake to a live, auditable spec pipeline"
+label: "PRODUCT STRATEGY · PRODUCT OPS · AI AUTOMATION"
+summary: "I support product strategy for a card processing platform in 9 countries. I also designed a demand‑management process for it and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
+role: "Product Strategy & Operations Lead · Card processor"
+sector: "Card processor"
 period: "2026"
 status: "in-progress"
 order: 1
-tags: ["AI workflow automation", "Product Operations", "Human in the loop", "Jira", "Copilot Studio"]
-challenge: "A card processing platform operating in 9 countries receives demands shaped by card scheme mandates and local regulation. They arrived in different formats and levels of detail, with no shared flow, and questions about volume, lead time, quality or duplicates depended on people's memory."
-solution: "I co-wrote the official functional-spec template and designed the new demand-management process: intake, triage, review, committee, discovery and conversion. On top of it I built an AI layer, first with GPT assistants, Jira, Confluence and Rovo, and now with Copilot and Copilot Studio. A deterministic data pipeline reads Jira into an operations hub and an executive hub with automatic checks before publishing. An intake-quality agent scores every new demand, reads attachments and drafts the spec in the official template. A hybrid lexical and LLM check flags demands that already exist in the backlog under other wording. The AI prepares, a person decides and the system records: nothing is written without human approval, and every write leaves a trace."
+tags: ["Product strategy", "Multi-country roadmap", "AI workflow automation", "Product Operations", "Human in the loop", "Jira", "Copilot Studio"]
+challenge: "A card processing platform operating in 9 countries across Latin America and Europe receives requests of every kind, from clients that are financial institutions and from the country teams, including local regulation and card scheme mandates. They arrived in different formats and levels of detail, with no shared flow, and questions about volume, lead time, quality or duplicates depended on people's memory."
+solution: "On product strategy, I work with stakeholders: I talk to the countries (Latin America and Europe), understand each request (card scheme mandates, local regulation and requests from clients that are financial institutions), assess feasibility and whether it fits the platform scope, and prioritize and route demands to the specialist PMs. I also structure the strategy and roadmap narrative that product leadership presents to stakeholders.\n\n### Front 1 · Product Operations and AI (I lead)\n\nI lead the demand process, intake quality and duplicate control. I co-wrote the official functional-spec template and designed the new demand‑management process: intake, triage, review, committee, discovery and conversion. On top of it I built an AI layer, first with GPT assistants, Jira, Confluence and Rovo, and now with Copilot and Copilot Studio. A deterministic data pipeline reads Jira into an operations hub and an executive hub with automatic checks before publishing. An intake-quality agent scores every new demand, reads attachments and drafts the spec in the official template. A hybrid lexical and LLM check flags demands that already exist in the backlog under other wording. The AI prepares, a person decides and the system records: nothing is written without human approval, and every write leaves a trace.\n\n### Front 2 · Multi-country roadmap and planning (co-owner)\n\nIn planning, I co-own the consolidation of the platform’s annual roadmap for countries in Latin America and Europe: goals, scope per market, gaps and exclusions, release sequencing, and the materials the business areas use to assess each delivery. I coordinate dependencies with local teams, engineering, architecture and integrators, keep the presented roadmap and the backlog consistent (goals, owners and classifications), and reflect card scheme mandate decisions in the releases: what is cancelled, postponed or bundled. I am also the requester for platform migration features with parallel running (dual run), and I led a clean-up of the demand backlog."
 results:
+  - "Strategy and roadmap narrative structured for product leadership to present to stakeholders, with demands from 9 countries triaged, prioritized and routed through one flow"
+  - "Annual roadmap consolidated with scope per market and release sequencing for countries in Latin America and Europe, with the presented roadmap and the backlog kept consistent"
   - "Demand-management process in production since April 2026, now the official flow, measured end to end"
   - "Live pipeline from new demand to draft spec, with a quality score and attachment reading"
   - "Duplicates caught at three points of the funnel, with an explainable verdict instead of a blind score"
@@ -22,4 +26,4 @@ results:
 sources: []
 ---
 
-> Internal numbers from my employer stay out of this page. In an interview I can walk through the method, the metrics framework and a generic version of the flow.
+> Exact internal numbers from my employer are not disclosed on this page.

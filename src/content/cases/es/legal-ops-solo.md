@@ -1,5 +1,6 @@
 ---
-title: "Legal Ops para un despacho unipersonal: un embudo con IA de la entrada a la reunión"
+title: "Legal Ops para un despacho unipersonal"
+subtitle: "Un embudo con IA de la entrada a la reunión"
 label: "LEGAL OPS · AUTOMATIZACIÓN · IA"
 summary: "Proyecto independiente: una capa de operaciones para un despacho jurídico unipersonal y consultivo, con formulario de entrada, triaje con IA, CRM, borradores para revisión y agenda de reuniones, hecha en Make y Google Workspace con aprobación humana en cada paso que llega al cliente."
 role: "Diseño de producto y automatización · proyecto independiente"

@@ -1,5 +1,6 @@
 ---
-title: "Legal Ops for a solo law practice: an AI-assisted funnel from intake to meeting"
+title: "Legal Ops for a solo law practice"
+subtitle: "An AI-assisted funnel from intake to meeting"
 label: "LEGAL OPS · AUTOMATION · AI"
 summary: "Independent project: an operations layer for a solo, boutique law practice, with an intake form, AI triage, a CRM, review drafts and meeting booking, built in Make and Google Workspace with human approval at every client-facing step."
 role: "Product & automation design · independent project"

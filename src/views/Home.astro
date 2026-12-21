@@ -14,9 +14,14 @@ const cases = await getCases(lang);
 <Base lang={lang}>
   <section class="hero">
     <p class="pill"><span class="dot" aria-hidden="true"></span>{site.location}</p>
+    <ul class="langs" aria-label={u.languagesLabel}>
+      {site.languages.map((l) => (
+        <li><img src={`/flags/${l.flag}.svg`} alt="" width="20" height="15" /><strong>{l.name}</strong> {l.level}</li>
+      ))}
+    </ul>
     <h1>{site.name}<span class="hero-role">{site.role}</span></h1>
     <p class="hero-headline">{site.headline}</p>
-    <p class="lead">{site.tagline}</p>
+    <div class="lead tagline">{site.tagline.split('\n').map((l) => <p>{l}</p>)}</div>
     <div class="actions">
       <a class="btn" href={site.linkedin} rel="me">{u.connect}</a>
       <a class="btn secondary" href={localPath(lang, '/cases')}>{u.seeCases}</a>
@@ -49,6 +54,6 @@ const cases = await getCases(lang);
   </div>
 
   <h2>{u.certsInProgress}</h2>
-  <CertList lang={lang} only="in-progress" withFeatured />
+  <CertList lang={lang} only="featured" />
   <p><a href={localPath(lang, '/certifications')}>{u.allCerts}</a></p>
 </Base>

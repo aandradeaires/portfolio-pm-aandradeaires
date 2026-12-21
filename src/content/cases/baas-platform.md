@@ -1,14 +1,16 @@
 ---
-title: "Nexchain: launching a tokenization platform with a live public-benefits use case"
+title: "Nexchain"
+subtitle: "Launching a tokenization platform with a live public-benefits use case"
 label: "PLATFORM · TOKENIZATION · B2B"
-summary: "Business product owner of Nexchain, TecBan's Blockchain-as-a-Service platform for the tokenized economy and digital assets, launched in July 2024."
+summary: "Product manager / product owner of Nexchain, TecBan's Blockchain‑as‑a‑Service platform for the tokenized economy and digital assets, launched in July 2024."
 role: "Senior Business Product Owner, Digital Assets & Tokenization · TecBan"
+sector: "Financial technology company"
 period: "2024 – 2025"
 status: "in-progress"
 order: 3
-tags: ["B2B platform", "Blockchain-as-a-Service", "Tokenization", "Go-to-market"]
+tags: ["B2B platform", "Blockchain‑as‑a‑Service", "Tokenization", "Go‑to‑market"]
 challenge: "Financial institutions and companies wanted to use blockchain and tokenization, and even simulate Drex pilot operations, without building their own infrastructure. TecBan needed a platform that could go to market and prove itself in a real use case."
-solution: "As product analyst acting as product owner, I built the vision and roadmap with leadership, managed internal and external stakeholders, led client demos and ran pricing studies. I supported the launch with marketing and the prototyping with UX, helped define OKRs and KPIs, and worked on the launch use case with Personal Card: São Paulo school benefits tokenized on Nexchain and spent by families through a mobile app at accredited stores, end to end."
+solution: "As product manager / product owner, I built the vision and roadmap with leadership, managed internal and external stakeholders, led client demos and ran pricing studies. I supported the launch with marketing and the prototyping with UX, helped define OKRs and KPIs, and worked on the launch use case with Personal Card: São Paulo school benefits tokenized on Nexchain and spent by families through a mobile app at accredited stores, end to end."
 results:
   - "Nexchain launched to the market at Blockchain.Rio, July 2024"
   - "Live use case: São Paulo municipal school benefits for supplies and uniforms running on Nexchain's blockchain"

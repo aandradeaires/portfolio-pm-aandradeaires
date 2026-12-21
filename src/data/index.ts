@@ -14,6 +14,7 @@ export function getData(lang: Lang) {
     education: d.education,
     aboutParagraphs: d.aboutParagraphs,
     stats: d.stats,
+    skills: d.skills,
     certifications: en.certifications,
   };
 }
