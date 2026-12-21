@@ -54,7 +54,7 @@ export const focusAreas = [
 // Linha do tempo (página About). Mesmos fatos do LinkedIn.
 export const experience = [
   {
-    company: 'Getnet',
+    company: 'Card processor',
     role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'Feb 2026 – present',
     points: [

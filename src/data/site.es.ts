@@ -44,7 +44,7 @@ export const aboutParagraphs = [
 
 export const experience = [
   {
-    company: 'Getnet',
+    company: 'Procesadora de tarjetas',
     role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'feb 2026 – actualidad',
     points: [

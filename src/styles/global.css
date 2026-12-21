@@ -291,3 +291,4 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
   .lead, .lead p, .prose p, .prose li, .card p, .case-section p, .case-summary,
   .case-highlights li, .result-grid li, .timeline p, .timeline li li { text-align: left !important; }
 }
+.case-front { font-size: 1.05rem; margin: 1.6rem 0 0.6rem; color: var(--ink); padding-left: 0.7rem; border-left: 3px solid var(--accent); }

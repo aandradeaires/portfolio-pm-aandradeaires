@@ -49,7 +49,7 @@ const paragraphs = data.solution.split(/\n\s*\n/).map((p) => p.trim()).filter(Bo
     </section>
     <section class="case-section">
       <h2>{u.whatIDid}</h2>
-      {paragraphs.map((p) => <p>{p}</p>)}
+      {paragraphs.map((p) => p.startsWith('### ') ? <h3 class="case-front">{p.slice(4)}</h3> : <p>{p}</p>)}
     </section>
     <section class="case-section wide">
       <h2>{u.results}</h2>
