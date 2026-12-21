@@ -114,7 +114,7 @@ export const stats = [
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
 export const skills = [
-  { group: 'IA y automatización', items: ['ChatGPT y GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'IA y automatización', items: ['ChatGPT y GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make', 'Supabase'] },
   { group: 'Gestión del trabajo y documentación', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
   { group: 'Métodos de producto', items: ['PRDs y especificaciones funcionales', 'BPMN', 'Diagramas de flujo', 'Discovery y prototipado con UX', 'Roadmap multipaís y planificación de releases', 'Gestión de dependencias', 'Gobernanza de backlog', 'OKRs y KPIs', 'Scrum y Kanban', 'Métricas de flujo (lead time, cycle time)'] },
   { group: 'Dominios', items: ['Procesamiento de tarjetas y mandatos de las redes', 'Pagos', 'Migración de plataformas', 'Drex (CBDC de Brasil)', 'Tokenización y activos digitales', 'Protección de datos (LGPD, GDPR)', 'Derecho digital y contratos'] },
