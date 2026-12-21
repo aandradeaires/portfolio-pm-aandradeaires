@@ -1,0 +1,19 @@
+---
+// Fluxograma genérico e anonimizado: etapas em sequência e, opcionalmente,
+// uma faixa de apoio (ex.: camada de IA). Só HTML e CSS: nítido em qualquer tela.
+interface Props { flow: { title: string; steps: { title: string; text: string }[]; lane?: string } }
+const { flow } = Astro.props;
+---
+<figure class="flow">
+  <figcaption>{flow.title}</figcaption>
+  <ol class="flow-steps" style={`--n:${flow.steps.length}`}>
+    {flow.steps.map((s, i) => (
+      <li class="flow-step">
+        <span class="flow-n">{i + 1}</span>
+        <strong>{s.title}</strong>
+        <span>{s.text}</span>
+      </li>
+    ))}
+  </ol>
+  {flow.lane && <p class="flow-lane">{flow.lane}</p>}
+</figure>

@@ -13,6 +13,7 @@ export const site = {
     { flag: 'gb', name: 'Inglés', level: 'B1+' },
     { flag: 'es', name: 'Español', level: 'A2' },
     { flag: 'fr', name: 'Francés', level: 'estudiando' },
+    { flag: 'nl', name: 'Neerlandés', level: 'estudiando' },
     { flag: 'br', name: 'Portugués', level: 'nativo' },
   ],
 };
@@ -20,11 +21,11 @@ export const site = {
 export const focusAreas = [
   {
     title: 'Automatización de Workflows y Procesos con IA',
-    text: 'Construí varios workflows de IA para un equipo de producto, evolucionando con las herramientas: asistentes en GPT, agentes de Rovo en Jira y Confluence, y ahora Copilot y Copilot Studio. En el día a día también uso las IAs del mercado, como ChatGPT, Claude, Gemini y Perplexity. Los workflows funcionan en producción en la entrada de demandas, el triaje con nota de calidad, el borrador de especificación y la detección de duplicados, siempre con aprobación humana.',
+    text: 'Construí varios workflows de IA para un equipo de producto, evolucionando con las herramientas: GPT, Rovo, Devin, Copilot y Copilot Studio. En el día a día también uso las IAs del mercado, como ChatGPT, Claude, Gemini y Perplexity. Los workflows funcionan en producción en la entrada de demandas, el triaje con nota de calidad, el borrador de especificación y la detección de duplicados, siempre con aprobación humana.',
   },
   {
     title: 'Productos de IA',
-    text: 'Agentes con bibliotecas de gobernanza versionadas, un asistente de conocimiento de dominio que debe citar sus fuentes y la calidad de la IA medida frente a revisores humanos, no solo la adopción.',
+    text: 'Agentes con bibliotecas de gobernanza versionadas y una biblioteca RAG de dominio, escrita, versionada y probada, detrás de un asistente de conocimiento (Rovo) que debe citar sus fuentes. La calidad de la IA se mide frente a revisores humanos, no solo por la adopción.',
   },
   {
     title: 'Productos de Plataforma y Product Operations',
@@ -38,7 +39,7 @@ export const focusAreas = [
 
 export const aboutParagraphs = [
   'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
-  'A medida que cambiaban las herramientas, fui construyendo nuevos workflows de IA: primero asistentes en GPT, después agentes de Rovo dentro de Jira y Confluence y ahora Copilot y Copilot Studio. Hoy cubren el ciclo de vida de la demanda en producción, del triaje y la nota de calidad al borrador de especificación y la detección de duplicados, siempre con aprobación humana. También escribo PRDs con flujos en Mermaid.',
+  'A medida que cambiaban las herramientas, fui construyendo nuevos workflows de IA: primero asistentes en GPT, después agentes de Rovo dentro de Jira y Confluence y, desde diciembre de 2026, Copilot y Copilot Studio. Hoy cubren el ciclo de vida de la demanda en producción, del triaje y la nota de calidad al borrador de especificación y la detección de duplicados, siempre con aprobación humana. También escribo PRDs con flujos en Mermaid.',
   'Antes trabajé en Drex (el piloto de la CBDC de Brasil) y en una plataforma de Blockchain‑as‑a‑Service en TecBan, en discoveries de tokenización e IA para mercado de capitales en Banco BV, en el flujo de entrega de hasta siete squads en Agrotools y como abogada en derecho digital, protección de datos y contratos. Estoy inscrita en el Colegio de Abogados de Brasil (OAB/SP).',
 ];
 
@@ -73,7 +74,7 @@ export const experience = [
     period: 'ene 2024 – mar 2025',
     points: [
       'Analista de producto en el lado de negocio de los casos de uso del piloto Drex (segunda fase, títulos del mercado de capitales del agronegocio tokenizados: CPR verde y CRA): flujos en BPMN, user stories, prototipos con UX/UI y rutinas con los desarrolladores.',
-      'Product manager / product owner de Nexchain, una plataforma de Blockchain‑as‑a‑Service (B2B y B2B2C), lanzada en julio de 2024, con prueba pública del MVP en diciembre de 2024: visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
+      'Product manager / product owner de Nexchain, una plataforma de Blockchain‑as‑a‑Service (B2B y B2B2C), lanzada en julio de 2024, con un MVP público junto a un socio de diciembre de 2024 a enero de 2025: visión, roadmap, demos con clientes, estudios de pricing, OKRs y KPIs.',
     ],
   },
   {
@@ -106,9 +107,9 @@ export const education = [
 
 export const stats = [
   { value: '9', label: 'países en una única plataforma de procesamiento de tarjetas' },
-  { value: '150k+', label: 'eventos en un pipeline de datos determinista, además de una biblioteca RAG de dominio' },
+  { value: '10+', label: 'años de trabajo jurídico y regulatorio que amplían la visión de producto' },
   { value: '~90 → ~10', label: 'días de lead time de desarrollo en squads de infraestructura' },
-  { value: '7', label: 'squads, además de legal, compliance, ventas y finanzas, alineados sin autoridad formal' },
+  { value: '7', label: 'squads, además de legal, compliance, ventas y finanzas, alineados' },
 ];
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação

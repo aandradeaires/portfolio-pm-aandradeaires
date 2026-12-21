@@ -4,11 +4,12 @@
 // - link=false (página do case): leitura em coluna única, seções empilhadas
 //   e resultados em grade. Em "solution", "\n\n" separa parágrafos.
 import { t, localPath, type Lang } from '../i18n/ui';
+import Flow from './Flow.astro';
 interface Props {
   lang: Lang;
   slug: string;
   index: number;
-  data: { title: string; subtitle?: string; label: string; role: string; period: string; status: string; summary: string; challenge: string; solution: string; results: string[] };
+  data: { title: string; subtitle?: string; label: string; role: string; period: string; status: string; summary: string; challenge: string; solution: string; results: string[]; flow?: any; versions?: { date: string; text: string }[] };
   link?: boolean;
   heading?: 'h1' | 'h2';
 }
@@ -51,9 +52,21 @@ const paragraphs = data.solution.split(/\n\s*\n/).map((p) => p.trim()).filter(Bo
       <h2>{u.whatIDid}</h2>
       {paragraphs.map((p) => p.startsWith('### ') ? <h3 class="case-front">{p.slice(4)}</h3> : <p>{p}</p>)}
     </section>
+    {data.flow && (
+      <section class="case-section wide">
+        <h2>{u.flowTitle}</h2>
+        <Flow flow={data.flow} />
+      </section>
+    )}
     <section class="case-section wide">
       <h2>{u.results}</h2>
       <ul class="result-grid">{data.results.map((r) => <li>{r}</li>)}</ul>
     </section>
+    {data.versions && data.versions.length > 0 && (
+      <section class="case-section">
+        <h2>{u.history}</h2>
+        <ol class="versions">{data.versions.map((v) => <li><span class="v-date">{v.date}</span>{v.text}</li>)}</ol>
+      </section>
+    )}
   </article>
 )}
