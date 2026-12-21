@@ -11,5 +11,7 @@ const cases = await getCases(lang);
 <Base lang={lang} title={u.caseStudies} description={u.casesDesc}>
   <h1>{u.caseStudies}</h1>
   <p class="lead">{u.casesLead}</p>
-  {cases.map((c, i) => <CaseBlocks lang={lang} slug={c.slug} index={i + 1} data={c.data} />)}
+  <div class="case-quads">
+    {cases.map((c, i) => <CaseBlocks lang={lang} slug={c.slug} index={i + 1} data={c.data} />)}
+  </div>
 </Base>

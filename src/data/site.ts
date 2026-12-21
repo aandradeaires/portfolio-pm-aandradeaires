@@ -12,7 +12,7 @@ export const site = {
   // Mesma linha de título do CV (aparece no topo da home)
   headline: 'Payments, Pix & Cards · Generative AI & AI Workflow Automation · Digital Assets & Tokenization',
   tagline:
-    'I am a business-minded product manager: I start from the market, the customer and what makes a product create value for the business, and I make decisions weighing finance, go‑to‑market, risk and regulation.\nOver ten years of legal and regulatory work widen that view and help me turn rules into requirements engineers can build.\nI go deep into the technical side when the product needs it, across Payments, Cards, Digital Assets and AI, without losing sight of the business.\nAs a product owner, I made the scope calls, including what not to build.',
+    'I am a product manager with a business mindset: I start from the market, the customer and what makes a product create value for the business, and I make decisions weighing finance, go‑to‑market, risk and regulation.\nOver ten years of legal and regulatory work widen that view and help me turn rules into requirements engineers can build.\nI go deep into the technical side when the product needs it, across Payments, Cards, Digital Assets and AI, without losing sight of the business. As a product owner, I made the scope calls, including what not to build.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
     'Amanda Andrade Aires, AI Product Manager for platform and data-driven products in fintech and payments infrastructure: AI workflows, product ops, Drex and tokenization.',
@@ -131,8 +131,8 @@ export const certifications = [
 
 // Texto longo da página About
 export const aboutParagraphs = [
-  'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
-  'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and, since December 2026, Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with Mermaid flows.',
+  'Currently I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep the product area’s alignment and materials up to date with the other business areas.',
+  'Since I joined in 2026, I have been bringing AI into how the team works. The first orchestration went live a few months later and evolved with the tools: first GPT, then Rovo and Devin, and today Copilot and Copilot Studio. In practice we work as an agentic and human squad: AI agents score demands, draft specs and flag duplicates, and people decide. This follows the product lifecycle, from intake and prioritization of demands to specification and handoff to engineering, always with human approval. I also write PRDs with flows, BPMN and flowcharts.',
   'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain‑as‑a‑Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 
@@ -155,8 +155,8 @@ export const stats = [
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
 export const skills = [
-  { group: 'AI & automation', items: ['ChatGPT and custom GPTs', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'AI & automation', items: ['ChatGPT and custom GPTs', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make', 'Supabase'] },
   { group: 'Work management & documentation', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Mermaid diagrams', 'Discovery and prototyping with UX', 'Multi-country roadmap & release planning', 'Dependency management', 'Backlog governance', 'OKRs & KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
+  { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Flowcharts', 'Discovery and prototyping with UX', 'Multi-country roadmap & release planning', 'Dependency management', 'Backlog governance', 'OKRs & KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
   { group: 'Domains', items: ['Card processing and card scheme mandates', 'Payments', 'Platform migration', 'Drex (Brazilian CBDC)', 'Tokenization and digital assets', 'Data protection (LGPD, GDPR)', 'Digital law and contracts'] },
 ];

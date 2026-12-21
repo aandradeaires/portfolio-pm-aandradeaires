@@ -29,9 +29,7 @@ const paragraphs = data.solution.split(/\n\s*\n/).map((p) => p.trim()).filter(Bo
     {data.subtitle && <p class="case-subtitle">{data.subtitle}</p>}
     <p class="meta">{data.role} · {data.period}</p>
     <p class="case-summary">{data.summary}</p>
-    <h3 class="case-kicker">{u.highlights}</h3>
-    <ul class="case-highlights">{data.results.slice(0, 3).map((r) => <li>{r}</li>)}</ul>
-    <p class="case-more"><a href={href}>{u.readCase}</a></p>
+    <p class="case-more"><a class="btn secondary" href={href}>{u.learnMore}</a></p>
   </article>
 ) : (
   <article class="case-detail">

@@ -5,7 +5,7 @@ export const site = {
   role: 'AI Product Manager',
   headline: 'Pagos, Pix y Tarjetas · IA Generativa y Automatización de Workflows con IA · Activos Digitales y Tokenización',
   tagline:
-    'Soy product manager con mirada de negocio: parto del mercado, del cliente y de lo que hace que el producto genere valor para el negocio, y decido sopesando finanzas, go‑to‑market, riesgo y regulación.\nMás de diez años de trabajo jurídico y regulatorio amplían esa visión y me ayudan a convertir reglas en requisitos que la ingeniería puede construir.\nProfundizo en lo técnico cuando el producto lo pide, en Pagos, Tarjetas, Digital Assets e IA, sin perder de vista el negocio.\nComo product owner, tomaba las decisiones de alcance, incluido lo que no construir.',
+    'Soy product manager con mentalidad de negocio: parto del mercado, del cliente y de lo que hace que el producto genere valor para el negocio, y decido sopesando finanzas, go‑to‑market, riesgo y regulación.\nMás de diez años de trabajo jurídico y regulatorio amplían esa visión y me ayudan a convertir reglas en requisitos que la ingeniería puede construir.\nProfundizo en lo técnico cuando el producto lo pide, en Pagos, Tarjetas, Digital Assets e IA, sin perder de vista el negocio. Como product owner, tomaba las decisiones de alcance, incluido lo que no construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager en productos de plataforma y basados en datos para fintech e infraestructura de pagos: workflows con IA, operaciones de producto, Drex y tokenización.',
   location: 'Disponible para puestos remotos e híbridos en toda Europa',
@@ -38,8 +38,8 @@ export const focusAreas = [
 ];
 
 export const aboutParagraphs = [
-  'Hoy apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los materiales por país, wikis y repositorios como fuente única de verdad del equipo.',
-  'A medida que cambiaban las herramientas, fui construyendo nuevos workflows de IA: primero asistentes en GPT, después agentes de Rovo dentro de Jira y Confluence y, desde diciembre de 2026, Copilot y Copilot Studio. Hoy cubren el ciclo de vida de la demanda en producción, del triaje y la nota de calidad al borrador de especificación y la detección de duplicados, siempre con aprobación humana. También escribo PRDs con flujos en Mermaid.',
+  'Actualmente apoyo la estrategia y las operaciones de producto de una plataforma de procesamiento de tarjetas que opera en 9 países, incluidos los mandatos de las marcas de tarjetas. Estructuro la estrategia que presenta el liderazgo de producto, conduzco el proceso upstream que lleva las demandas desde la entrada hasta el PRD y mantengo los alineamientos y materiales del área de producto actualizados con las demás áreas.',
+  'Desde que entré, en 2026, llevo la IA a la forma de trabajar del equipo. La primera orquestación entró en producción pocos meses después y evolucionó con las herramientas: primero GPT, después Rovo y Devin, y hoy Copilot y Copilot Studio. En la práctica, operamos como una squad agéntica y humana: agentes de IA puntúan las demandas, redactan borradores de especificación y señalan duplicados, y las personas deciden. Esto acompaña el ciclo de vida del producto, desde la entrada y priorización de las demandas hasta la especificación y el traspaso a ingeniería, siempre con aprobación humana. También escribo PRDs con flujos, BPMN y diagramas de flujo.',
   'Antes trabajé en Drex (el piloto de la CBDC de Brasil) y en una plataforma de Blockchain‑as‑a‑Service en TecBan, en discoveries de tokenización e IA para mercado de capitales en Banco BV, en el flujo de entrega de hasta siete squads en Agrotools y como abogada en derecho digital, protección de datos y contratos. Estoy inscrita en el Colegio de Abogados de Brasil (OAB/SP).',
 ];
 
@@ -114,8 +114,8 @@ export const stats = [
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
 export const skills = [
-  { group: 'IA y automatización', items: ['ChatGPT y GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'IA y automatización', items: ['ChatGPT y GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make', 'Supabase'] },
   { group: 'Gestión del trabajo y documentación', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Métodos de producto', items: ['PRDs y especificaciones funcionales', 'BPMN', 'Diagramas en Mermaid', 'Discovery y prototipado con UX', 'Roadmap multipaís y planificación de releases', 'Gestión de dependencias', 'Gobernanza de backlog', 'OKRs y KPIs', 'Scrum y Kanban', 'Métricas de flujo (lead time, cycle time)'] },
+  { group: 'Métodos de producto', items: ['PRDs y especificaciones funcionales', 'BPMN', 'Diagramas de flujo', 'Discovery y prototipado con UX', 'Roadmap multipaís y planificación de releases', 'Gestión de dependencias', 'Gobernanza de backlog', 'OKRs y KPIs', 'Scrum y Kanban', 'Métricas de flujo (lead time, cycle time)'] },
   { group: 'Dominios', items: ['Procesamiento de tarjetas y mandatos de las redes', 'Pagos', 'Migración de plataformas', 'Drex (CBDC de Brasil)', 'Tokenización y activos digitales', 'Protección de datos (LGPD, GDPR)', 'Derecho digital y contratos'] },
 ];
