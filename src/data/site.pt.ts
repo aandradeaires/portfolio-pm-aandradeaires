@@ -13,6 +13,7 @@ export const site = {
     { flag: 'gb', name: 'Inglês', level: 'B1+' },
     { flag: 'es', name: 'Espanhol', level: 'A2' },
     { flag: 'fr', name: 'Francês', level: 'estudando' },
+    { flag: 'nl', name: 'Holandês', level: 'estudando' },
     { flag: 'br', name: 'Português', level: 'nativo' },
   ],
 };

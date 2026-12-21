@@ -22,6 +22,7 @@ export const site = {
     { flag: 'gb', name: 'English', level: 'B1+' },
     { flag: 'es', name: 'Spanish', level: 'A2' },
     { flag: 'fr', name: 'French', level: 'learning' },
+    { flag: 'nl', name: 'Dutch', level: 'learning' },
     { flag: 'br', name: 'Portuguese', level: 'native' },
   ],
   linkedin: 'https://www.linkedin.com/in/amandaandradeaires',
