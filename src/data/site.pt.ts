@@ -48,12 +48,12 @@ export const experience = [
     role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'fev 2026 – atual',
     points: [
-      'Lidero a entrada, a priorização e o encaminhamento das demandas dos 9 países para os PMs especialistas, por influência (sem subordinados diretos).',
-      'Construo a estratégia de produto com meu líder e meu gestor para uma plataforma de processamento de cartões que opera em 9 países: interajo com os países, entendo os pedidos (mandatos das bandeiras, regulação local) e faço a triagem inicial antes de passá-los aos PMs especialistas.',
+      'Lidero a entrada, a priorização e o encaminhamento das demandas dos 9 países para os PMs especialistas.',
+      'Construo a estratégia de produto com os stakeholders para uma plataforma de processamento de cartões que opera hoje em 9 países: interajo com os países (América Latina e Europa), entendo os pedidos (mandatos das bandeiras, regulação local e pedidos de clientes que são instituições financeiras) e analiso a viabilidade e se o pedido está no escopo da plataforma antes de direcioná-lo ao time de especialistas.',
       'Estruturo a estratégia e a narrativa de roadmap que a liderança de produto apresenta aos stakeholders.',
-      'Desenhei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
-      'Construí vários workflows de produto com IA para o time conforme as ferramentas evoluíram, incluindo PRDs com fluxos em Mermaid.',
-      'Defini métricas de processo e meço em dias e horas os ganhos de produtividade com IA.',
+      'Desenhei, aprimorei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
+      'Construí vários workflows de produto com IA para o time conforme as ferramentas evoluíram, incluindo PRDs com fluxos, BPMN, fluxogramas e documentação de gestão de produto.',
+      'Defini as métricas do processo e meço e evoluo os ganhos de produtividade com IA.',
     ],
   },
   {

@@ -58,12 +58,12 @@ export const experience = [
     role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'Feb 2026 – present',
     points: [
-      'Lead intake, prioritization and routing across 9 countries to specialist PMs, through influence (no direct reports).',
-      'Shape product strategy with my lead and manager for a card processing platform operating in 9 countries: I work with the country teams, understand their requests (card scheme mandates, local regulation) and run the initial triage before handing them to the specialist PMs.',
+      'Lead intake, prioritization and routing of demands from 9 countries to the specialist PMs.',
+      'Build product strategy with stakeholders for a card processing platform currently operating in 9 countries: I work with the countries (Latin America and Europe), understand their requests (card scheme mandates, local regulation and requests from clients that are financial institutions) and assess feasibility and whether each request fits the platform scope before routing it to the specialist team.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
-      'Designed and run the upstream process PMs use to move demands from intake to PRD.',
-      'Built several AI-assisted product workflows for the team as the tools evolved, including PRDs with Mermaid flows.',
-      'Defined process metrics and measure AI productivity gains in days and hours saved.',
+      'Designed, improved and run the upstream process PMs use to move demands from intake to PRD.',
+      'Built several AI-assisted product workflows for the team as the tools evolved, including PRDs with flows, BPMN, flowcharts and product management documentation.',
+      'Defined process metrics, and measure and keep improving AI productivity gains.',
     ],
   },
   {

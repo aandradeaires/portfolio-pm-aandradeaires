@@ -48,12 +48,12 @@ export const experience = [
     role: 'Product Strategy & Operations Lead | AI Automation',
     period: 'feb 2026 – actualidad',
     points: [
-      'Lidero la entrada, la priorización y el encaminamiento de las demandas de los 9 países hacia los PMs especialistas, por influencia (sin reportes directos).',
-      'Construyo la estrategia de producto con mi líder y mi gerente para una plataforma de procesamiento de tarjetas que opera en 9 países: trabajo con los países, entiendo sus pedidos (mandatos de las marcas de tarjetas, regulación local) y hago el triaje inicial antes de pasarlos a los PMs especialistas.',
+      'Lidero la entrada, la priorización y el encaminamiento de las demandas de los 9 países hacia los PMs especialistas.',
+      'Construyo la estrategia de producto con los stakeholders para una plataforma de procesamiento de tarjetas que hoy opera en 9 países: trabajo con los países (América Latina y Europa), entiendo sus pedidos (mandatos de las redes de tarjetas, regulación local y pedidos de clientes que son instituciones financieras) y analizo la viabilidad y si el pedido está dentro del alcance de la plataforma antes de dirigirlo al equipo de especialistas.',
       'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
-      'Diseñé y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
-      'Construí varios workflows de producto con IA para el equipo a medida que evolucionaban las herramientas, incluyendo PRDs con flujos en Mermaid.',
-      'Definí métricas de proceso y mido en días y horas las ganancias de productividad con IA.',
+      'Diseñé, mejoré y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
+      'Construí varios workflows de producto con IA para el equipo a medida que evolucionaban las herramientas, incluidos PRDs con flujos, BPMN, diagramas de flujo y documentación de gestión de producto.',
+      'Definí las métricas del proceso y mido y mejoro las ganancias de productividad con IA.',
     ],
   },
   {
