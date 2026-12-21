@@ -8,7 +8,7 @@ import { t, localPath, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const u = t(lang);
-const { site, focusAreas, stats, skills } = getData(lang);
+const { site, focusAreas, stats } = getData(lang);
 const cases = await getCases(lang);
 ---
 <Base lang={lang}>
@@ -34,19 +34,6 @@ const cases = await getCases(lang);
         </div>
       ))}
     </dl>
-  </section>
-
-  <section class="home-skills" aria-labelledby="home-skills-title">
-    <h2 id="home-skills-title">{u.skillsTitle}</h2>
-    <div class="skills-compact">
-      {skills.map((g) => (
-        <div class="skills-row">
-          <h3>{g.group}</h3>
-          <ul class="chips">{g.items.map((i) => <li>{i}</li>)}</ul>
-        </div>
-      ))}
-    </div>
-    <p><a href={localPath(lang, '/skills')}>{u.allSkills}</a></p>
   </section>
 
   <h2>{u.whatIWork}</h2>
