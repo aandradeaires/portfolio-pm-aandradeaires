@@ -83,7 +83,7 @@ export const experience = [
     period: 'Jan 2024 – Mar 2025',
     points: [
       'Business-side product analyst for Drex pilot use cases (second phase, tokenized agribusiness capital markets securities: green CPR and CRA): BPMN flows, user stories, prototypes with UX/UI and routines with developers.',
-      'Product manager / product owner of Nexchain, a Blockchain‑as‑a‑Service platform (B2B and B2B2C), launched in July 2024 with a public MVP test in December 2024: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
+      'Product manager / product owner of Nexchain, a Blockchain‑as‑a‑Service platform (B2B and B2B2C), launched in July 2024 with a public MVP run with a partner from December 2024 to January 2025: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
     ],
   },
   {
@@ -131,7 +131,7 @@ export const certifications = [
 // Texto longo da página About
 export const aboutParagraphs = [
   'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
-  'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and now Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with Mermaid flows.',
+  'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and, since December 2026, Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with Mermaid flows.',
   'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain‑as‑a‑Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 

@@ -38,7 +38,7 @@ export const focusAreas = [
 
 export const aboutParagraphs = [
   'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em 9 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
-  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT, depois agentes do Rovo dentro do Jira e do Confluence e agora Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. Também escrevo PRDs com fluxos em Mermaid.',
+  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT, depois agentes do Rovo dentro do Jira e do Confluence e, desde dezembro de 2026, Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. Também escrevo PRDs com fluxos em Mermaid.',
   'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain‑as‑a‑Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
 ];
 
@@ -73,7 +73,7 @@ export const experience = [
     period: 'jan 2024 – mar 2025',
     points: [
       'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, títulos do mercado de capitais do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
-      'Product manager / product owner da Nexchain, plataforma de Blockchain‑as‑a‑Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
+      'Product manager / product owner da Nexchain, plataforma de Blockchain‑as‑a‑Service (B2B e B2B2C), lançada em julho de 2024, com um MVP público em parceria de dezembro de 2024 a janeiro de 2025: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
     ],
   },
   {
