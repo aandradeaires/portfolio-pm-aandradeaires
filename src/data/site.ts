@@ -61,6 +61,7 @@ export const experience = [
       'Lead intake, prioritization and routing of demands from 9 countries to the specialist PMs.',
       'Build product strategy with stakeholders for a card processing platform currently operating in 9 countries: I work with the countries (Latin America and Europe), understand their requests (card scheme mandates, local regulation and requests from clients that are financial institutions) and assess feasibility and whether each request fits the platform scope before routing it to the specialist team.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
+      'Co-own the platform’s annual roadmap for countries in Latin America and Europe: scope per market, gaps and release sequencing; I coordinate dependencies with local teams, engineering, architecture and integrators and reflect card scheme mandate decisions in the releases.',
       'Designed, improved and run the upstream process PMs use to move demands from intake to PRD.',
       'Built several AI-assisted product workflows for the team as the tools evolved, including PRDs with flows, BPMN, flowcharts and product management documentation.',
       'Defined process metrics, and measure and keep improving AI productivity gains.',
@@ -155,6 +156,6 @@ export const stats = [
 export const skills = [
   { group: 'AI & automation', items: ['ChatGPT and custom GPTs', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Work management & documentation', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Mermaid diagrams', 'Discovery and prototyping with UX', 'OKRs and KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
-  { group: 'Domains', items: ['Card processing and card scheme mandates', 'Payments', 'Drex (Brazilian CBDC)', 'Tokenization and digital assets', 'Data protection (LGPD, GDPR)', 'Digital law and contracts'] },
+  { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Mermaid diagrams', 'Discovery and prototyping with UX', 'Multi-country roadmap & release planning', 'Dependency management', 'Backlog governance', 'OKRs & KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
+  { group: 'Domains', items: ['Card processing and card scheme mandates', 'Payments', 'Platform migration', 'Drex (Brazilian CBDC)', 'Tokenization and digital assets', 'Data protection (LGPD, GDPR)', 'Digital law and contracts'] },
 ];

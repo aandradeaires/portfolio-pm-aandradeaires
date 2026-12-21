@@ -1,10 +1,14 @@
 ---
+// Dois modos:
+// - link=true (página Cases): cartão compacto com resumo e 3 destaques, sem texto longo
+// - link=false (página do case): leitura em coluna única, seções empilhadas
+//   e resultados em grade. Em "solution", "\n\n" separa parágrafos.
 import { t, localPath, type Lang } from '../i18n/ui';
 interface Props {
   lang: Lang;
   slug: string;
   index: number;
-  data: { title: string; label: string; role: string; period: string; status: string; challenge: string; solution: string; results: string[] };
+  data: { title: string; label: string; role: string; period: string; status: string; summary: string; challenge: string; solution: string; results: string[] };
   link?: boolean;
   heading?: 'h1' | 'h2';
 }
@@ -12,28 +16,42 @@ const { lang, slug, index, data, link = true, heading = 'h2' } = Astro.props;
 const u = t(lang);
 const H = heading;
 const href = localPath(lang, `/cases/${slug}`);
+const paragraphs = data.solution.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 ---
-<article class="case-full">
-  <div class="case-top">
-    <span class="case-label">{data.label}</span>
-    <span class="case-num">{u.caseWord} {index}</span>
-    {!link && data.status !== 'published' && <span class="badge in-progress">{u.writeup}</span>}
-  </div>
-  <H class="case-title">{link ? <a href={href}>{data.title}</a> : data.title}</H>
-  <p class="meta">{data.role} · {data.period}</p>
-  <div class="case-cols">
-    <section>
-      <h3>{u.challenge}</h3>
+{link ? (
+  <article class="case-full case-compact">
+    <div class="case-top">
+      <span class="case-label">{data.label}</span>
+      <span class="case-num">{u.caseWord} {index}</span>
+    </div>
+    <H class="case-title"><a href={href}>{data.title}</a></H>
+    <p class="meta">{data.role} · {data.period}</p>
+    <p class="case-summary">{data.summary}</p>
+    <h3 class="case-kicker">{u.highlights}</h3>
+    <ul class="case-highlights">{data.results.slice(0, 3).map((r) => <li>{r}</li>)}</ul>
+    <p class="case-more"><a href={href}>{u.readCase}</a></p>
+  </article>
+) : (
+  <article class="case-detail">
+    <div class="case-top">
+      <span class="case-label">{data.label}</span>
+      <span class="case-num">{u.caseWord} {index}</span>
+      {data.status !== 'published' && <span class="badge in-progress">{u.writeup}</span>}
+    </div>
+    <H class="case-title">{data.title}</H>
+    <p class="meta">{data.role} · {data.period}</p>
+    <p class="lead case-lead">{data.summary}</p>
+    <section class="case-section">
+      <h2>{u.challenge}</h2>
       <p>{data.challenge}</p>
     </section>
-    <section>
-      <h3>{u.whatIDid}</h3>
-      <p>{data.solution}</p>
+    <section class="case-section">
+      <h2>{u.whatIDid}</h2>
+      {paragraphs.map((p) => <p>{p}</p>)}
     </section>
-    <section>
-      <h3>{u.results}</h3>
-      <ul>{data.results.map((r) => <li>{r}</li>)}</ul>
+    <section class="case-section wide">
+      <h2>{u.results}</h2>
+      <ul class="result-grid">{data.results.map((r) => <li>{r}</li>)}</ul>
     </section>
-  </div>
-  {link && <p class="case-more"><a href={href}>{u.readCase}</a></p>}
-</article>
+  </article>
+)}

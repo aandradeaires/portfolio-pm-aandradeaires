@@ -207,6 +207,27 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .case-more { margin: 1.2rem 0 0; font-weight: 600; font-size: 0.93rem; }
 .case-more a { text-decoration: none; }
 
+
+/* Página Cases: cartão compacto */
+.case-compact .case-summary { margin: 0.9rem 0 0; color: var(--ink); max-width: 48rem; }
+.case-kicker { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--accent); margin: 1.2rem 0 0.5rem; }
+.case-highlights { margin: 0; padding-left: 1.05rem; max-width: 48rem; font-size: 0.94rem; color: var(--muted); }
+.case-highlights li { margin: 0.3rem 0; }
+.case-highlights li::marker { color: var(--ok); }
+
+/* Página de cada case: leitura em coluna */
+.case-detail { margin: 1rem 0 1.5rem; }
+.case-lead { margin-top: 1rem; color: var(--ink); }
+.case-section { max-width: 44rem; margin-top: 2.2rem; }
+.case-section.wide { max-width: none; }
+.case-section h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--accent); margin: 0 0 0.7rem; }
+.case-section p { margin: 0 0 1rem; font-size: 1.02rem; }
+.result-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.result-grid li {
+  background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--ok);
+  border-radius: 12px; padding: 0.9rem 1rem; font-size: 0.93rem; box-shadow: var(--shadow);
+}
+
 /* ===== Footer ===== */
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding-top: 1.5rem; padding-bottom: 1.5rem; }

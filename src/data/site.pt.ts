@@ -51,6 +51,7 @@ export const experience = [
       'Lidero a entrada, a priorização e o encaminhamento das demandas dos 9 países para os PMs especialistas.',
       'Construo a estratégia de produto com os stakeholders para uma plataforma de processamento de cartões que opera hoje em 9 países: interajo com os países (América Latina e Europa), entendo os pedidos (mandatos das bandeiras, regulação local e pedidos de clientes que são instituições financeiras) e analiso a viabilidade e se o pedido está no escopo da plataforma antes de direcioná-lo ao time de especialistas.',
       'Estruturo a estratégia e a narrativa de roadmap que a liderança de produto apresenta aos stakeholders.',
+      'Corresponsável pelo roadmap anual da plataforma para países da América Latina e da Europa: escopo por mercado, lacunas e sequenciamento de releases; coordeno dependências com times locais, engenharia, arquitetura e integradores e reflito nas releases as decisões sobre mandatos das bandeiras.',
       'Desenhei, aprimorei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
       'Construí vários workflows de produto com IA para o time conforme as ferramentas evoluíram, incluindo PRDs com fluxos, BPMN, fluxogramas e documentação de gestão de produto.',
       'Defini as métricas do processo e meço e evoluo os ganhos de produtividade com IA.',
@@ -114,6 +115,6 @@ export const stats = [
 export const skills = [
   { group: 'IA e automação', items: ['ChatGPT e GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Gestão de trabalho e documentação', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Métodos de produto', items: ['PRDs e especificações funcionais', 'BPMN', 'Diagramas em Mermaid', 'Discovery e prototipação com UX', 'OKRs e KPIs', 'Scrum e Kanban', 'Métricas de fluxo (lead time, cycle time)'] },
-  { group: 'Domínios', items: ['Processamento de cartões e mandatos das bandeiras', 'Pagamentos', 'Drex (CBDC brasileira)', 'Tokenização e ativos digitais', 'Proteção de dados (LGPD, GDPR)', 'Direito digital e contratos'] },
+  { group: 'Métodos de produto', items: ['PRDs e especificações funcionais', 'BPMN', 'Diagramas em Mermaid', 'Discovery e prototipação com UX', 'Roadmap multi-país e planejamento de releases', 'Gestão de dependências', 'Governança de backlog', 'OKRs e KPIs', 'Scrum e Kanban', 'Métricas de fluxo (lead time, cycle time)'] },
+  { group: 'Domínios', items: ['Processamento de cartões e mandatos das bandeiras', 'Pagamentos', 'Migração de plataforma', 'Drex (CBDC brasileira)', 'Tokenização e ativos digitais', 'Proteção de dados (LGPD, GDPR)', 'Direito digital e contratos'] },
 ];

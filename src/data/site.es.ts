@@ -51,6 +51,7 @@ export const experience = [
       'Lidero la entrada, la priorización y el encaminamiento de las demandas de los 9 países hacia los PMs especialistas.',
       'Construyo la estrategia de producto con los stakeholders para una plataforma de procesamiento de tarjetas que hoy opera en 9 países: trabajo con los países (América Latina y Europa), entiendo sus pedidos (mandatos de las redes de tarjetas, regulación local y pedidos de clientes que son instituciones financieras) y analizo la viabilidad y si el pedido está dentro del alcance de la plataforma antes de dirigirlo al equipo de especialistas.',
       'Estructuro la estrategia y la narrativa de roadmap que el liderazgo de producto presenta a los stakeholders.',
+      'Corresponsable del roadmap anual de la plataforma para países de América Latina y Europa: alcance por mercado, brechas y secuenciación de releases; coordino dependencias con equipos locales, ingeniería, arquitectura e integradores y reflejo en las releases las decisiones sobre mandatos de las redes de tarjetas.',
       'Diseñé, mejoré y conduzco el proceso upstream que los PMs usan para llevar demandas desde la entrada hasta el PRD.',
       'Construí varios workflows de producto con IA para el equipo a medida que evolucionaban las herramientas, incluidos PRDs con flujos, BPMN, diagramas de flujo y documentación de gestión de producto.',
       'Definí las métricas del proceso y mido y mejoro las ganancias de productividad con IA.',
@@ -114,6 +115,6 @@ export const stats = [
 export const skills = [
   { group: 'IA y automatización', items: ['ChatGPT y GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Gestión del trabajo y documentación', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Métodos de producto', items: ['PRDs y especificaciones funcionales', 'BPMN', 'Diagramas en Mermaid', 'Discovery y prototipado con UX', 'OKRs y KPIs', 'Scrum y Kanban', 'Métricas de flujo (lead time, cycle time)'] },
-  { group: 'Dominios', items: ['Procesamiento de tarjetas y mandatos de las redes', 'Pagos', 'Drex (CBDC de Brasil)', 'Tokenización y activos digitales', 'Protección de datos (LGPD, GDPR)', 'Derecho digital y contratos'] },
+  { group: 'Métodos de producto', items: ['PRDs y especificaciones funcionales', 'BPMN', 'Diagramas en Mermaid', 'Discovery y prototipado con UX', 'Roadmap multipaís y planificación de releases', 'Gestión de dependencias', 'Gobernanza de backlog', 'OKRs y KPIs', 'Scrum y Kanban', 'Métricas de flujo (lead time, cycle time)'] },
+  { group: 'Dominios', items: ['Procesamiento de tarjetas y mandatos de las redes', 'Pagos', 'Migración de plataformas', 'Drex (CBDC de Brasil)', 'Tokenización y activos digitales', 'Protección de datos (LGPD, GDPR)', 'Derecho digital y contratos'] },
 ];
