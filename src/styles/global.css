@@ -346,3 +346,9 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .skills-row h3 { margin: 0 0 0.5rem; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
 .skills-row .chips { margin: 0; }
 @media (max-width: 720px) { .skills-compact { grid-template-columns: 1fr; } }
+
+/* Página Cases: quadrantes com resumo e "Saiba mais" (o case completo fica na página própria) */
+.case-quads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+.case-quads .case-compact { margin: 0; display: flex; flex-direction: column; }
+.case-quads .case-compact .case-more { margin-top: auto; padding-top: 0.75rem; }
+@media (max-width: 900px) { .case-quads { grid-template-columns: 1fr; } }
