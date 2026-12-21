@@ -10,17 +10,24 @@ const { site, experience, aboutParagraphs } = getData(lang);
 <Base lang={lang} title={u.about} description={u.aboutDesc}>
   <h1>{u.about}</h1>
   <div class="prose">
-    <div class="lead tagline">{site.tagline.split('\n').map((l) => <p>{l}</p>)}</div>
+    <div class="tagline about-text">{site.tagline.split('\n').map((l) => <p>{l}</p>)}</div>
     {aboutParagraphs.map((p) => <p>{p}</p>)}
   </div>
 
   <h2>{u.experience}</h2>
   <ol class="timeline">
-    {experience.map((e) => (
+    {experience.map((e, i) => (
       <li>
-        <h3>{e.company} · {e.role}</h3>
-        <div class="period">{e.period}</div>
-        <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+        <details class="exp" open={i === 0}>
+          <summary>
+            <span class="exp-head">
+              <span class="exp-title">{e.company} · {e.role}</span>
+              <span class="period">{e.period}</span>
+            </span>
+            <span class="exp-toggle" aria-hidden="true"></span>
+          </summary>
+          <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+        </details>
       </li>
     ))}
   </ol>

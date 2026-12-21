@@ -132,7 +132,7 @@ export const certifications = [
 // Texto longo da página About
 export const aboutParagraphs = [
   'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
-  'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and, since December 2026, Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with Mermaid flows.',
+  'As our tools changed, I kept building new AI workflows: first GPT assistants (until November 2026), then Rovo agents inside Jira and Confluence and Devin, and, since December 2026, Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with flows, BPMN and flowcharts.',
   'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain‑as‑a‑Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 
@@ -157,6 +157,6 @@ export const stats = [
 export const skills = [
   { group: 'AI & automation', items: ['ChatGPT and custom GPTs', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Work management & documentation', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Mermaid diagrams', 'Discovery and prototyping with UX', 'Multi-country roadmap & release planning', 'Dependency management', 'Backlog governance', 'OKRs & KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
+  { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Flowcharts', 'Discovery and prototyping with UX', 'Multi-country roadmap & release planning', 'Dependency management', 'Backlog governance', 'OKRs & KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
   { group: 'Domains', items: ['Card processing and card scheme mandates', 'Payments', 'Platform migration', 'Drex (Brazilian CBDC)', 'Tokenization and digital assets', 'Data protection (LGPD, GDPR)', 'Digital law and contracts'] },
 ];

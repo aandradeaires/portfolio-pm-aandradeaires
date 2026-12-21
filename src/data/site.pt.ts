@@ -39,7 +39,7 @@ export const focusAreas = [
 
 export const aboutParagraphs = [
   'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em 9 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
-  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT, depois agentes do Rovo dentro do Jira e do Confluence e, desde dezembro de 2026, Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. Também escrevo PRDs com fluxos em Mermaid.',
+  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT (até novembro de 2026), depois agentes do Rovo dentro do Jira e do Confluence e o Devin, e, desde dezembro de 2026, Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. Também escrevo PRDs com fluxos, BPMN e fluxogramas.',
   'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain‑as‑a‑Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
 ];
 
@@ -116,6 +116,6 @@ export const stats = [
 export const skills = [
   { group: 'IA e automação', items: ['ChatGPT e GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Gestão de trabalho e documentação', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
-  { group: 'Métodos de produto', items: ['PRDs e especificações funcionais', 'BPMN', 'Diagramas em Mermaid', 'Discovery e prototipação com UX', 'Roadmap multi-país e planejamento de releases', 'Gestão de dependências', 'Governança de backlog', 'OKRs e KPIs', 'Scrum e Kanban', 'Métricas de fluxo (lead time, cycle time)'] },
+  { group: 'Métodos de produto', items: ['PRDs e especificações funcionais', 'BPMN', 'Fluxogramas', 'Discovery e prototipação com UX', 'Roadmap multi-país e planejamento de releases', 'Gestão de dependências', 'Governança de backlog', 'OKRs e KPIs', 'Scrum e Kanban', 'Métricas de fluxo (lead time, cycle time)'] },
   { group: 'Domínios', items: ['Processamento de cartões e mandatos das bandeiras', 'Pagamentos', 'Migração de plataforma', 'Drex (CBDC brasileira)', 'Tokenização e ativos digitais', 'Proteção de dados (LGPD, GDPR)', 'Direito digital e contratos'] },
 ];
