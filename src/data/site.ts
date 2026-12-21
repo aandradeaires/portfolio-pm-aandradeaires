@@ -35,11 +35,11 @@ export const site = {
 export const focusAreas = [
   {
     title: 'AI Workflow & Process Automation',
-    text: 'I have built several AI workflows for a product team, evolving with the tools: GPT assistants, Rovo agents in Jira and Confluence, and now Copilot and Copilot Studio. Day to day I also work with market AI tools such as ChatGPT, Claude, Gemini and Perplexity. The workflows run in production across demand intake, triage with a quality score, spec drafting and duplicate detection, always with human approval.',
+    text: 'I have built several AI workflows for a product team, evolving with the tools: GPT, Rovo, Devin, Copilot and Copilot Studio. Day to day I also work with market AI tools such as ChatGPT, Claude, Gemini and Perplexity. The workflows run in production across demand intake, triage with a quality score, spec drafting and duplicate detection, always with human approval.',
   },
   {
     title: 'AI Products',
-    text: 'Agents with versioned governance libraries, a domain knowledge assistant that must cite its sources, and AI quality measured against human reviewers, not only adoption.',
+    text: 'Agents with versioned governance libraries and a domain RAG library, written, versioned and tested, behind a knowledge assistant (Rovo) that must cite its sources. AI quality is measured against human reviewers, not only by adoption.',
   },
   {
     title: 'Platform Products & Product Operations',
@@ -147,9 +147,9 @@ export const education = [
 // Números da home (só fatos que estão no CV)
 export const stats = [
   { value: '9', label: 'countries on one card processing platform' },
-  { value: '150k+', label: 'events in a deterministic data pipeline, plus a domain RAG library' },
+  { value: '10+', label: 'years of legal and regulatory work that widen the product view' },
   { value: '~90 → ~10', label: 'days of development lead time across infrastructure squads' },
-  { value: '7', label: 'squads, plus legal, compliance, sales and finance, aligned without formal authority' },
+  { value: '7', label: 'squads, plus legal, compliance, sales and finance, aligned' },
 ];
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação

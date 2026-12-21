@@ -20,11 +20,11 @@ export const site = {
 export const focusAreas = [
   {
     title: 'Automação de Workflows e Processos com IA',
-    text: 'Construí vários workflows de IA para um time de produto, acompanhando a evolução das ferramentas: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. No dia a dia também uso as IAs de mercado, como ChatGPT, Claude, Gemini e Perplexity. Os workflows rodam em produção na entrada de demandas, na triagem com nota de qualidade, no rascunho de especificação e na detecção de duplicidade, sempre com aprovação humana.',
+    text: 'Construí vários workflows de IA para um time de produto, acompanhando a evolução das ferramentas: GPT, Rovo, Devin, Copilot e Copilot Studio. No dia a dia também uso as IAs de mercado, como ChatGPT, Claude, Gemini e Perplexity. Os workflows rodam em produção na entrada de demandas, na triagem com nota de qualidade, no rascunho de especificação e na detecção de duplicidade, sempre com aprovação humana.',
   },
   {
     title: 'Produtos de IA',
-    text: 'Agentes com bibliotecas de governança versionadas, um assistente de conhecimento de domínio que precisa citar as fontes e a qualidade da IA medida contra revisores humanos, não só a adoção.',
+    text: 'Agentes com bibliotecas de governança versionadas e uma biblioteca RAG de domínio, escrita, versionada e testada, por trás de um assistente de conhecimento (Rovo) que precisa citar as fontes. A qualidade da IA é medida contra revisores humanos, não só pela adoção.',
   },
   {
     title: 'Produtos de Plataforma e Product Operations',
@@ -106,9 +106,9 @@ export const education = [
 
 export const stats = [
   { value: '9', label: 'países numa única plataforma de processamento de cartões' },
-  { value: '150 mil+', label: 'eventos num pipeline de dados determinístico, além de uma biblioteca RAG de domínio' },
+  { value: '10+', label: 'anos de atuação jurídica e regulatória que ampliam a visão de produto' },
   { value: '~90 → ~10', label: 'dias de lead time de desenvolvimento em squads de infraestrutura' },
-  { value: '7', label: 'squads, além de jurídico, compliance, comercial e financeiro, alinhados sem autoridade formal' },
+  { value: '7', label: 'squads, além de jurídico, compliance, comercial e financeiro, alinhados' },
 ];
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação

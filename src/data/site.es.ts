@@ -20,11 +20,11 @@ export const site = {
 export const focusAreas = [
   {
     title: 'Automatización de Workflows y Procesos con IA',
-    text: 'Construí varios workflows de IA para un equipo de producto, evolucionando con las herramientas: asistentes en GPT, agentes de Rovo en Jira y Confluence, y ahora Copilot y Copilot Studio. En el día a día también uso las IAs del mercado, como ChatGPT, Claude, Gemini y Perplexity. Los workflows funcionan en producción en la entrada de demandas, el triaje con nota de calidad, el borrador de especificación y la detección de duplicados, siempre con aprobación humana.',
+    text: 'Construí varios workflows de IA para un equipo de producto, evolucionando con las herramientas: GPT, Rovo, Devin, Copilot y Copilot Studio. En el día a día también uso las IAs del mercado, como ChatGPT, Claude, Gemini y Perplexity. Los workflows funcionan en producción en la entrada de demandas, el triaje con nota de calidad, el borrador de especificación y la detección de duplicados, siempre con aprobación humana.',
   },
   {
     title: 'Productos de IA',
-    text: 'Agentes con bibliotecas de gobernanza versionadas, un asistente de conocimiento de dominio que debe citar sus fuentes y la calidad de la IA medida frente a revisores humanos, no solo la adopción.',
+    text: 'Agentes con bibliotecas de gobernanza versionadas y una biblioteca RAG de dominio, escrita, versionada y probada, detrás de un asistente de conocimiento (Rovo) que debe citar sus fuentes. La calidad de la IA se mide frente a revisores humanos, no solo por la adopción.',
   },
   {
     title: 'Productos de Plataforma y Product Operations',
@@ -106,9 +106,9 @@ export const education = [
 
 export const stats = [
   { value: '9', label: 'países en una única plataforma de procesamiento de tarjetas' },
-  { value: '150k+', label: 'eventos en un pipeline de datos determinista, además de una biblioteca RAG de dominio' },
+  { value: '10+', label: 'años de trabajo jurídico y regulatorio que amplían la visión de producto' },
   { value: '~90 → ~10', label: 'días de lead time de desarrollo en squads de infraestructura' },
-  { value: '7', label: 'squads, además de legal, compliance, ventas y finanzas, alineados sin autoridad formal' },
+  { value: '7', label: 'squads, además de legal, compliance, ventas y finanzas, alineados' },
 ];
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
