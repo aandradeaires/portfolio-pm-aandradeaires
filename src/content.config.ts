@@ -12,6 +12,7 @@ const cases = defineCollection({
     results: z.array(z.string()),
     summary: z.string(),
     role: z.string(),
+    sector: z.string().optional(),
     period: z.string(),
     status: z.enum(['in-progress', 'published']),
     order: z.number(),

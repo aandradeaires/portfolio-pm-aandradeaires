@@ -1,15 +1,17 @@
 ---
-title: "AI applied to Product Operations: from demand intake to a live, auditable spec pipeline"
-label: "AI · PRODUCT OPS · WORKFLOW AUTOMATION"
-summary: "I designed a demand-management process for a card processing platform and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
+title: "Product strategy and AI in Product Operations: from demand intake to a live, auditable spec pipeline"
+label: "PRODUCT STRATEGY · PRODUCT OPS · AI AUTOMATION"
+summary: "I support product strategy for a card processing platform in 9 countries. I also designed a demand-management process for it and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
 role: "Product Strategy & Operations Lead · Getnet"
+sector: "Card processor"
 period: "2026"
 status: "in-progress"
 order: 1
-tags: ["AI workflow automation", "Product Operations", "Human in the loop", "Jira", "Copilot Studio"]
+tags: ["Product strategy", "AI workflow automation", "Product Operations", "Human in the loop", "Jira", "Copilot Studio"]
 challenge: "A card processing platform operating in 9 countries receives demands shaped by card scheme mandates and local regulation. They arrived in different formats and levels of detail, with no shared flow, and questions about volume, lead time, quality or duplicates depended on people's memory."
-solution: "I co-wrote the official functional-spec template and designed the new demand-management process: intake, triage, review, committee, discovery and conversion. On top of it I built an AI layer, first with GPT assistants, Jira, Confluence and Rovo, and now with Copilot and Copilot Studio. A deterministic data pipeline reads Jira into an operations hub and an executive hub with automatic checks before publishing. An intake-quality agent scores every new demand, reads attachments and drafts the spec in the official template. A hybrid lexical and LLM check flags demands that already exist in the backlog under other wording. The AI prepares, a person decides and the system records: nothing is written without human approval, and every write leaves a trace."
+solution: "On product strategy, I work with my lead and manager: I talk to the country teams, understand each request (card scheme mandates, local regulation), run the initial triage and prioritization, and route demands to the specialist PMs through influence, with no direct reports. I also structure the strategy and roadmap narrative that product leadership presents to stakeholders. To support that strategy at scale, I co-wrote the official functional-spec template and designed the new demand-management process: intake, triage, review, committee, discovery and conversion. On top of it I built an AI layer, first with GPT assistants, Jira, Confluence and Rovo, and now with Copilot and Copilot Studio. A deterministic data pipeline reads Jira into an operations hub and an executive hub with automatic checks before publishing. An intake-quality agent scores every new demand, reads attachments and drafts the spec in the official template. A hybrid lexical and LLM check flags demands that already exist in the backlog under other wording. The AI prepares, a person decides and the system records: nothing is written without human approval, and every write leaves a trace."
 results:
+  - "Strategy and roadmap narrative structured for product leadership to present to stakeholders, with demands from 9 countries triaged, prioritized and routed through one flow"
   - "Demand-management process in production since April 2026, now the official flow, measured end to end"
   - "Live pipeline from new demand to draft spec, with a quality score and attachment reading"
   - "Duplicates caught at three points of the funnel, with an explainable verdict instead of a blind score"
@@ -22,4 +24,4 @@ results:
 sources: []
 ---
 
-> Internal numbers from my employer stay out of this page. In an interview I can walk through the method, the metrics framework and a generic version of the flow.
+> Exact internal numbers from my employer are not disclosed on this page.

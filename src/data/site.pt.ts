@@ -8,13 +8,19 @@ export const site = {
     'Automatizo workflows e processos de produto com IA, crio produtos de IA e estruturo operações de produto para plataformas financeiras: processamento de cartões, pagamentos, ativos digitais e tokenização. Mais de dez anos de atuação jurídica e regulatória me ajudam a transformar regras em requisitos que a engenharia consegue construir, e como product owner eu tomava as decisões de escopo, incluindo o que não construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager em produtos de plataforma e orientados a dados para fintech e infraestrutura de pagamentos: workflows de IA, operações de produto, Drex e tokenização.',
-  location: 'No Brasil · aberta a vagas remotas na Europa, nos EUA e na América Latina, e a mudança dentro da Europa',
+  location: 'Disponível para vagas remotas e híbridas em toda a Europa',
+  languages: [
+    { flag: 'gb', name: 'Inglês', level: 'B1+' },
+    { flag: 'es', name: 'Espanhol', level: 'A2' },
+    { flag: 'fr', name: 'Francês', level: 'estudando' },
+    { flag: 'br', name: 'Português', level: 'nativo' },
+  ],
 };
 
 export const focusAreas = [
   {
     title: 'Automação de workflows e processos com IA',
-    text: 'Entrada de demandas, triagem com nota de qualidade, rascunho de especificação e detecção de duplicidade rodando em produção, com aprovação humana em toda escrita. Feito com GPT, Rovo, Jira, Confluence, Copilot e Copilot Studio.',
+    text: 'Construí vários workflows de IA para um time de produto, acompanhando a evolução das ferramentas: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. Hoje eles rodam em produção na entrada de demandas, na triagem com nota de qualidade, no rascunho de especificação e na detecção de duplicidade, sempre com aprovação humana.',
   },
   {
     title: 'Produtos de IA',
@@ -25,14 +31,14 @@ export const focusAreas = [
     text: 'Um processo de gestão de demandas que virou o fluxo oficial, um pipeline de dados determinístico a partir do Jira, hubs de operações e executivo, e métricas do processo, do produto e da própria IA.',
   },
   {
-    title: 'Pagamentos, bandeiras e tokenização',
-    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras; casos de uso do Drex e a plataforma de tokenização Nexchain na TecBan; um CDCA tokenizado no Banco BV.',
+    title: 'Pagamentos, cartões e Digital Assets',
+    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras. Em Digital Assets, tokenização de ativos tradicionais (títulos do agronegócio como CPR verde, CRA e CDCA) e de ativos digitais: casos de uso do piloto Drex, a plataforma Blockchain-as-a-Service Nexchain e um CDCA tokenizado.',
   },
 ];
 
 export const aboutParagraphs = [
   'Hoje apoio a estratégia e as operações de produto de uma plataforma de processamento de cartões que opera em 9 países, incluindo os mandatos das bandeiras. Estruturo a estratégia que a liderança de produto apresenta, conduzo o processo de upstream que leva as demandas da entrada até o PRD e mantenho os materiais por país, wikis e repositórios como fonte única de verdade do time.',
-  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT, depois agentes do Rovo dentro do Jira e do Confluence e agora Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. No caminho aprendi a fazer engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia e a escrever PRDs com fluxos em Mermaid.',
+  'Conforme as ferramentas mudaram, fui construindo novos workflows de IA: primeiro assistentes em GPT, depois agentes do Rovo dentro do Jira e do Confluence e agora Copilot e Copilot Studio. Hoje eles cobrem o ciclo de vida da demanda em produção, da triagem e da nota de qualidade ao rascunho de especificação e à detecção de duplicidade, sempre com aprovação humana. Também escrevo PRDs com fluxos em Mermaid.',
   'Antes disso trabalhei com o Drex (piloto da CBDC brasileira) e com uma plataforma de Blockchain-as-a-Service na TecBan, com discoveries de tokenização e IA para mercado de capitais no Banco BV, com o fluxo de entrega de até sete squads na Agrotools e como advogada em direito digital, proteção de dados e contratos. Sou inscrita na OAB/SP.',
 ];
 
@@ -46,7 +52,7 @@ export const experience = [
       'Construo a estratégia de produto com meu líder e meu gestor para uma plataforma de processamento de cartões que opera em 9 países: interajo com os países, entendo os pedidos (mandatos das bandeiras, regulação local) e faço a triagem inicial antes de passá-los aos PMs especialistas.',
       'Estruturo a estratégia e a narrativa de roadmap que a liderança de produto apresenta aos stakeholders.',
       'Desenhei e conduzo o processo de upstream que os PMs usam para levar demandas da entrada até o PRD.',
-      'Construí três vezes o workflow de produto com IA do time conforme as ferramentas mudaram, incluindo PRDs com fluxos em Mermaid e engenharia reversa do comportamento da plataforma a partir de documentos e diagramas de engenharia.',
+      'Construí vários workflows de produto com IA para o time conforme as ferramentas evoluíram, incluindo PRDs com fluxos em Mermaid.',
       'Defini métricas de processo e meço em dias e horas os ganhos de produtividade com IA.',
     ],
   },
@@ -66,7 +72,7 @@ export const experience = [
     period: 'jan 2024 – mar 2025',
     points: [
       'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, ativos do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
-      'Product owner da Nexchain, plataforma de Blockchain-as-a-Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
+      'Product manager / product owner da Nexchain, plataforma de Blockchain-as-a-Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
     ],
   },
   {

@@ -16,7 +16,14 @@ export const site = {
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
     'Amanda Andrade Aires, AI Product Manager for platform and data-driven products in fintech and payments infrastructure: AI workflows, product ops, Drex and tokenization.',
-  location: 'Based in Brazil · open to remote roles in Europe, the US and LATAM, and to relocation within Europe',
+  location: 'Available for remote and hybrid roles across Europe',
+  // Idiomas (aparecem no topo da home, com bandeira)
+  languages: [
+    { flag: 'gb', name: 'English', level: 'B1+' },
+    { flag: 'es', name: 'Spanish', level: 'A2' },
+    { flag: 'fr', name: 'French', level: 'learning' },
+    { flag: 'br', name: 'Portuguese', level: 'native' },
+  ],
   linkedin: 'https://www.linkedin.com/in/amandaandradeaires',
   // Preencha quando tiver: link da newsletter no LinkedIn
   newsletter: '',
@@ -28,7 +35,7 @@ export const site = {
 export const focusAreas = [
   {
     title: 'AI workflow & process automation',
-    text: 'Demand intake, triage with a quality score, spec drafting and duplicate detection running in production, with human approval for every write. Built with GPT, Rovo, Jira, Confluence, Copilot and Copilot Studio.',
+    text: 'I have built several AI workflows for a product team, evolving with the tools: GPT assistants, Rovo agents in Jira and Confluence, and now Copilot and Copilot Studio. Today they run in production across demand intake, triage with a quality score, spec drafting and duplicate detection, always with human approval.',
   },
   {
     title: 'AI products',
@@ -39,8 +46,8 @@ export const focusAreas = [
     text: 'A demand-management process that became the official flow, a deterministic data pipeline from Jira, operations and executive hubs, and metrics for the process, the product and the AI itself.',
   },
   {
-    title: 'Payments, card networks & tokenization',
-    text: 'Product solutions for card processing in 9 countries, including card scheme mandates; Drex use cases and the Nexchain tokenization platform at TecBan; a tokenized CDCA at Banco BV.',
+    title: 'Payments, cards & Digital Assets',
+    text: 'Product solutions for card processing in 9 countries, including card scheme mandates. In Digital Assets, tokenization of traditional assets (agribusiness instruments such as green CPR, CRA and CDCA) and of digital assets: Drex pilot use cases, the Nexchain Blockchain-as-a-Service platform and a tokenized CDCA.',
   },
 ];
 
@@ -55,7 +62,7 @@ export const experience = [
       'Shape product strategy with my lead and manager for a card processing platform operating in 9 countries: I work with the country teams, understand their requests (card scheme mandates, local regulation) and run the initial triage before handing them to the specialist PMs.',
       'Structure the strategy and roadmap narrative that product leadership presents to stakeholders.',
       'Designed and run the upstream process PMs use to move demands from intake to PRD.',
-      'Built the team’s AI-assisted product workflow three times as tools changed, including PRDs with Mermaid flows and reverse engineering of platform behavior from engineering documents and diagrams.',
+      'Built several AI-assisted product workflows for the team as the tools evolved, including PRDs with Mermaid flows.',
       'Defined process metrics and measure AI productivity gains in days and hours saved.',
     ],
   },
@@ -75,7 +82,7 @@ export const experience = [
     period: 'Jan 2024 – Mar 2025',
     points: [
       'Business-side product analyst for Drex pilot use cases (second phase, tokenized agribusiness assets: green CPR and CRA): BPMN flows, user stories, prototypes with UX/UI and routines with developers.',
-      'Product owner of Nexchain, a Blockchain-as-a-Service platform (B2B and B2B2C), launched in July 2024 with a public MVP test in December 2024: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
+      'Product manager / product owner of Nexchain, a Blockchain-as-a-Service platform (B2B and B2B2C), launched in July 2024 with a public MVP test in December 2024: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
     ],
   },
   {
@@ -102,7 +109,9 @@ export const experience = [
 // Quando passar numa prova: troque para 'done', troque "target" pelo ano
 // em "year" e cole o link da credencial em "url".
 export const certifications = [
-  { name: 'Privacy & Data Protection Essentials Certified (PDPE)', issuer: 'EXIN', status: 'done', target: '', year: '', featured: true, url: 'https://mylogin.exin.nl/?CertificateNumber=6285774.20773018&LastName=Andrade+Aires&ModuleID=630692&PageID=0&ToolName=CertificateCheckTool' },
+  { name: 'Privacy & Data Protection Essentials Certified (PDPE)', issuer: 'EXIN', status: 'done', target: '', year: '', featured: true, badge: 'gdpr', url: 'https://mylogin.exin.nl/?CertificateNumber=6285774.20773018&LastName=Andrade+Aires&ModuleID=630692&PageID=0&ToolName=CertificateCheckTool' },
+  { name: 'Professional Scrum Product Owner I (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', featured: true, badge: 'intl', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
+  { name: 'Professional Scrum Master I (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', featured: true, badge: 'intl', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
   { name: 'AI Product Leaders', issuer: 'Tera', status: 'done', target: '', year: '', url: '' },
   { name: 'Blockchain and Business: Applications and Implications', issuer: 'INSEAD (Coursera)', status: 'done', target: '', year: '2025', url: 'https://www.coursera.org/account/accomplishments/verify/6R00PONOD5CF' },
   { name: 'Transacting on the Blockchain', issuer: 'INSEAD (Coursera)', status: 'done', target: '', year: '2025', url: 'https://www.coursera.org/account/accomplishments/verify/AWMAZLT5JILM' },
@@ -115,15 +124,13 @@ export const certifications = [
   { name: 'Product-Led Growth', issuer: 'Produtos Incríveis', status: 'done', target: '', year: '2023', url: 'https://www.credential.net/profile/amandaandradeaires/wallet' },
   { name: 'Product Analytics Certification', issuer: 'Pendo', status: 'done', target: '', year: '2023', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
   { name: 'Product-Led Certification', issuer: 'Pendo', status: 'done', target: '', year: '2023', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
-  { name: 'Professional Scrum Product Owner I (PSPO I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
-  { name: 'Professional Scrum Master I (PSM I)', issuer: 'Scrum.org', status: 'done', target: '', year: '2022', url: 'https://www.credly.com/users/amanda-priscila-andrade-aires/badges' },
   { name: 'Kanban Management Professional (KMP I)', issuer: 'Kanban University', status: 'done', target: '', year: '', url: '' },
 ];
 
 // Texto longo da página About
 export const aboutParagraphs = [
   'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
-  'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and now Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. Along the way I learned to reverse-engineer platform behavior from engineering documents and diagrams and to write PRDs with Mermaid flows.',
+  'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and now Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with Mermaid flows.',
   'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain-as-a-Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 

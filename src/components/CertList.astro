@@ -11,7 +11,7 @@ const compact = only !== 'featured';
 <div class={compact ? "grid cert-grid" : "grid"}>
   {list.map((c) => (
     <div class={c.featured ? 'card featured-cert' : 'card'}>
-      {c.featured && <span class="badge featured">{u.featured}</span>}
+      {c.featured && <span class="badge featured">{(c as any).badge === 'intl' ? u.intlBadge : u.featured}</span>}
       {c.status === 'in-progress' && <span class="badge in-progress">{`${u.inProgress} · ${u.exam} ${monthYear(lang, c.target)}`}</span>}
       <h3>{c.name}</h3>
       <p>{c.issuer}{c.year ? ` · ${c.year}` : ''}</p>
