@@ -339,3 +339,10 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .exp-toggle::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .15s ease; }
 .exp[open] .exp-toggle::after { transform: translate(-50%, -50%) rotate(0deg); }
 .exp summary:hover .exp-toggle { background: var(--accent-soft); }
+
+/* Home: skills logo após o topo, compactas para o recrutador varrer */
+.skills-compact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.skills-row { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 0.9rem 1rem; }
+.skills-row h3 { margin: 0 0 0.5rem; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+.skills-row .chips { margin: 0; }
+@media (max-width: 720px) { .skills-compact { grid-template-columns: 1fr; } }
