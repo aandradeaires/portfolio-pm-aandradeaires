@@ -1,5 +1,6 @@
 ---
-title: "From ~90 to ~10 days: delivery flow and agile metrics for infrastructure squads"
+title: "From ~90 to ~10 days"
+subtitle: "Delivery flow and agile metrics for infrastructure squads"
 label: "PRODUCT OPS · AGILE METRICS"
 summary: "As agile analyst, I set up the delivery routine and agile metrics for API and back-end squads on a B2B SaaS platform whose territorial data large financial institutions consult before granting credit."
 role: "Agile Delivery Analyst, Engineering Metrics & Flow · Agrotools"

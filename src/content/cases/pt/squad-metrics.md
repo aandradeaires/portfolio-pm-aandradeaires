@@ -1,5 +1,6 @@
 ---
-title: "De ~90 para ~10 dias: fluxo de entrega e métricas ágeis para squads de infraestrutura"
+title: "De ~90 para ~10 dias"
+subtitle: "Fluxo de entrega e métricas ágeis para squads de infraestrutura"
 label: "PRODUCT OPS · MÉTRICAS ÁGEIS"
 summary: "Como analista ágil, estruturei a rotina de entrega e as métricas ágeis de squads de APIs e back-end numa plataforma SaaS B2B cujos dados territoriais as grandes instituições financeiras consultam antes de conceder crédito."
 role: "Agile Delivery Analyst, Engineering Metrics & Flow · Agrotools"

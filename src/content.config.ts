@@ -6,6 +6,7 @@ const cases = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/cases' }),
   schema: z.object({
     title: z.string(),
+    subtitle: z.string().optional(),
     label: z.string(),
     challenge: z.string(),
     solution: z.string(),

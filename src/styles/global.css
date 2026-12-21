@@ -277,3 +277,12 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .chips li { font-size: 0.85rem; padding: 0.3rem 0.7rem; border-radius: 999px; background: var(--accent-soft); color: var(--ink); border: 1px solid var(--line); }
 .grid.bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 720px) { .grid.bento { grid-template-columns: 1fr; } }
+
+/* ===== Texto justificado (pedido da Amanda, 21/12) ===== */
+.tagline p { margin: 0 0 0.75rem; }
+.case-subtitle { margin: 0.2rem 0 0.4rem; font-size: 1.02rem; font-weight: 500; color: var(--ink); }
+.lead, .lead p, .prose p, .prose li, .card p:not(.meta):not(.verify):not(.case-subtitle), .case-section p, .case-summary,
+.case-highlights li, .result-grid li, .timeline p, .timeline li li {
+  text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto;
+}
+.card .case-subtitle, .case-subtitle { text-align: left; hyphens: manual; }

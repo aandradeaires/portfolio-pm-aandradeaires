@@ -1,5 +1,6 @@
 ---
-title: "Nexchain: lançamento de uma plataforma de tokenização com um caso de uso real de benefício público"
+title: "Nexchain"
+subtitle: "Lançamento de uma plataforma de tokenização com um caso de uso real de benefício público"
 label: "PLATAFORMA · TOKENIZAÇÃO · B2B"
 summary: "Product manager / product owner da Nexchain, plataforma Blockchain-as-a-Service da TecBan para a economia tokenizada e ativos digitais, lançada em julho de 2024."
 role: "Senior Business Product Owner, Digital Assets & Tokenization · TecBan"

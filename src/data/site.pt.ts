@@ -5,7 +5,7 @@ export const site = {
   role: 'AI Product Manager',
   headline: 'Pagamentos, Pix e Cartões · IA Generativa e Automação de Workflows com IA · Ativos Digitais e Tokenização',
   tagline:
-    'Sou product manager com cabeça de negócio: começo pelo mercado, pelo cliente e pelo que faz o produto gerar valor para o negócio, e decido pesando finanças, go-to-market, risco e regulação. Mais de dez anos de atuação jurídica e regulatória ampliam essa visão e me ajudam a transformar regras em requisitos que a engenharia consegue construir. Mergulho no técnico quando o produto pede, em Pagamentos, Cartões, Digital Assets e IA, sem perder o negócio de vista. Como product owner, eu tomava as decisões de escopo, incluindo o que não construir.',
+    'Sou product manager com cabeça de negócio: começo pelo mercado, pelo cliente e pelo que faz o produto gerar valor para o negócio, e decido pesando finanças, go-to-market, risco e regulação.\nMais de dez anos de atuação jurídica e regulatória ampliam essa visão e me ajudam a transformar regras em requisitos que a engenharia consegue construir.\nMergulho no técnico quando o produto pede, em Pagamentos, Cartões, Digital Assets e IA, sem perder o negócio de vista.\nComo product owner, eu tomava as decisões de escopo, incluindo o que não construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager em produtos de plataforma e orientados a dados para fintech e infraestrutura de pagamentos: workflows de IA, operações de produto, Drex e tokenização.',
   location: 'Disponível para vagas remotas e híbridas em toda a Europa',
@@ -32,7 +32,7 @@ export const focusAreas = [
   },
   {
     title: 'Produtos de Pagamentos, PIX, Drex, Cartões e Digital Assets',
-    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras. Em Digital Assets, tokenização de ativos tradicionais (títulos do agronegócio como CPR verde, CRA e CDCA) e de ativos digitais e do mercado de capitais: casos de uso do piloto Drex, a plataforma Blockchain-as-a-Service Nexchain e um CDCA tokenizado.',
+    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras. Em Digital Assets, tokenização de ativos tradicionais (títulos do mercado de capitais do agronegócio: CPR verde, CRA e CDCA) e de ativos digitais e do mercado de capitais: casos de uso do piloto Drex, a plataforma Blockchain-as-a-Service Nexchain e um título do mercado de capitais (CDCA) tokenizado.',
   },
 ];
 
@@ -72,7 +72,7 @@ export const experience = [
     role: 'Senior Business Product Owner, Digital Assets & Tokenization (Drex, Nexchain)',
     period: 'jan 2024 – mar 2025',
     points: [
-      'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, ativos do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
+      'Analista de produtos no lado de negócio dos casos de uso do piloto Drex (segunda fase, títulos do mercado de capitais do agronegócio tokenizados: CPR verde e CRA): fluxos em BPMN, user stories, protótipos com UX/UI e rotinas com os desenvolvedores.',
       'Product manager / product owner da Nexchain, plataforma de Blockchain-as-a-Service (B2B e B2B2C), lançada em julho de 2024, com teste público do MVP em dezembro de 2024: visão, roadmap, demos para clientes, estudos de precificação, OKRs e KPIs.',
     ],
   },

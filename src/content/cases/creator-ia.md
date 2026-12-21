@@ -1,5 +1,6 @@
 ---
-title: "Creator.ia: an AI content copilot for lawyers, with ethics compliance built in"
+title: "Creator.ia"
+subtitle: "An AI content copilot for lawyers, with ethics compliance built in"
 label: "AI PRODUCT · DISCOVERY · REGULATED DOMAIN"
 summary: "Final group project of an AI Product Leaders program: discovery, PRD and MVP of a B2B SaaS that helps lawyers turn legal knowledge into social media content without breaking bar advertising rules."
 role: "AI Product Manager · academic project (AI Product Leaders, Tera)"

@@ -9,7 +9,7 @@ const u = t(lang);
 const { Content } = await render(entry);
 const d = entry.data;
 ---
-<Base lang={lang} title={d.title} description={d.summary}>
+<Base lang={lang} title={d.subtitle ? `${d.title}: ${d.subtitle}` : d.title} description={d.summary}>
   <p><a href={localPath(lang, '/cases')}>{u.allCases}</a></p>
   <CaseBlocks lang={lang} slug={entry.slug} index={index} data={d} link={false} heading="h1" />
   <div class="tags">{d.tags.map((tg: string) => <span class="tag">{tg}</span>)}</div>

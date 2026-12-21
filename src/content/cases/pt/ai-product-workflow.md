@@ -1,5 +1,6 @@
 ---
-title: "Estratégia de produto e IA em Product Operations: da entrada de demandas a uma esteira de especificação auditável em produção"
+title: "Estratégia de produto e IA em Product Operations"
+subtitle: "Da entrada de demandas a uma esteira de especificação auditável em produção"
 label: "ESTRATÉGIA DE PRODUTO · PRODUCT OPS · AUTOMAÇÃO COM IA"
 summary: "Apoio a estratégia de produto de uma plataforma de processamento de cartões em 9 países. Também desenhei um processo de gestão de demandas e construí sobre ele uma camada de IA, hoje em produção: triagem com nota de qualidade, rascunho de especificação, detecção de duplicidade e aprovação humana em toda escrita."
 role: "Product Strategy & Operations Lead · Getnet"

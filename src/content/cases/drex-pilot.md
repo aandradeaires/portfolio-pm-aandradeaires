@@ -1,19 +1,20 @@
 ---
-title: "Designing tokenized green CPR and CRA use cases for the Drex pilot"
+title: "Tokenized capital markets securities (green CPR and CRA) in the Drex pilot"
+subtitle: "Designing the use cases, from BPMN flows to a buildable backlog"
 label: "DREX · TOKENIZATION · REGULATED"
-summary: "Product analyst for digital assets and innovation, on the business side of tokenized agribusiness securities (green CPR and CRA) in TecBan's work on the Brazilian Central Bank's Drex pilot."
+summary: "Product analyst for digital assets and innovation, on the business side of tokenized agribusiness capital markets securities (green CPR and CRA) in TecBan's work on the Brazilian Central Bank's Drex pilot."
 role: "Senior Business Product Owner, Digital Assets & Tokenization · TecBan"
 sector: "Financial technology company"
 period: "Jan 2024 – Mar 2025"
 status: "in-progress"
 order: 2
 tags: ["Drex", "CBDC", "Tokenization", "BPMN", "Regulated platforms"]
-challenge: "In the first phase of Brazil's Drex pilot, TecBan led a multidisciplinary consortium group working on green CPR use cases. When I joined in January 2024, the next step was to design tokenized green CPRs and CRAs, agribusiness credit and investment securities, so the development team could build them within Central Bank and CVM rules."
+challenge: "In the first phase of Brazil's Drex pilot, TecBan led a multidisciplinary consortium group working on use cases for green CPR (an agribusiness capital markets security). When I joined in January 2024, the next step was to design tokenized agribusiness capital markets securities (green CPRs and CRAs), so the development team could build them within Central Bank and CVM rules."
 solution: "As the product analyst for digital assets and innovation, I worked on the business side of these use cases. Together with UX/UI, business specialists and the people who knew the issuance process, I mapped the flows in BPMN, turned them into user stories and shaped the backlog for the development team. I also ran the prototyping with UX/UI and the day-to-day routines with the developers."
 results:
   - "Selected by the Central Bank for the phase 2 agribusiness-assets use case (CVM), alongside MB and XP-Visa, in September 2024"
-  - "Tokenized CPRs and CRAs, more than one of each, issued and delivered in the phase 2 pilot"
-  - "Issuance flows for tokenized green CPR and CRA mapped in BPMN and turned into a buildable backlog"
+  - "Tokenized capital markets securities (CPRs and CRAs), more than one of each, issued and delivered in the phase 2 pilot"
+  - "Issuance flows for tokenized capital markets securities (green CPR and CRA) mapped in BPMN and turned into a buildable backlog"
   - "Prototypes run with UX/UI from discovery into development"
   - "Work connected to Nexchain, TecBan's tokenization platform for the pilot's second phase, launched in July 2024 (next case)"
 sources:

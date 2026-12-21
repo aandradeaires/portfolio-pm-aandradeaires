@@ -3,7 +3,7 @@ import { localPath, type Lang } from '../i18n/ui';
 interface Props {
   lang: Lang;
   slug: string;
-  data: { title: string; label: string; summary: string; role: string; sector?: string };
+  data: { title: string; subtitle?: string; label: string; summary: string; role: string; sector?: string };
 }
 const { lang, slug, data } = Astro.props;
 // No cartão da home aparece o setor no lugar do nome da empresa
@@ -12,6 +12,7 @@ const meta = data.sector ? `${data.role.split(' · ')[0]} · ${data.sector}` : d
 <a class="card" href={localPath(lang, `/cases/${slug}`)}>
   <span class="case-label">{data.label}</span>
   <h3>{data.title}</h3>
+  {data.subtitle && <p class="case-subtitle">{data.subtitle}</p>}
   <p>{data.summary}</p>
   <p class="meta">{meta}</p>
 </a>

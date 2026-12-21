@@ -1,5 +1,6 @@
 ---
-title: "Product strategy and AI in Product Operations: from demand intake to a live, auditable spec pipeline"
+title: "Product strategy and AI in Product Operations"
+subtitle: "From demand intake to a live, auditable spec pipeline"
 label: "PRODUCT STRATEGY · PRODUCT OPS · AI AUTOMATION"
 summary: "I support product strategy for a card processing platform in 9 countries. I also designed a demand-management process for it and built an AI layer on top of it, now running in production: triage with a quality score, spec drafting, duplicate detection and human approval for every write."
 role: "Product Strategy & Operations Lead · Getnet"

@@ -1,17 +1,18 @@
 ---
-title: "A tokenized agribusiness credit certificate (CDCA) with AI-based collateral validation"
+title: "A tokenized agribusiness capital markets security (CDCA)"
+subtitle: "AI-based collateral validation for agribusiness credit"
 label: "TOKENIZATION · AI · CAPITAL MARKETS"
-summary: "Discovery and delivery focal point for Banco BV's tokenized CDCA, built with an external partner and publicly announced in December 2025."
+summary: "Discovery and delivery focal point for Banco BV's tokenized agribusiness capital markets security (CDCA), built with an external partner and publicly announced in December 2025."
 role: "Senior Digital Assets Product Analyst, Tokenization & Innovation · Banco BV"
 sector: "Financial institution"
 period: "2025"
 status: "in-progress"
 order: 4
 tags: ["Tokenization", "AI", "Agribusiness credit", "Wholesale banking"]
-challenge: "The CDCA, an agribusiness credit certificate that can back other instruments such as LCAs, had lost ground because validating and revolving its underlying collateral was complex and manual. Banco BV's wholesale area wanted a more efficient model."
-solution: "I worked with the bank's retail and wholesale business teams on new flows, new tools and new versions of traditional financial products. For the CDCA, I ran the discovery with the external partner, Justoken, and the bank's internal specialists, and I was the focal point to make sure the platform was delivered to the internal wholesale team."
+challenge: "The CDCA, an agribusiness credit certificate and capital markets security that can back other instruments such as LCAs, had lost ground because validating and revolving its underlying collateral was complex and manual. Banco BV's wholesale area wanted a more efficient model."
+solution: "I worked with the bank's retail and wholesale business teams on new flows, new tools and new versions of traditional financial products. For the capital markets security (CDCA), I ran the discovery with the external partner, Justoken, and the bank's internal specialists, and I was the focal point to make sure the platform was delivered to the internal wholesale team."
 results:
-  - "New tokenized CDCA model publicly announced by Banco BV and Justoken in December 2025"
+  - "New tokenized capital markets security (CDCA) model publicly announced by Banco BV and Justoken in December 2025"
   - "Collateral validation with AI, blockchain and tokenization, including automatic control of collateral revolving, as described publicly"
   - "Platform delivered to the bank's wholesale team"
 sources:

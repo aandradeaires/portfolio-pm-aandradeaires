@@ -21,7 +21,7 @@ const cases = await getCases(lang);
     </ul>
     <h1>{site.name}<span class="hero-role">{site.role}</span></h1>
     <p class="hero-headline">{site.headline}</p>
-    <p class="lead">{site.tagline}</p>
+    <div class="lead tagline">{site.tagline.split('\n').map((l) => <p>{l}</p>)}</div>
     <div class="actions">
       <a class="btn" href={site.linkedin} rel="me">{u.connect}</a>
       <a class="btn secondary" href={localPath(lang, '/cases')}>{u.seeCases}</a>

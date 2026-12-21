@@ -1,5 +1,6 @@
 ---
-title: "Legal Ops para advocacia autônoma: um funil com IA da entrada à reunião"
+title: "Legal Ops para advocacia autônoma"
+subtitle: "Um funil com IA da entrada à reunião"
 label: "LEGAL OPS · AUTOMAÇÃO · IA"
 summary: "Projeto independente: uma camada de operações para uma advocacia autônoma e consultiva, com formulário de entrada, triagem com IA, CRM, rascunhos para revisão e agendamento de reunião, feita no Make e no Google Workspace com aprovação humana em toda etapa que chega ao cliente."
 role: "Desenho de produto e automação · projeto independente"
