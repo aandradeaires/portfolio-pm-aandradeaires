@@ -24,6 +24,8 @@ results:
   - "13 assisted-automation skills across the demand lifecycle; first AI writes in Jira (31 title fixes in one day) with a public log and human approval"
   - "8 demands processed end to end in production, with final spec quality scores between 7.5 and 9.8"
 sources: []
+flow: {"title": "Demand-management flow (generic and anonymized)", "steps": [{"title": "Intake", "text": "Requests from clients that are financial institutions and from the country teams, in one template"}, {"title": "Triage", "text": "Feasibility and platform scope check, prioritization"}, {"title": "Review", "text": "Spec reviewed against the official functional-spec template"}, {"title": "Committee", "text": "Decision on what moves forward"}, {"title": "Discovery", "text": "Detailing with the specialist PMs"}, {"title": "Conversion", "text": "Documented decision and handoff to engineering"}], "lane": "AI layer across the flow: quality score at intake, attachment reading, spec drafting and duplicate checks. The AI prepares, a person decides and the system records."}
+versions: [{"date": "Apr 2026", "text": "The new demand-management process goes into production and becomes the official flow."}, {"date": "Today (Dec 2026)", "text": "The AI layer added Copilot and Copilot Studio to the GPT and Rovo assistants, and the work grew to the multi-country annual roadmap."}]
 ---
 
 > Exact internal numbers from my employer are not disclosed on this page.

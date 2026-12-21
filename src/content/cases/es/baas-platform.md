@@ -25,6 +25,7 @@ sources:
     url: "https://valor.globo.com/financas/criptomoedas/noticia/2024/07/23/tecban-cria-plataforma-de-infraestrutura-de-tokenizao-para-o-drex.ghtml"
   - label: "Personal Card: São Paulo school kit program"
     url: "https://kitescolar.personalcard.com.br/sao-paulo/"
+versions: [{"date": "jul 2024", "text": "Nexchain se lanza al mercado en Blockchain.Rio."}, {"date": "dic 2024", "text": "Prueba pública del MVP del caso de beneficios escolares de São Paulo."}]
 ---
 
 > La versión completa está en preparación, basada en las fuentes públicas de abajo y en mi rol en el trabajo.

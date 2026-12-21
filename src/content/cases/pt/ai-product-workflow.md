@@ -24,6 +24,8 @@ results:
   - "13 skills de automação assistida no ciclo de vida da demanda; primeiras escritas de IA no Jira (31 títulos corrigidos num dia) com log público e aprovação humana"
   - "8 demandas processadas de ponta a ponta em produção, com notas finais de qualidade da especificação entre 7,5 e 9,8"
 sources: []
+flow: {"title": "Fluxo de gestão de demandas (genérico e anonimizado)", "steps": [{"title": "Entrada", "text": "Pedidos de clientes que são instituições financeiras e dos times dos países, num único template"}, {"title": "Triagem", "text": "Viabilidade e escopo da plataforma, priorização"}, {"title": "Revisão", "text": "Especificação revisada no template oficial"}, {"title": "Comitê", "text": "Decisão sobre o que avança"}, {"title": "Discovery", "text": "Detalhamento com os PMs especialistas"}, {"title": "Conversão", "text": "Decisão documentada e handoff para a engenharia"}], "lane": "Camada de IA ao longo do fluxo: nota de qualidade na entrada, leitura de anexos, rascunho de especificação e checagem de duplicidade. A IA prepara, a pessoa decide e o sistema registra."}
+versions: [{"date": "abr 2026", "text": "O novo processo de gestão de demandas entra em produção e vira o fluxo oficial."}, {"date": "Hoje (dez 2026)", "text": "A camada de IA ganhou Copilot e Copilot Studio, além dos assistentes em GPT e Rovo, e o trabalho cresceu para o roadmap anual multi-país."}]
 ---
 
 > Os números internos exatos do meu empregador não são divulgados nesta página.

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Flow from '../components/Flow.astro';
+import { getCases } from '../i18n/cases';
+import { t, localPath, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = t(lang);
+const cases = (await getCases(lang)).filter((c) => c.data.flow);
+---
+<Base lang={lang} title={u.flowsTitle} description={u.flowsDesc}>
+  <h1>{u.flowsTitle}</h1>
+  <p class="lead">{u.flowsLead}</p>
+  {cases.map((c) => (
+    <section class="flows-item">
+      <h2>{c.data.title}</h2>
+      {c.data.subtitle && <p class="case-subtitle">{c.data.subtitle}</p>}
+      <Flow flow={c.data.flow} />
+      <p class="case-more"><a href={localPath(lang, `/cases/${c.slug}`)}>{u.seeCase}</a></p>
+    </section>
+  ))}
+</Base>

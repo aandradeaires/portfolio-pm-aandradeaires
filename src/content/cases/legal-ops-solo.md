@@ -16,6 +16,7 @@ results:
   - "Six flows mapped in BPMN, plus an operating cost sheet with the source of each price"
   - "Guardrails by design: no personal ID numbers or health data sent to AI, and nothing reaches a client without human approval"
 sources: []
+flow: {"title": "Flow 1 and Flow 2", "steps": [{"title": "Form", "text": "New answers read every 15 minutes"}, {"title": "Privacy filter", "text": "Tax ID removed before any AI step"}, {"title": "AI triage", "text": "Practice area, urgency and summary"}, {"title": "CRM", "text": "Lead recorded in a Google Sheets CRM"}, {"title": "Review", "text": "Email draft the lawyer reviews before sending"}, {"title": "Meeting", "text": "After approval: calendar check and a 30-minute Meet event"}], "lane": "Human approval at every step that reaches the client. Contract signing and card payment are designed as the next flows."}
 ---
 
 > Independent project, still in a test environment with fictitious leads. Some numbers and flows will change as testing goes on.

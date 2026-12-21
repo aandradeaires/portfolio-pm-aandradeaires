@@ -16,6 +16,7 @@ results:
   - "Seis flujos mapeados en BPMN, más una hoja de costos operativos con la fuente de cada precio"
   - "Guardrails desde el diseño: ningún número de identificación ni dato de salud va a la IA, y nada llega al cliente sin aprobación humana"
 sources: []
+flow: {"title": "Flujo 1 y Flujo 2", "steps": [{"title": "Formulario", "text": "Respuestas nuevas leídas cada 15 minutos"}, {"title": "Filtro de privacidad", "text": "Documento fiscal eliminado antes de cualquier paso con IA"}, {"title": "Triaje con IA", "text": "Área, urgencia y resumen"}, {"title": "CRM", "text": "Lead registrado en un CRM en Google Sheets"}, {"title": "Revisión", "text": "Borrador de email que la abogada revisa antes de enviar"}, {"title": "Reunión", "text": "Tras la aprobación: control de agenda y evento de 30 minutos con Meet"}], "lane": "Aprobación humana en cada paso que llega al cliente. Firma de contrato y pago con tarjeta están diseñados como los próximos flujos."}
 ---
 
 > Proyecto independiente, todavía en un entorno de pruebas con leads ficticios. Algunas cifras y flujos cambiarán con las pruebas.

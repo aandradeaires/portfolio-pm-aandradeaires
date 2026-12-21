@@ -32,6 +32,8 @@ sources:
     url: "https://www.tecban.com.br/release/mercado-financeiro-brasileiro-avanca-no-protagonismo-da-economia-tokenizada"
   - label: "Cantarino Brasileiro: Drex pilot projects launch a test sandbox"
     url: "https://cantarinobrasileiro.com.br/projetos-selecionadas-para-piloto-do-real-digital-lancam-sandbox-para-testes/"
+flow: {"title": "Del proceso de emisión a un backlog listo para construir", "steps": [{"title": "Proceso de emisión", "text": "Sesiones con especialistas de negocio y con quienes conocían el proceso de emisión"}, {"title": "BPMN", "text": "Flujos de emisión de los títulos tokenizados mapeados en BPMN"}, {"title": "User stories", "text": "Flujos convertidos en user stories"}, {"title": "Prototipos", "text": "Prototipación con UX/UI"}, {"title": "Backlog", "text": "Backlog formateado para el equipo de desarrollo, con rutinas diarias"}]}
+versions: [{"date": "ene 2024", "text": "Me incorporo al lado de negocio de los casos de uso de CPR verde y CRA tokenizados."}, {"date": "jul 2024", "text": "Se lanza Nexchain, la plataforma para la segunda fase."}, {"date": "sep 2024", "text": "Seleccionada por el Banco Central para el caso de uso de activos agrícolas de la fase 2."}]
 ---
 
 > La versión completa está en preparación, basada en las fuentes públicas de abajo y en mi rol en el trabajo.
