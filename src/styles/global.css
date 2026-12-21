@@ -289,5 +289,5 @@ h1.case-title { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 /* No celular a coluna é estreita: alinhado à esquerda evita buracos entre as palavras */
 @media (max-width: 600px) {
   .lead, .lead p, .prose p, .prose li, .card p, .case-section p, .case-summary,
-  .case-highlights li, .result-grid li, .timeline p, .timeline li li { text-align: left; }
+  .case-highlights li, .result-grid li, .timeline p, .timeline li li { text-align: left !important; }
 }

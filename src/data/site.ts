@@ -12,7 +12,7 @@ export const site = {
   // Mesma linha de título do CV (aparece no topo da home)
   headline: 'Payments, Pix & Cards · Generative AI & AI Workflow Automation · Digital Assets & Tokenization',
   tagline:
-    'I am a business-minded product manager: I start from the market, the customer and what makes a product create value for the business, and I make decisions weighing finance, go-to-market, risk and regulation.\nOver ten years of legal and regulatory work widen that view and help me turn rules into requirements engineers can build.\nI go deep into the technical side when the product needs it, across Payments, Cards, Digital Assets and AI, without losing sight of the business.\nAs a product owner, I made the scope calls, including what not to build.',
+    'I am a business-minded product manager: I start from the market, the customer and what makes a product create value for the business, and I make decisions weighing finance, go‑to‑market, risk and regulation.\nOver ten years of legal and regulatory work widen that view and help me turn rules into requirements engineers can build.\nI go deep into the technical side when the product needs it, across Payments, Cards, Digital Assets and AI, without losing sight of the business.\nAs a product owner, I made the scope calls, including what not to build.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
     'Amanda Andrade Aires, AI Product Manager for platform and data-driven products in fintech and payments infrastructure: AI workflows, product ops, Drex and tokenization.',
@@ -43,11 +43,11 @@ export const focusAreas = [
   },
   {
     title: 'Platform Products & Product Operations',
-    text: 'A demand-management process that became the official flow, a deterministic data pipeline from Jira, operations and executive hubs, and metrics for the process, the product and the AI itself.',
+    text: 'A demand‑management process that became the official flow, a deterministic data pipeline from Jira, operations and executive hubs, and metrics for the process, the product and the AI itself.',
   },
   {
     title: 'Payments, PIX, Drex, Cards & Digital Assets Products',
-    text: 'Product solutions for card processing in 9 countries, including card scheme mandates. In Digital Assets, tokenization of traditional assets (agribusiness capital markets securities: green CPR, CRA and CDCA) and of digital assets and capital markets assets: Drex pilot use cases, the Nexchain Blockchain-as-a-Service platform and a tokenized capital markets security (CDCA).',
+    text: 'Product solutions for card processing in 9 countries, including card scheme mandates. In Digital Assets, tokenization of traditional assets, such as agribusiness capital markets securities (green CPR, CRA and CDCA), and of digital and capital markets assets: Drex pilot use cases, the Nexchain Blockchain‑as‑a‑Service platform and a tokenized capital markets security (CDCA).',
   },
 ];
 
@@ -83,7 +83,7 @@ export const experience = [
     period: 'Jan 2024 – Mar 2025',
     points: [
       'Business-side product analyst for Drex pilot use cases (second phase, tokenized agribusiness capital markets securities: green CPR and CRA): BPMN flows, user stories, prototypes with UX/UI and routines with developers.',
-      'Product manager / product owner of Nexchain, a Blockchain-as-a-Service platform (B2B and B2B2C), launched in July 2024 with a public MVP test in December 2024: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
+      'Product manager / product owner of Nexchain, a Blockchain‑as‑a‑Service platform (B2B and B2B2C), launched in July 2024 with a public MVP test in December 2024: vision, roadmap, client demos, pricing studies, OKRs and KPIs.',
     ],
   },
   {
@@ -132,7 +132,7 @@ export const certifications = [
 export const aboutParagraphs = [
   'Today I support product strategy and operations for a card processing platform operating in 9 countries, including card scheme mandates. I structure the strategy our product leadership presents, run the upstream process that takes demands from intake to PRD, and keep country materials, wikis and repositories as the team’s source of truth.',
   'As our tools changed, I kept building new AI workflows: first GPT assistants, then Rovo agents inside Jira and Confluence, and now Copilot and Copilot Studio. Today they cover the demand lifecycle in production, from triage and quality scoring to spec drafting and duplicate detection, always with human approval. I also write PRDs with Mermaid flows.',
-  'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain-as-a-Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
+  'Before that I worked on Drex (the Brazilian CBDC pilot) and a Blockchain‑as‑a‑Service platform at TecBan, on tokenization and AI discoveries for capital markets at Banco BV, on delivery flow for up to seven squads at Agrotools, and as a lawyer in digital law, data protection and contracts. I am admitted to the Brazilian Bar (OAB/SP).',
 ];
 
 // Formação (mesma do CV)
