@@ -5,7 +5,7 @@ export const site = {
   role: 'AI Product Manager',
   headline: 'Pagamentos, Pix e Cartões · IA Generativa e Automação de Workflows com IA · Ativos Digitais e Tokenização',
   tagline:
-    'Automatizo workflows e processos de produto com IA, crio produtos de IA e estruturo operações de produto para plataformas financeiras: processamento de cartões, pagamentos, ativos digitais e tokenização. Mais de dez anos de atuação jurídica e regulatória me ajudam a transformar regras em requisitos que a engenharia consegue construir, e como product owner eu tomava as decisões de escopo, incluindo o que não construir.',
+    'Sou product manager com cabeça de negócio: começo pelo mercado, pelo cliente e pelo que faz o produto gerar valor para o negócio, e decido pesando finanças, go-to-market, risco e regulação. Mais de dez anos de atuação jurídica e regulatória ampliam essa visão e me ajudam a transformar regras em requisitos que a engenharia consegue construir. Mergulho no técnico quando o produto pede, em Pagamentos, Cartões, Digital Assets e IA, sem perder o negócio de vista. Como product owner, eu tomava as decisões de escopo, incluindo o que não construir.',
   description:
     'Amanda Andrade Aires, AI Product Manager em produtos de plataforma e orientados a dados para fintech e infraestrutura de pagamentos: workflows de IA, operações de produto, Drex e tokenização.',
   location: 'Disponível para vagas remotas e híbridas em toda a Europa',
@@ -19,20 +19,20 @@ export const site = {
 
 export const focusAreas = [
   {
-    title: 'Automação de workflows e processos com IA',
-    text: 'Construí vários workflows de IA para um time de produto, acompanhando a evolução das ferramentas: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. Hoje eles rodam em produção na entrada de demandas, na triagem com nota de qualidade, no rascunho de especificação e na detecção de duplicidade, sempre com aprovação humana.',
+    title: 'Automação de Workflows e Processos com IA',
+    text: 'Construí vários workflows de IA para um time de produto, acompanhando a evolução das ferramentas: assistentes em GPT, agentes do Rovo no Jira e no Confluence e agora Copilot e Copilot Studio. No dia a dia também uso as IAs de mercado, como ChatGPT, Claude, Gemini e Perplexity. Os workflows rodam em produção na entrada de demandas, na triagem com nota de qualidade, no rascunho de especificação e na detecção de duplicidade, sempre com aprovação humana.',
   },
   {
     title: 'Produtos de IA',
     text: 'Agentes com bibliotecas de governança versionadas, um assistente de conhecimento de domínio que precisa citar as fontes e a qualidade da IA medida contra revisores humanos, não só a adoção.',
   },
   {
-    title: 'Product Ops e plataforma',
+    title: 'Produtos de Plataforma e Product Operations',
     text: 'Um processo de gestão de demandas que virou o fluxo oficial, um pipeline de dados determinístico a partir do Jira, hubs de operações e executivo, e métricas do processo, do produto e da própria IA.',
   },
   {
-    title: 'Pagamentos, cartões e Digital Assets',
-    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras. Em Digital Assets, tokenização de ativos tradicionais (títulos do agronegócio como CPR verde, CRA e CDCA) e de ativos digitais: casos de uso do piloto Drex, a plataforma Blockchain-as-a-Service Nexchain e um CDCA tokenizado.',
+    title: 'Produtos de Pagamentos, PIX, Drex, Cartões e Digital Assets',
+    text: 'Soluções de produto para processamento de cartões em 9 países, incluindo os mandatos das bandeiras. Em Digital Assets, tokenização de ativos tradicionais (títulos do agronegócio como CPR verde, CRA e CDCA) e de ativos digitais e do mercado de capitais: casos de uso do piloto Drex, a plataforma Blockchain-as-a-Service Nexchain e um CDCA tokenizado.',
   },
 ];
 
@@ -112,7 +112,7 @@ export const stats = [
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
 export const skills = [
-  { group: 'IA e automação', items: ['ChatGPT e GPTs personalizados', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'IA e automação', items: ['ChatGPT e GPTs personalizados', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Gestão de trabalho e documentação', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
   { group: 'Métodos de produto', items: ['PRDs e especificações funcionais', 'BPMN', 'Diagramas em Mermaid', 'Discovery e prototipação com UX', 'OKRs e KPIs', 'Scrum e Kanban', 'Métricas de fluxo (lead time, cycle time)'] },
   { group: 'Domínios', items: ['Processamento de cartões e mandatos das bandeiras', 'Pagamentos', 'Drex (CBDC brasileira)', 'Tokenização e ativos digitais', 'Proteção de dados (LGPD, GDPR)', 'Direito digital e contratos'] },

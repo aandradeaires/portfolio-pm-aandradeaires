@@ -12,7 +12,7 @@ export const site = {
   // Mesma linha de título do CV (aparece no topo da home)
   headline: 'Payments, Pix & Cards · Generative AI & AI Workflow Automation · Digital Assets & Tokenization',
   tagline:
-    'I automate product workflows and processes with AI, build AI products and structure product operations for financial platforms: card processing, payments, digital assets and tokenization. Over ten years of legal and regulatory work help me turn rules into requirements engineers can build, and as a product owner I made the scope calls, including what not to build.',
+    'I am a business-minded product manager: I start from the market, the customer and what makes a product create value for the business, and I make decisions weighing finance, go-to-market, risk and regulation. Over ten years of legal and regulatory work widen that view and help me turn rules into requirements engineers can build. I go deep into the technical side when the product needs it, across Payments, Cards, Digital Assets and AI, without losing sight of the business. As a product owner, I made the scope calls, including what not to build.',
   // Usado no Google e nas prévias de link (até ~155 caracteres)
   description:
     'Amanda Andrade Aires, AI Product Manager for platform and data-driven products in fintech and payments infrastructure: AI workflows, product ops, Drex and tokenization.',
@@ -34,20 +34,20 @@ export const site = {
 // As três frentes da home, na ordem de prioridade dos cargos
 export const focusAreas = [
   {
-    title: 'AI workflow & process automation',
-    text: 'I have built several AI workflows for a product team, evolving with the tools: GPT assistants, Rovo agents in Jira and Confluence, and now Copilot and Copilot Studio. Today they run in production across demand intake, triage with a quality score, spec drafting and duplicate detection, always with human approval.',
+    title: 'AI Workflow & Process Automation',
+    text: 'I have built several AI workflows for a product team, evolving with the tools: GPT assistants, Rovo agents in Jira and Confluence, and now Copilot and Copilot Studio. Day to day I also work with market AI tools such as ChatGPT, Claude, Gemini and Perplexity. The workflows run in production across demand intake, triage with a quality score, spec drafting and duplicate detection, always with human approval.',
   },
   {
-    title: 'AI products',
+    title: 'AI Products',
     text: 'Agents with versioned governance libraries, a domain knowledge assistant that must cite its sources, and AI quality measured against human reviewers, not only adoption.',
   },
   {
-    title: 'Product Ops & platform',
+    title: 'Platform Products & Product Operations',
     text: 'A demand-management process that became the official flow, a deterministic data pipeline from Jira, operations and executive hubs, and metrics for the process, the product and the AI itself.',
   },
   {
-    title: 'Payments, cards & Digital Assets',
-    text: 'Product solutions for card processing in 9 countries, including card scheme mandates. In Digital Assets, tokenization of traditional assets (agribusiness instruments such as green CPR, CRA and CDCA) and of digital assets: Drex pilot use cases, the Nexchain Blockchain-as-a-Service platform and a tokenized CDCA.',
+    title: 'Payments, PIX, Drex, Cards & Digital Assets Products',
+    text: 'Product solutions for card processing in 9 countries, including card scheme mandates. In Digital Assets, tokenization of traditional assets (agribusiness instruments such as green CPR, CRA and CDCA) and of digital assets and capital markets assets: Drex pilot use cases, the Nexchain Blockchain-as-a-Service platform and a tokenized CDCA.',
   },
 ];
 
@@ -153,7 +153,7 @@ export const stats = [
 
 // Ferramentas e métodos (aba Skills): prática no dia a dia, com ou sem certificação
 export const skills = [
-  { group: 'AI & automation', items: ['ChatGPT and custom GPTs', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
+  { group: 'AI & automation', items: ['ChatGPT and custom GPTs', 'Claude', 'Gemini', 'Codex', 'Devin', 'Perplexity', 'Rovo', 'Microsoft Copilot', 'Copilot Studio', 'n8n', 'Make'] },
   { group: 'Work management & documentation', items: ['Jira', 'Confluence (Atlassian)', 'Notion', 'Azure DevOps'] },
   { group: 'Product methods', items: ['PRDs and functional specs', 'BPMN', 'Mermaid diagrams', 'Discovery and prototyping with UX', 'OKRs and KPIs', 'Scrum and Kanban', 'Flow metrics (lead time, cycle time)'] },
   { group: 'Domains', items: ['Card processing and card scheme mandates', 'Payments', 'Drex (Brazilian CBDC)', 'Tokenization and digital assets', 'Data protection (LGPD, GDPR)', 'Digital law and contracts'] },
